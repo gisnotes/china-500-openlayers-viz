@@ -111,6 +111,10 @@ html, body {
   gap: 2px;
 }
 
+.segmented.segmented-2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+
 .segmented button {
   border: none;
   background: transparent;
@@ -385,11 +389,15 @@ html, body {
 
 .ol-mouse-position {
   top: auto;
-  bottom: 8px;
-  right: 14px;
-  background: rgba(255, 255, 255, 0.88);
-  padding: 3px 8px;
-  border-radius: 4px;
+  bottom: 10px;
+  left: 50%;
+  right: auto;
+  transform: translateX(-50%);
+  background: rgba(255, 255, 255, 0.9);
+  padding: 4px 10px;
+  border-radius: 6px;
+  box-shadow: 0 1px 6px rgba(15, 23, 42, 0.12);
   font-size: 11px;
   color: #334155;
+  font-variant-numeric: tabular-nums;
 }

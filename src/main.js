@@ -8,7 +8,6 @@ import TileLayer from 'ol/layer/Tile.js';
 import VectorLayer from 'ol/layer/Vector.js';
 import WebGLVectorLayer from 'ol/layer/WebGLVector.js';
 import HeatmapLayer from 'ol/layer/Heatmap.js';
-import OSM from 'ol/source/OSM.js';
 import XYZ from 'ol/source/XYZ.js';
 import VectorSource from 'ol/source/Vector.js';
 import Cluster from 'ol/source/Cluster.js';
@@ -42,19 +41,16 @@ function createTdtLayer(layerType, visible = false) {
     source: new XYZ({
       url: `https://t{0-7}.tianditu.gov.cn/DataServer?T=${layerType}&x={x}&y={y}&l={z}&tk=${TDT_KEY}`,
       maxZoom: 18,
+      attributions: '© 天地图',
     }),
   });
 }
 
-// Basemap Layers: Tianditu Vector + Label, Tianditu Imagery + Label, OSM
+// Basemap Layers: Tianditu Vector + Label, Tianditu Imagery + Label
 const tdtVecLayer = createTdtLayer('vec_w', true);
 const tdtCvaLayer = createTdtLayer('cva_w', true);
 const tdtImgLayer = createTdtLayer('img_w', false);
 const tdtCiaLayer = createTdtLayer('cia_w', false);
-const osmLayer = new TileLayer({
-  visible: false,
-  source: new OSM(),
-});
 
 // Filtered raw vector source (shared by Cluster, WebGLVector, and Heatmap)
 const rawSource = new VectorSource();
@@ -214,7 +210,6 @@ const map = new Map({
     tdtCvaLayer,
     tdtImgLayer,
     tdtCiaLayer,
-    osmLayer,
     provinceLayer,
     clusterLayer,
     webglLayer,
@@ -401,6 +396,24 @@ function applyFilters(fitExtent = false) {
       }
     }
   }
+
+  if (fitExtent) {
+    if (selectedProvince === 'all') {
+      map.getView().animate({ center: [104.5, 35.8], zoom: 4.5, duration: 500 });
+    } else {
+      const provFeat = provinceSource
+        .getFeatures()
+        .find((f) => (f.get('name') || '').startsWith(selectedProvince));
+      const extent = provFeat ? provFeat.getGeometry().getExtent() : (filtered.length > 0 ? rawSource.getExtent() : null);
+      if (extent) {
+        map.getView().fit(extent, {
+          padding: [50, 50, 50, 50],
+          duration: 500,
+          maxZoom: 10,
+        });
+      }
+    }
+  }
 }
 
 // Basemap Switcher
@@ -415,7 +428,6 @@ document.getElementById('basemap-switcher').addEventListener('click', (e) => {
   tdtCvaLayer.setVisible(basemap === 'tdt-vec');
   tdtImgLayer.setVisible(basemap === 'tdt-img');
   tdtCiaLayer.setVisible(basemap === 'tdt-img');
-  osmLayer.setVisible(basemap === 'osm');
 });
 
 // Mode Switcher
