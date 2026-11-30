@@ -59,12 +59,18 @@
         </div>
 
         <div class="control-group">
-          <input
-            id="search-input"
-            type="search"
-            placeholder="搜索企业名称、城市或排名..."
-            autocomplete="off"
-          />
+          <label class="control-label">省份筛选与搜索</label>
+          <div class="filter-row">
+            <select id="province-filter">
+              <option value="all">全部省份 (500)</option>
+            </select>
+            <input
+              id="search-input"
+              type="search"
+              placeholder="搜索企业、城市或排名..."
+              autocomplete="off"
+            />
+          </div>
         </div>
       </section>
 

@@ -13,6 +13,7 @@ import XYZ from 'ol/source/XYZ.js';
 import VectorSource from 'ol/source/Vector.js';
 import Cluster from 'ol/source/Cluster.js';
 import GeoJSON from 'ol/format/GeoJSON.js';
+import TopoJSON from 'ol/format/TopoJSON.js';
 import { useGeographic } from 'ol/proj.js';
 import { defaults as defaultControls, FullScreen, MousePosition, ScaleLine } from 'ol/control.js';
 import { createStringXY } from 'ol/coordinate.js';
@@ -29,6 +30,7 @@ const formatGeoJSON = new GeoJSON();
 let allFeatures = [];
 let minRank = 1;
 let maxRank = 500;
+let selectedProvince = 'all';
 let searchKeyword = '';
 let currentMode = 'cluster';
 
@@ -56,6 +58,29 @@ const osmLayer = new TileLayer({
 
 // Filtered raw vector source (shared by Cluster, WebGLVector, and Heatmap)
 const rawSource = new VectorSource();
+
+// Province Boundary Layer (TopoJSON)
+const provinceSource = new VectorSource({
+  url: `${import.meta.env.BASE_URL}data/china-provinces.topojson`,
+  format: new TopoJSON(),
+});
+
+const provinceLayer = new VectorLayer({
+  source: provinceSource,
+  style: (feature) => {
+    const provName = feature.get('name') || '';
+    const isSelected = selectedProvince !== 'all' && provName.startsWith(selectedProvince);
+    if (isSelected) {
+      return new Style({
+        stroke: new Stroke({ color: '#2563eb', width: 2.5 }),
+        fill: new Fill({ color: 'rgba(37, 99, 235, 0.08)' }),
+      });
+    }
+    return new Style({
+      stroke: new Stroke({ color: 'rgba(30, 58, 138, 0.25)', width: 1 }),
+    });
+  },
+});
 
 // 1. Cluster Layer (Default)
 const clusterSource = new Cluster({
@@ -190,6 +215,7 @@ const map = new Map({
     tdtImgLayer,
     tdtCiaLayer,
     osmLayer,
+    provinceLayer,
     clusterLayer,
     webglLayer,
     heatmapLayer,
@@ -337,15 +363,17 @@ function renderList(features) {
   });
 }
 
-function applyFilters() {
+function applyFilters(fitExtent = false) {
   const kw = searchKeyword.trim().toLowerCase();
   const filtered = allFeatures.filter((f) => {
     const r = f.get('rank');
     if (r < minRank || r > maxRank) return false;
+    if (selectedProvince !== 'all' && f.get('province') !== selectedProvince) return false;
     if (!kw) return true;
     return (
       f.get('name').toLowerCase().includes(kw) ||
       f.get('city').toLowerCase().includes(kw) ||
+      (f.get('province') || '').toLowerCase().includes(kw) ||
       String(r) === kw
     );
   });
@@ -353,7 +381,26 @@ function applyFilters() {
   rawSource.clear(true);
   rawSource.addFeatures(filtered);
   webglLayer.updateStyleVariables({ minRank, maxRank });
+  provinceLayer.changed();
   renderList(filtered);
+
+  if (fitExtent) {
+    if (selectedProvince === 'all') {
+      map.getView().animate({ center: [104.5, 35.8], zoom: 4.5, duration: 500 });
+    } else {
+      const provFeat = provinceSource
+        .getFeatures()
+        .find((f) => (f.get('name') || '').startsWith(selectedProvince));
+      const extent = provFeat ? provFeat.getGeometry().getExtent() : (filtered.length > 0 ? rawSource.getExtent() : null);
+      if (extent) {
+        map.getView().fit(extent, {
+          padding: [50, 50, 50, 50],
+          duration: 500,
+          maxZoom: 10,
+        });
+      }
+    }
+  }
 }
 
 // Basemap Switcher
@@ -396,10 +443,17 @@ document.getElementById('tier-filter').addEventListener('click', (e) => {
   applyFilters();
 });
 
+// Province Filter
+document.getElementById('province-filter').addEventListener('change', (e) => {
+  selectedProvince = e.target.value;
+  popup.setPosition(undefined);
+  applyFilters(true);
+});
+
 // Search Input
 document.getElementById('search-input').addEventListener('input', (e) => {
   searchKeyword = e.target.value;
-  applyFilters();
+  applyFilters(false);
 });
 
 // Load GeoJSON Data
@@ -409,6 +463,22 @@ fetch(`${import.meta.env.BASE_URL}data/companies.geojson`)
     allFeatures = formatGeoJSON.readFeatures(geojson);
     const totalRevWan = allFeatures.reduce((sum, f) => sum + (f.get('revenue') || 0), 0);
     const cities = new Set(allFeatures.map((f) => f.get('city')).filter((c) => c && c !== '未知'));
+
+    // Populate province dropdown sorted by company count descending
+    const provCounts = {};
+    allFeatures.forEach((f) => {
+      const p = f.get('province') || '其他';
+      provCounts[p] = (provCounts[p] || 0) + 1;
+    });
+    const provSelect = document.getElementById('province-filter');
+    Object.entries(provCounts)
+      .sort((a, b) => b[1] - a[1])
+      .forEach(([prov, count]) => {
+        const opt = document.createElement('option');
+        opt.value = prov;
+        opt.textContent = `${prov} (${count})`;
+        provSelect.appendChild(opt);
+      });
 
     document.getElementById('stat-count').textContent = String(allFeatures.length);
     document.getElementById('stat-rev').textContent = (totalRevWan / 100000000).toFixed(2);
