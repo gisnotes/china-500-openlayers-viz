@@ -9,7 +9,6 @@
   <div id="app-shell" class="app-shell">
     <aside class="sidebar">
       <header class="sidebar-header">
-        <div class="badge">OpenLayers 10 + 天地图</div>
         <h1>2026中国企业500强</h1>
         <p class="subtitle">企业总部地理分布与营业收入可视化</p>
         <div class="stats-grid">
@@ -30,19 +29,14 @@
 
       <section class="controls-panel">
         <div class="control-group">
-          <label class="control-label">底图切换</label>
-          <div class="segmented segmented-2" id="basemap-switcher">
-            <button type="button" data-basemap="tdt-vec" class="active">天地图矢量</button>
-            <button type="button" data-basemap="tdt-img">天地图影像</button>
-          </div>
-        </div>
-
-        <div class="control-group">
           <label class="control-label">图层模式</label>
-          <div class="segmented" id="mode-switcher">
-            <button type="button" data-mode="cluster" class="active">聚合分布</button>
-            <button type="button" data-mode="webgl">WebGL 点位</button>
-            <button type="button" data-mode="heatmap">营收热力图</button>
+          <div class="el-segmented" id="mode-switcher" role="radiogroup" aria-label="图层模式">
+            <div class="el-segmented__group">
+              <div class="el-segmented__item-selected"></div>
+              <button type="button" data-mode="cluster" class="el-segmented__item is-selected">聚合分布</button>
+              <button type="button" data-mode="webgl" class="el-segmented__item">WebGL 点位</button>
+              <button type="button" data-mode="heatmap" class="el-segmented__item">营收热力图</button>
+            </div>
           </div>
         </div>
 
@@ -78,6 +72,15 @@
 
     <main class="map-container">
       <div id="map" class="map" tabindex="0"></div>
+      <div class="basemap-floating">
+        <div class="el-segmented" id="basemap-switcher" role="radiogroup" aria-label="底图切换">
+          <div class="el-segmented__group">
+            <div class="el-segmented__item-selected"></div>
+            <button type="button" data-basemap="tdt-vec" class="el-segmented__item is-selected">矢量</button>
+            <button type="button" data-basemap="tdt-img" class="el-segmented__item">影像</button>
+          </div>
+        </div>
+      </div>
       <div id="legend" class="legend">
         <div class="legend-title">排名图例</div>
         <div class="legend-row"><span class="dot" style="background:#ef4444"></span> 1 – 50 名</div>

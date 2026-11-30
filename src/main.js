@@ -416,13 +416,25 @@ function applyFilters(fitExtent = false) {
   }
 }
 
-// Basemap Switcher
+function updateSegmentedThumb(containerId) {
+  const container = document.getElementById(containerId);
+  if (!container) return;
+  const thumb = container.querySelector('.el-segmented__item-selected');
+  const activeItem = container.querySelector('.el-segmented__item.is-selected');
+  if (thumb && activeItem) {
+    thumb.style.width = `${activeItem.offsetWidth}px`;
+    thumb.style.transform = `translateX(${activeItem.offsetLeft}px)`;
+  }
+}
+
+// Basemap Switcher (Element Plus Segmented style)
 document.getElementById('basemap-switcher').addEventListener('click', (e) => {
   const btn = e.target.closest('button[data-basemap]');
   if (!btn) return;
   const basemap = btn.dataset.basemap;
-  document.querySelectorAll('#basemap-switcher button').forEach((b) => b.classList.remove('active'));
-  btn.classList.add('active');
+  document.querySelectorAll('#basemap-switcher .el-segmented__item').forEach((b) => b.classList.remove('is-selected'));
+  btn.classList.add('is-selected');
+  updateSegmentedThumb('basemap-switcher');
 
   tdtVecLayer.setVisible(basemap === 'tdt-vec');
   tdtCvaLayer.setVisible(basemap === 'tdt-vec');
@@ -430,18 +442,29 @@ document.getElementById('basemap-switcher').addEventListener('click', (e) => {
   tdtCiaLayer.setVisible(basemap === 'tdt-img');
 });
 
-// Mode Switcher
+// Mode Switcher (Element Plus Segmented style)
 document.getElementById('mode-switcher').addEventListener('click', (e) => {
   const btn = e.target.closest('button[data-mode]');
   if (!btn) return;
   currentMode = btn.dataset.mode;
-  document.querySelectorAll('#mode-switcher button').forEach((b) => b.classList.remove('active'));
-  btn.classList.add('active');
+  document.querySelectorAll('#mode-switcher .el-segmented__item').forEach((b) => b.classList.remove('is-selected'));
+  btn.classList.add('is-selected');
+  updateSegmentedThumb('mode-switcher');
 
   clusterLayer.setVisible(currentMode === 'cluster');
   webglLayer.setVisible(currentMode === 'webgl');
   heatmapLayer.setVisible(currentMode === 'heatmap');
   popup.setPosition(undefined);
+});
+
+// Initialize segmented thumb positions
+requestAnimationFrame(() => {
+  updateSegmentedThumb('basemap-switcher');
+  updateSegmentedThumb('mode-switcher');
+});
+window.addEventListener('resize', () => {
+  updateSegmentedThumb('basemap-switcher');
+  updateSegmentedThumb('mode-switcher');
 });
 
 // Tier Filter
