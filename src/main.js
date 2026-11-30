@@ -403,7 +403,7 @@ document.getElementById('search-input').addEventListener('input', (e) => {
 });
 
 // Load GeoJSON Data
-fetch('/data/companies.geojson')
+fetch(`${import.meta.env.BASE_URL}data/companies.geojson`)
   .then((res) => res.json())
   .then((geojson) => {
     allFeatures = formatGeoJSON.readFeatures(geojson);
