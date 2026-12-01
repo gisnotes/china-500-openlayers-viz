@@ -3,98 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>2026中国企业500强 · OpenLayers 地理可视化</title>
+  <title>2026中国企业500强 · 地理可视化</title>
 </head>
 <body>
-  <div id="app-shell" class="app-shell">
-    <aside class="sidebar">
-      <header class="sidebar-header">
-        <h1>2026中国企业500强</h1>
-        <p class="subtitle">企业总部地理分布与营业收入可视化</p>
-        <div class="stats-grid">
-          <div class="stat-card">
-            <span class="stat-label">上榜企业</span>
-            <strong id="stat-count">500</strong>
-          </div>
-          <div class="stat-card">
-            <span class="stat-label">总营收(万亿)</span>
-            <strong id="stat-rev">--</strong>
-          </div>
-          <div class="stat-card">
-            <span class="stat-label">覆盖城市</span>
-            <strong id="stat-cities">--</strong>
-          </div>
-        </div>
-      </header>
-
-      <section class="controls-panel">
-        <div class="control-group">
-          <label class="control-label">图层模式</label>
-          <div class="el-segmented" id="mode-switcher" role="radiogroup" aria-label="图层模式">
-            <div class="el-segmented__group">
-              <div class="el-segmented__item-selected"></div>
-              <button type="button" data-mode="cluster" class="el-segmented__item is-selected">聚合分布</button>
-              <button type="button" data-mode="webgl" class="el-segmented__item">WebGL 点位</button>
-              <button type="button" data-mode="heatmap" class="el-segmented__item">营收热力图</button>
-            </div>
-          </div>
-        </div>
-
-        <div class="control-group">
-          <label class="control-label">排名区间</label>
-          <div class="chips" id="tier-filter">
-            <button type="button" data-min="1" data-max="500" class="chip active">全部 500</button>
-            <button type="button" data-min="1" data-max="50" class="chip">Top 50</button>
-            <button type="button" data-min="1" data-max="100" class="chip">Top 100</button>
-            <button type="button" data-min="101" data-max="300" class="chip">101–300</button>
-            <button type="button" data-min="301" data-max="500" class="chip">301–500</button>
-          </div>
-        </div>
-
-        <div class="control-group">
-          <label class="control-label">省份筛选与搜索</label>
-          <div class="filter-row">
-            <select id="province-filter">
-              <option value="all">全部省份 (500)</option>
-            </select>
-            <input
-              id="search-input"
-              type="search"
-              placeholder="搜索企业、城市或排名..."
-              autocomplete="off"
-            />
-          </div>
-        </div>
-      </section>
-
-      <div id="company-list" class="company-list"></div>
-    </aside>
-
-    <main class="map-container">
-      <div id="map" class="map" tabindex="0"></div>
-      <div class="basemap-floating">
-        <div class="el-segmented" id="basemap-switcher" role="radiogroup" aria-label="底图切换">
-          <div class="el-segmented__group">
-            <div class="el-segmented__item-selected"></div>
-            <button type="button" data-basemap="tdt-vec" class="el-segmented__item is-selected">矢量</button>
-            <button type="button" data-basemap="tdt-img" class="el-segmented__item">影像</button>
-          </div>
-        </div>
-      </div>
-      <div id="legend" class="legend">
-        <div class="legend-title">排名图例</div>
-        <div class="legend-row"><span class="dot" style="background:#ef4444"></span> 1 – 50 名</div>
-        <div class="legend-row"><span class="dot" style="background:#f97316"></span> 51 – 200 名</div>
-        <div class="legend-row"><span class="dot" style="background:#3b82f6"></span> 201 – 500 名</div>
-      </div>
-    </main>
-
-    <div id="popup" class="ol-popup">
-      <button type="button" id="popup-closer" class="ol-popup-closer" aria-label="关闭">×</button>
-      <div id="popup-content"></div>
-    </div>
-  </div>
-
+  <div id="app"></div>
   <script type="module" src="/src/main.js"></script>
 </body>
 </html>

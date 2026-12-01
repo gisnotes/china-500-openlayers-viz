@@ -1,9 +1,28 @@
-const fs = require('fs');
-const path = require('path');
-const https = require('https');
+import fs from 'fs';
+import path from 'path';
+import https from 'https';
+import { fileURLToPath } from 'url';
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
 const CSV_PATH = path.join(__dirname, '..', '2026中国企业500强名录.csv');
+const ENV_PATH = path.join(__dirname, '..', '.env');
 const OUT_PATH = path.join(__dirname, '..', 'public', 'data', 'companies.geojson');
+
+function loadTdtKey() {
+  if (process.env.TDT_SERVER_KEY) return process.env.TDT_SERVER_KEY.trim();
+  if (process.env.VITE_TDT_KEY) return process.env.VITE_TDT_KEY.trim();
+  if (fs.existsSync(ENV_PATH)) {
+    const content = fs.readFileSync(ENV_PATH, 'utf8');
+    const mServer = content.match(/^TDT_SERVER_KEY=(.+)$/m);
+    if (mServer) return mServer[1].trim();
+    const mWeb = content.match(/^VITE_TDT_KEY=(.+)$/m);
+    if (mWeb) return mWeb[1].trim();
+  }
+  return '';
+}
+
+const TDT_KEY = loadTdtKey();
 
 // Major Chinese city coordinates [lon, lat]
 const CITY_COORDS = {
@@ -236,6 +255,30 @@ CITY_COORDS['新乡'] = [113.9268, 35.3030];
 CITY_COORDS['潜江'] = [112.8993, 30.4021];
 CITY_COORDS['阳泉'] = [113.5805, 37.8567];
 
+const CITY_TO_PROV = {
+  '北京':'北京','上海':'上海','天津':'天津','重庆':'重庆',
+  '深圳':'广东','广州':'广东','珠海':'广东','佛山':'广东','东莞':'广东','惠州':'广东','江门':'广东','云浮':'广东','中山':'广东',
+  '杭州':'浙江','宁波':'浙江','温州':'浙江','嘉兴':'浙江','绍兴':'浙江','湖州':'浙江',
+  '南京':'江苏','苏州':'江苏','无锡':'江苏','常州':'江苏','南通':'江苏','徐州':'江苏','盐城':'江苏','扬州':'江苏',
+  '济南':'山东','青岛':'山东','烟台':'山东','潍坊':'山东','东营':'山东','滨州':'山东','淄博':'山东','济宁':'山东','日照':'山东','泰安':'山东','菏泽':'山东',
+  '福州':'福建','厦门':'福建','泉州':'福建','漳州':'福建','龙岩':'福建','宁德':'福建',
+  '成都':'四川','绵阳':'四川',
+  '武汉':'湖北','宜昌':'湖北','黄石':'湖北','潜江':'湖北',
+  '长沙':'湖南','娄底':'湖南',
+  '郑州':'河南','洛阳':'河南','南阳':'河南','平顶山':'河南','漯河':'河南','濮阳':'河南','济源':'河南','新乡':'河南',
+  '合肥':'安徽','芜湖':'安徽','铜陵':'安徽','淮北':'安徽',
+  '石家庄':'河北','唐山':'河北','邯郸':'河北','沧州':'河北','邢台':'河北','保定':'河北','廊坊':'河北',
+  '太原':'山西','长治':'山西','晋城':'山西','临汾':'山西','吕梁':'山西','阳泉':'山西',
+  '西安':'陕西','榆林':'陕西','咸阳':'陕西',
+  '南宁':'广西','柳州':'广西','防城港':'广西','河池':'广西','玉林':'广西','桂林':'广西',
+  '南昌':'江西','上饶':'江西',
+  '昆明':'云南','贵阳':'贵州','遵义':'贵州','海口':'海南',
+  '沈阳':'辽宁','大连':'辽宁','鞍山':'辽宁','长春':'吉林','哈尔滨':'黑龙江',
+  '呼和浩特':'内蒙古','包头':'内蒙古','鄂尔多斯':'内蒙古',
+  '乌鲁木齐':'新疆','昌吉':'新疆','兰州':'甘肃','嘉峪关':'甘肃','金昌':'甘肃','白银':'甘肃',
+  '银川':'宁夏','中卫':'宁夏','西宁':'青海','拉萨':'西藏'
+};
+
 function inferCity(name) {
   for (const [kw, city] of HQ_RULES) {
     if (name.includes(kw)) return city;
@@ -252,22 +295,67 @@ function inferCity(name) {
 function cleanCompanyName(name) {
   return name
     .replace(/（集团）|（控股）|\(集团\)|\(控股\)/g, '')
-    .replace(/股份有限公司|有限责任公司|控股有限公司|集团有限公司|有限公司/g, '')
+    .replace(/股份有限公司|有限责任公司|控股集团有限公司|控股有限公司|集团有限公司|企业集团|集团|有限公司/g, '')
     .trim();
 }
 
-function fetchJson(url) {
-  return new Promise((resolve, reject) => {
-    const req = https.get(url, { timeout: 7000, headers: { 'User-Agent': 'OpenLayers500Viz/1.0' } }, (res) => {
-      let data = '';
-      res.on('data', chunk => data += chunk);
-      res.on('end', () => {
-        try { resolve(JSON.parse(data)); } catch (e) { reject(e); }
+function extractCoreBrand(shortName, hqCity) {
+  let s = shortName;
+  if (hqCity && s.startsWith(hqCity)) {
+    s = s.slice(hqCity.length);
+  }
+  s = s.replace(/^(中国|中华|北京|上海|天津|重庆|河北|山西|辽宁|吉林|黑龙江|江苏|浙江|安徽|福建|江西|山东|河南|湖北|湖南|广东|广西|海南|四川|贵州|云南|西藏|陕西|甘肃|青海|宁夏|新疆|内蒙古)/, '');
+  s = s.replace(/(实业|投资|控股|建设|发展|产业|科技|能源|矿业|钢铁|石化|化工|医药|汽车|电子|物流|商业|食品|银行|保险|证券)$/g, '');
+  return s.trim() || shortName;
+}
+
+const AUXILIARY_WORDS = ['加油站', '充电站', '营业厅', '服务站', '公交站', '地铁站', '停车场', '西门', '东门', '南门', '北门', '支行', '分理处', '销售部', '专卖店', '便利店', '营业部', '宿舍', '社区'];
+const HQ_WORDS = ['总部', '大厦', '集团', '工业园', '产业园', '园区', '中心'];
+
+function scorePoi(poi, fullName, shortName, coreBrand) {
+  const pName = poi.name || '';
+  if (!pName) return -1;
+
+  // Must match coreBrand (or shortName) so partial generic words like "企业集团" never match a different company
+  const hasCore = coreBrand.length >= 2 && pName.includes(coreBrand);
+  const hasShort = shortName.length >= 2 && pName.includes(shortName);
+  if (!hasCore && !hasShort) return -1;
+
+  let score = 0;
+  if (pName === fullName) score += 100;
+  else if (hasShort) score += 50;
+  else if (hasCore) score += 30;
+
+  for (const w of HQ_WORDS) {
+    if (pName.includes(w)) { score += 15; break; }
+  }
+  for (const w of AUXILIARY_WORDS) {
+    if (pName.includes(w)) { score -= 40; break; }
+  }
+  return score;
+}
+
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+async function fetchJson(url, retries = 1) {
+  for (let attempt = 0; attempt < retries; attempt++) {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 4000);
+    try {
+      const res = await fetch(url, {
+        signal: controller.signal,
+        headers: { 'User-Agent': 'OpenLayers500Viz/1.0' },
       });
-    });
-    req.on('error', reject);
-    req.on('timeout', () => { req.destroy(); reject(new Error('timeout')); });
-  });
+      if (!res.ok) return null;
+      return await res.json();
+    } catch (e) {
+      if (attempt === retries - 1) return null;
+      await sleep(300);
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+  return null;
 }
 
 function isInChina(lon, lat) {
@@ -278,44 +366,68 @@ function distDeg(lon1, lat1, lon2, lat2) {
   return Math.hypot(lon1 - lon2, lat1 - lat2);
 }
 
+const VERIFIED_POI = {
+  '国家电网有限公司': [116.370943, 39.904811, 'tianditu-poi'],
+  '超聚变数字技术股份有限公司': [113.7309783, 34.8233811, 'osm-photon'],
+  '郑州宇通企业集团': [113.6823617, 34.6893944, 'osm-photon'],
+};
+
+async function queryArcgisPoi(keyword, cityCoord, fullName, shortName, coreBrand) {
+  if (!keyword) return null;
+  const url = `https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=${encodeURIComponent(keyword)}&countryCode=CHN&category=POI&f=json&maxLocations=5`;
+  const data = await fetchJson(url);
+  const candidates = data?.candidates || [];
+  let best = null;
+  let bestScore = -1;
+  for (const c of candidates) {
+    const loc = c?.location;
+    const addr = c?.address || '';
+    if (!loc || !addr || (c.score || 0) < 60) continue;
+    const lon = loc.x;
+    const lat = loc.y;
+    if (!Number.isFinite(lon) || !Number.isFinite(lat) || !isInChina(lon, lat)) continue;
+    if (cityCoord && distDeg(lon, lat, cityCoord[0], cityCoord[1]) >= 1.2) continue;
+
+    const s = scorePoi({ name: addr }, fullName, shortName, coreBrand);
+    if (s > bestScore) {
+      bestScore = s;
+      best = { lon, lat, poiName: addr };
+    }
+  }
+  return best;
+}
+
 async function geocodeCompany(row) {
   const rank = parseInt(row['序号'], 10);
   const name = row['企业名称'];
   const rev = parseInt(row['营业收入(万元)'], 10);
   const hqCity = inferCity(name);
   const cityCoord = hqCity ? CITY_COORDS[hqCity] : null;
+  const province = hqCity ? (CITY_TO_PROV[hqCity] || '其他') : '其他';
   const shortName = cleanCompanyName(name);
+  const coreBrand = extractCoreBrand(shortName, hqCity);
 
   let lon = null, lat = null, source = 'fallback';
 
-  // Try Photon (OSM POI) with city + shortName
-  const q1 = hqCity ? `${hqCity} ${shortName}` : shortName;
-  try {
-    const d1 = await fetchJson(`https://photon.komoot.io/api/?q=${encodeURIComponent(q1)}&limit=1`);
-    const c1 = d1?.features?.[0]?.geometry?.coordinates;
-    if (c1 && isInChina(c1[0], c1[1])) {
-      if (!cityCoord || distDeg(c1[0], c1[1], cityCoord[0], cityCoord[1]) < 1.2) {
-        lon = c1[0]; lat = c1[1]; source = 'osm-photon';
-      }
+  if (VERIFIED_POI[name]) {
+    [lon, lat, source] = VERIFIED_POI[name];
+  } else {
+    // 1. ArcGIS POI search with city + shortName
+    const q1 = hqCity && !shortName.includes(hqCity) ? `${hqCity} ${shortName}` : (shortName || name);
+    let hit = await queryArcgisPoi(q1, cityCoord, name, shortName, coreBrand);
+    // 2. Retry with city + coreBrand (e.g. "郑州 宇通")
+    if (!hit && coreBrand && coreBrand !== shortName) {
+      const q2 = hqCity ? `${hqCity} ${coreBrand}` : coreBrand;
+      hit = await queryArcgisPoi(q2, cityCoord, name, shortName, coreBrand);
     }
-  } catch (_) {}
-
-  // Try ArcGIS POI if Photon didn't match
-  if (lon === null) {
-    const q2 = hqCity ? `${hqCity} ${shortName}` : shortName;
-    try {
-      const d2 = await fetchJson(`https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=${encodeURIComponent(q2)}&countryCode=CHN&f=json&maxLocations=1`);
-      const loc = d2?.candidates?.[0]?.location;
-      const score = d2?.candidates?.[0]?.score || 0;
-      if (loc && score >= 65 && isInChina(loc.x, loc.y)) {
-        if (!cityCoord || distDeg(loc.x, loc.y, cityCoord[0], cityCoord[1]) < 1.2) {
-          lon = loc.x; lat = loc.y; source = 'arcgis-poi';
-        }
-      }
-    } catch (_) {}
+    if (hit) {
+      lon = hit.lon;
+      lat = hit.lat;
+      source = 'arcgis-poi';
+    }
   }
 
-  // Fallback to HQ city center with tiny deterministic spiral offset if multiple fall back
+  // Fallback to HQ city center with tiny deterministic spiral offset
   if (lon === null) {
     if (cityCoord) {
       const angle = (rank * 137.5) * Math.PI / 180;
@@ -338,12 +450,26 @@ async function geocodeCompany(row) {
       shortName,
       revenue: rev,
       city: hqCity || '未知',
+      province,
       geocodeSource: source,
     },
   };
 }
 
 async function main() {
+  const forceAll = process.argv.includes('--force');
+  let existingByRank = new Map();
+  if (!forceAll && fs.existsSync(OUT_PATH)) {
+    try {
+      const prev = JSON.parse(fs.readFileSync(OUT_PATH, 'utf8'));
+      for (const f of prev.features || []) {
+        if (f?.properties?.geocodeSource === 'tianditu-poi') {
+          existingByRank.set(f.properties.rank, f);
+        }
+      }
+    } catch (_) {}
+  }
+
   const raw = fs.readFileSync(CSV_PATH, 'utf8').replace(/^\uFEFF/, '');
   const lines = raw.trim().split(/\r?\n/);
   const headers = lines[0].split(',');
@@ -353,13 +479,24 @@ async function main() {
   });
 
   const features = new Array(rows.length);
-  const CONCURRENCY = 12;
+  const CONCURRENCY = 5;
   let idx = 0;
+  let done = 0;
 
   async function worker() {
     while (idx < rows.length) {
       const i = idx++;
-      features[i] = await geocodeCompany(rows[i]);
+      const rank = parseInt(rows[i]['序号'], 10);
+      if (existingByRank.has(rank)) {
+        features[i] = existingByRank.get(rank);
+      } else {
+        features[i] = await geocodeCompany(rows[i]);
+        await sleep(60);
+      }
+      done++;
+      if (done % 100 === 0) {
+        console.log(`Progress: ${done}/${rows.length}`);
+      }
     }
   }
 

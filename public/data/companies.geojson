@@ -7,8 +7,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          115.946716,
-          39.679956
+          116.370943,
+          39.904811
         ]
       },
       "properties": {
@@ -17,8 +17,8 @@
         "shortName": "国家电网",
         "revenue": 399182896,
         "city": "北京",
-        "geocodeSource": "osm-photon",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "tianditu-poi"
       }
     },
     {
@@ -37,8 +37,8 @@
         "shortName": "中国石油天然气",
         "revenue": 288892087,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -47,8 +47,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          116.430219,
-          39.923884
+          116.411026,
+          40.058251
         ]
       },
       "properties": {
@@ -57,8 +57,8 @@
         "shortName": "中国石油化工",
         "revenue": 261654695,
         "city": "北京",
-        "geocodeSource": "osm-photon",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "arcgis-poi"
       }
     },
     {
@@ -77,8 +77,8 @@
         "shortName": "中国建筑",
         "revenue": 208214181,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -87,8 +87,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          116.431015,
-          39.889156
+          116.312337,
+          40.074105
         ]
       },
       "properties": {
@@ -97,8 +97,8 @@
         "shortName": "中国工商银行",
         "revenue": 151365100,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "arcgis-poi"
       }
     },
     {
@@ -107,8 +107,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          116.399118,
-          39.93511
+          116.429967,
+          39.883152
         ]
       },
       "properties": {
@@ -117,8 +117,8 @@
         "shortName": "中国农业银行",
         "revenue": 137074400,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "arcgis-poi"
       }
     },
     {
@@ -127,8 +127,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          116.212475,
-          39.905543
+          116.434313,
+          39.886418
         ]
       },
       "properties": {
@@ -137,8 +137,8 @@
         "shortName": "中国建设银行",
         "revenue": 135600300,
         "city": "北京",
-        "geocodeSource": "osm-photon",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "arcgis-poi"
       }
     },
     {
@@ -147,18 +147,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          116.557136,
-          39.785697
+          116.418676,
+          39.908304
         ]
       },
       "properties": {
         "rank": 8,
         "name": "京东集团股份有限公司",
-        "shortName": "京东集团",
+        "shortName": "京东",
         "revenue": 130908500,
         "city": "北京",
-        "geocodeSource": "osm-photon",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -177,8 +177,8 @@
         "shortName": "中国人寿保险公司",
         "revenue": 128095400,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -187,8 +187,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          116.280052,
-          39.957741
+          116.408987,
+          40.055196
         ]
       },
       "properties": {
@@ -197,8 +197,8 @@
         "shortName": "中国银行",
         "revenue": 123328000,
         "city": "北京",
-        "geocodeSource": "osm-photon",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "arcgis-poi"
       }
     },
     {
@@ -207,8 +207,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          113.904847,
-          22.560254
+          114.212876,
+          22.715939
         ]
       },
       "properties": {
@@ -217,8 +217,8 @@
         "shortName": "中国平安保险",
         "revenue": 114025100,
         "city": "深圳",
-        "geocodeSource": "osm-photon",
-        "province": "广东"
+        "province": "广东",
+        "geocodeSource": "arcgis-poi"
       }
     },
     {
@@ -227,8 +227,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          116.371171,
-          39.949247
+          116.383151,
+          39.8902
         ]
       },
       "properties": {
@@ -237,8 +237,8 @@
         "shortName": "中国铁路工程",
         "revenue": 109397098,
         "city": "北京",
-        "geocodeSource": "osm-photon",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -247,8 +247,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          116.438641,
-          39.897274
+          116.349089,
+          39.960024
         ]
       },
       "properties": {
@@ -257,8 +257,8 @@
         "shortName": "中国移动通信",
         "revenue": 105335498,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "arcgis-poi"
       }
     },
     {
@@ -277,8 +277,8 @@
         "shortName": "中国铁道建筑",
         "revenue": 103147835,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -287,18 +287,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          120.153534,
-          30.262203
+          120.015559,
+          30.282796
         ]
       },
       "properties": {
         "rank": 15,
         "name": "阿里巴巴集团控股有限公司",
-        "shortName": "阿里巴巴集团",
+        "shortName": "阿里巴巴",
         "revenue": 102367000,
         "city": "杭州",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "arcgis-poi"
       }
     },
     {
@@ -317,8 +317,8 @@
         "shortName": "中国中信",
         "revenue": 100106776,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -337,8 +337,8 @@
         "shortName": "中国交通建设",
         "revenue": 96378616,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -347,8 +347,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          114.074871,
-          22.526129
+          113.94818,
+          22.544613
         ]
       },
       "properties": {
@@ -357,8 +357,8 @@
         "shortName": "中国华润",
         "revenue": 95804925,
         "city": "深圳",
-        "geocodeSource": "hq-city",
-        "province": "广东"
+        "province": "广东",
+        "geocodeSource": "arcgis-poi"
       }
     },
     {
@@ -377,8 +377,8 @@
         "shortName": "恒力",
         "revenue": 89906901,
         "city": "苏州",
-        "geocodeSource": "hq-city",
-        "province": "江苏"
+        "province": "江苏",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -387,8 +387,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          114.037331,
-          22.518587
+          114.062024,
+          22.653126
         ]
       },
       "properties": {
@@ -397,8 +397,8 @@
         "shortName": "华为投资",
         "revenue": 88094100,
         "city": "深圳",
-        "geocodeSource": "hq-city",
-        "province": "广东"
+        "province": "广东",
+        "geocodeSource": "arcgis-poi"
       }
     },
     {
@@ -417,8 +417,8 @@
         "shortName": "中国海洋石油",
         "revenue": 86909433,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -427,8 +427,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          113.25457,
-          23.135983
+          113.284339,
+          23.107363
         ]
       },
       "properties": {
@@ -437,8 +437,8 @@
         "shortName": "中国南方电网",
         "revenue": 85387227,
         "city": "广州",
-        "geocodeSource": "hq-city",
-        "province": "广东"
+        "province": "广东",
+        "geocodeSource": "arcgis-poi"
       }
     },
     {
@@ -457,8 +457,8 @@
         "shortName": "山东能源",
         "revenue": 83778864,
         "city": "济南",
-        "geocodeSource": "hq-city",
-        "province": "山东"
+        "province": "山东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -477,8 +477,8 @@
         "shortName": "比亚迪",
         "revenue": 80396495,
         "city": "深圳",
-        "geocodeSource": "hq-city",
-        "province": "广东"
+        "province": "广东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -497,8 +497,8 @@
         "shortName": "腾讯",
         "revenue": 75176600,
         "city": "深圳",
-        "geocodeSource": "hq-city",
-        "province": "广东"
+        "province": "广东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -517,8 +517,8 @@
         "shortName": "中国五矿",
         "revenue": 74852133,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -537,8 +537,8 @@
         "shortName": "中国宝武钢铁",
         "revenue": 74018662,
         "city": "上海",
-        "geocodeSource": "hq-city",
-        "province": "上海"
+        "province": "上海",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -557,8 +557,8 @@
         "shortName": "中国电力建设",
         "revenue": 73208959,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -574,11 +574,11 @@
       "properties": {
         "rank": 29,
         "name": "国家能源投资集团有限责任公司",
-        "shortName": "国家能源投资集团",
+        "shortName": "国家能源投资",
         "revenue": 70686362,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -597,8 +597,8 @@
         "shortName": "厦门建发",
         "revenue": 69740850,
         "city": "厦门",
-        "geocodeSource": "hq-city",
-        "province": "福建"
+        "province": "福建",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -614,11 +614,11 @@
       "properties": {
         "rank": 31,
         "name": "浙江荣盛控股集团有限公司",
-        "shortName": "浙江荣盛控股",
+        "shortName": "浙江荣盛",
         "revenue": 68161503,
         "city": "杭州",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -627,8 +627,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          116.411568,
-          39.927835
+          116.356687,
+          40.181137
         ]
       },
       "properties": {
@@ -637,8 +637,8 @@
         "shortName": "中国邮政",
         "revenue": 67718928,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "arcgis-poi"
       }
     },
     {
@@ -654,11 +654,11 @@
       "properties": {
         "rank": 33,
         "name": "中国人民保险集团股份有限公司",
-        "shortName": "中国人民保险集团",
+        "shortName": "中国人民保险",
         "revenue": 66904400,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -674,11 +674,11 @@
       "properties": {
         "rank": 34,
         "name": "上海汽车集团股份有限公司",
-        "shortName": "上海汽车集团",
+        "shortName": "上海汽车",
         "revenue": 65624381,
         "city": "上海",
-        "geocodeSource": "hq-city",
-        "province": "上海"
+        "province": "上海",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -697,8 +697,8 @@
         "shortName": "中国医药",
         "revenue": 64223609,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -717,8 +717,8 @@
         "shortName": "中国电信",
         "revenue": 63704877,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -734,11 +734,11 @@
       "properties": {
         "rank": 37,
         "name": "浙江吉利控股集团有限公司",
-        "shortName": "浙江吉利控股",
+        "shortName": "浙江吉利",
         "revenue": 63155474,
         "city": "杭州",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -757,8 +757,8 @@
         "shortName": "联想控股",
         "revenue": 60594512,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -774,11 +774,11 @@
       "properties": {
         "rank": 39,
         "name": "物产中大集团股份有限公司",
-        "shortName": "物产中大集团",
+        "shortName": "物产中大",
         "revenue": 59646252,
         "city": "杭州",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -797,8 +797,8 @@
         "shortName": "山东魏桥创业",
         "revenue": 59156453,
         "city": "滨州",
-        "geocodeSource": "hq-city",
-        "province": "山东"
+        "province": "山东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -817,8 +817,8 @@
         "shortName": "中粮",
         "revenue": 58906372,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -834,11 +834,11 @@
       "properties": {
         "rank": 42,
         "name": "盛虹控股集团有限公司",
-        "shortName": "盛虹控股",
+        "shortName": "盛虹",
         "revenue": 58802777,
         "city": "苏州",
-        "geocodeSource": "hq-city",
-        "province": "江苏"
+        "province": "江苏",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -857,8 +857,8 @@
         "shortName": "江西铜业",
         "revenue": 57851987,
         "city": "南昌",
-        "geocodeSource": "hq-city",
-        "province": "江西"
+        "province": "江西",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -877,8 +877,8 @@
         "shortName": "太平洋建设",
         "revenue": 56993501,
         "city": "乌鲁木齐",
-        "geocodeSource": "hq-city",
-        "province": "新疆"
+        "province": "新疆",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -897,8 +897,8 @@
         "shortName": "中国第一汽车",
         "revenue": 53474735,
         "city": "长春",
-        "geocodeSource": "hq-city",
-        "province": "吉林"
+        "province": "吉林",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -917,8 +917,8 @@
         "shortName": "交通银行",
         "revenue": 51597300,
         "city": "上海",
-        "geocodeSource": "hq-city",
-        "province": "上海"
+        "province": "上海",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -937,8 +937,8 @@
         "shortName": "浙江恒逸",
         "revenue": 50156564,
         "city": "杭州",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -957,8 +957,8 @@
         "shortName": "中国铝业",
         "revenue": 49529869,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -977,8 +977,8 @@
         "shortName": "中国保利",
         "revenue": 48962972,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -994,11 +994,11 @@
       "properties": {
         "rank": 50,
         "name": "金川集团股份有限公司",
-        "shortName": "金川集团",
+        "shortName": "金川",
         "revenue": 48959849,
         "city": "金昌",
-        "geocodeSource": "hq-city",
-        "province": "甘肃"
+        "province": "甘肃",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -1007,8 +1007,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          114.042037,
-          22.545188
+          113.873997,
+          22.561528
         ]
       },
       "properties": {
@@ -1017,8 +1017,8 @@
         "shortName": "招商银行",
         "revenue": 48229700,
         "city": "深圳",
-        "geocodeSource": "hq-city",
-        "province": "广东"
+        "province": "广东",
+        "geocodeSource": "arcgis-poi"
       }
     },
     {
@@ -1037,8 +1037,8 @@
         "shortName": "中国兵器工业",
         "revenue": 47404673,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -1057,8 +1057,8 @@
         "shortName": "厦门象屿",
         "revenue": 46387389,
         "city": "厦门",
-        "geocodeSource": "hq-city",
-        "province": "福建"
+        "province": "福建",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -1074,11 +1074,11 @@
       "properties": {
         "rank": 54,
         "name": "美的集团股份有限公司",
-        "shortName": "美的集团",
+        "shortName": "美的",
         "revenue": 45850241,
         "city": "佛山",
-        "geocodeSource": "hq-city",
-        "province": "广东"
+        "province": "广东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -1094,11 +1094,11 @@
       "properties": {
         "rank": 55,
         "name": "小米集团",
-        "shortName": "小米集团",
+        "shortName": "小米",
         "revenue": 45728669,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -1117,8 +1117,8 @@
         "shortName": "中国能源建设",
         "revenue": 45599661,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -1137,8 +1137,8 @@
         "shortName": "中国远洋海运",
         "revenue": 45427446,
         "city": "上海",
-        "geocodeSource": "hq-city",
-        "province": "上海"
+        "province": "上海",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -1157,8 +1157,8 @@
         "shortName": "中国太平洋保险",
         "revenue": 43515638,
         "city": "上海",
-        "geocodeSource": "hq-city",
-        "province": "上海"
+        "province": "上海",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -1174,11 +1174,11 @@
       "properties": {
         "rank": 59,
         "name": "陕西煤业化工集团有限责任公司",
-        "shortName": "陕西煤业化工集团",
+        "shortName": "陕西煤业化工",
         "revenue": 43512967,
         "city": "西安",
-        "geocodeSource": "hq-city",
-        "province": "陕西"
+        "province": "陕西",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -1194,11 +1194,11 @@
       "properties": {
         "rank": 60,
         "name": "厦门国贸控股集团有限公司",
-        "shortName": "厦门国贸控股",
+        "shortName": "厦门国贸",
         "revenue": 43338899,
         "city": "厦门",
-        "geocodeSource": "hq-city",
-        "province": "福建"
+        "province": "福建",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -1217,8 +1217,8 @@
         "shortName": "招商局",
         "revenue": 43261244,
         "city": "深圳",
-        "geocodeSource": "hq-city",
-        "province": "广东"
+        "province": "广东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -1234,11 +1234,11 @@
       "properties": {
         "rank": 62,
         "name": "青山控股集团有限公司",
-        "shortName": "青山控股",
+        "shortName": "青山",
         "revenue": 43220015,
         "city": "温州",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -1257,8 +1257,8 @@
         "shortName": "拼多多控股公司",
         "revenue": 43184571,
         "city": "上海",
-        "geocodeSource": "hq-city",
-        "province": "上海"
+        "province": "上海",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -1274,11 +1274,11 @@
       "properties": {
         "rank": 64,
         "name": "海尔集团公司",
-        "shortName": "海尔集团公司",
+        "shortName": "海尔公司",
         "revenue": 42683651,
         "city": "青岛",
-        "geocodeSource": "hq-city",
-        "province": "山东"
+        "province": "山东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -1297,8 +1297,8 @@
         "shortName": "宁德时代新能源科技",
         "revenue": 42370183,
         "city": "宁德",
-        "geocodeSource": "hq-city",
-        "province": "福建"
+        "province": "福建",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -1317,8 +1317,8 @@
         "shortName": "河钢",
         "revenue": 41187943,
         "city": "石家庄",
-        "geocodeSource": "hq-city",
-        "province": "河北"
+        "province": "河北",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -1337,8 +1337,8 @@
         "shortName": "国家电力投资",
         "revenue": 40409712,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -1357,8 +1357,8 @@
         "shortName": "中国联合网络通信",
         "revenue": 39351503,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -1377,8 +1377,8 @@
         "shortName": "中国华能",
         "revenue": 38698702,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -1387,8 +1387,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          119.295803,
-          26.06653
+          119.454588,
+          25.998103
         ]
       },
       "properties": {
@@ -1397,8 +1397,8 @@
         "shortName": "兴业银行",
         "revenue": 38136000,
         "city": "福州",
-        "geocodeSource": "hq-city",
-        "province": "福建"
+        "province": "福建",
+        "geocodeSource": "arcgis-poi"
       }
     },
     {
@@ -1414,11 +1414,11 @@
       "properties": {
         "rank": 71,
         "name": "泰康保险集团股份有限公司",
-        "shortName": "泰康保险集团",
+        "shortName": "泰康保险",
         "revenue": 37318808,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -1437,8 +1437,8 @@
         "shortName": "广州汽车工业",
         "revenue": 37258404,
         "city": "广州",
-        "geocodeSource": "hq-city",
-        "province": "广东"
+        "province": "广东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -1457,8 +1457,8 @@
         "shortName": "敬业",
         "revenue": 36911801,
         "city": "石家庄",
-        "geocodeSource": "hq-city",
-        "province": "河北"
+        "province": "河北",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -1477,8 +1477,8 @@
         "shortName": "浙江省交通投资",
         "revenue": 36526885,
         "city": "杭州",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -1497,8 +1497,8 @@
         "shortName": "美团公司",
         "revenue": 36485475,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -1517,8 +1517,8 @@
         "shortName": "中国船舶",
         "revenue": 36382104,
         "city": "上海",
-        "geocodeSource": "hq-city",
-        "province": "上海"
+        "province": "上海",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -1534,11 +1534,11 @@
       "properties": {
         "rank": 77,
         "name": "潍柴控股集团有限公司",
-        "shortName": "潍柴控股",
+        "shortName": "潍柴",
         "revenue": 35621936,
         "city": "潍坊",
-        "geocodeSource": "hq-city",
-        "province": "山东"
+        "province": "山东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -1557,8 +1557,8 @@
         "shortName": "东风汽车",
         "revenue": 35397415,
         "city": "武汉",
-        "geocodeSource": "hq-city",
-        "province": "湖北"
+        "province": "湖北",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -1574,11 +1574,11 @@
       "properties": {
         "rank": 79,
         "name": "紫金矿业集团股份有限公司",
-        "shortName": "紫金矿业集团",
+        "shortName": "紫金矿业",
         "revenue": 34907908,
         "city": "龙岩",
-        "geocodeSource": "hq-city",
-        "province": "福建"
+        "province": "福建",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -1597,8 +1597,8 @@
         "shortName": "立讯精密工业",
         "revenue": 33234444,
         "city": "东莞",
-        "geocodeSource": "hq-city",
-        "province": "广东"
+        "province": "广东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -1617,8 +1617,8 @@
         "shortName": "苏商建设",
         "revenue": 32996574,
         "city": "南京",
-        "geocodeSource": "hq-city",
-        "province": "江苏"
+        "province": "江苏",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -1637,8 +1637,8 @@
         "shortName": "上海浦东发展银行",
         "revenue": 32526900,
         "city": "上海",
-        "geocodeSource": "hq-city",
-        "province": "上海"
+        "province": "上海",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -1654,11 +1654,11 @@
       "properties": {
         "rank": 83,
         "name": "中国通用技术集团控股有限责任公司",
-        "shortName": "中国通用技术集团控股",
+        "shortName": "中国通用技术控股",
         "revenue": 31649422,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -1677,8 +1677,8 @@
         "shortName": "中国华电",
         "revenue": 31203238,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -1687,8 +1687,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          114.046184,
-          22.545697
+          114.065716,
+          22.528123
         ]
       },
       "properties": {
@@ -1697,8 +1697,8 @@
         "shortName": "顺丰控股",
         "revenue": 30822665,
         "city": "深圳",
-        "geocodeSource": "hq-city",
-        "province": "广东"
+        "province": "广东",
+        "geocodeSource": "arcgis-poi"
       }
     },
     {
@@ -1717,8 +1717,8 @@
         "shortName": "中国机械工业",
         "revenue": 30507420,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -1737,8 +1737,8 @@
         "shortName": "希音国际",
         "revenue": 30078368,
         "city": "广州",
-        "geocodeSource": "hq-city",
-        "province": "广东"
+        "province": "广东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -1757,8 +1757,8 @@
         "shortName": "奇瑞汽车",
         "revenue": 30028700,
         "city": "芜湖",
-        "geocodeSource": "hq-city",
-        "province": "安徽"
+        "province": "安徽",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -1774,11 +1774,11 @@
       "properties": {
         "rank": 89,
         "name": "广州工业投资控股集团有限公司",
-        "shortName": "广州工业投资控股",
+        "shortName": "广州工业投资",
         "revenue": 29599527,
         "city": "广州",
-        "geocodeSource": "hq-city",
-        "province": "广东"
+        "province": "广东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -1794,11 +1794,11 @@
       "properties": {
         "rank": 90,
         "name": "晋能控股集团有限公司",
-        "shortName": "晋能控股",
+        "shortName": "晋能",
         "revenue": 29563257,
         "city": "太原",
-        "geocodeSource": "hq-city",
-        "province": "山西"
+        "province": "山西",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -1807,8 +1807,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          117.120449,
-          36.643208
+          116.902792,
+          36.669456
         ]
       },
       "properties": {
@@ -1817,8 +1817,8 @@
         "shortName": "山东高速",
         "revenue": 29458576,
         "city": "济南",
-        "geocodeSource": "hq-city",
-        "province": "山东"
+        "province": "山东",
+        "geocodeSource": "arcgis-poi"
       }
     },
     {
@@ -1837,8 +1837,8 @@
         "shortName": "中国建材",
         "revenue": 29451824,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -1857,8 +1857,8 @@
         "shortName": "陕西延长石油",
         "revenue": 29334568,
         "city": "西安",
-        "geocodeSource": "hq-city",
-        "province": "陕西"
+        "province": "陕西",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -1877,8 +1877,8 @@
         "shortName": "南山",
         "revenue": 28601498,
         "city": "烟台",
-        "geocodeSource": "hq-city",
-        "province": "山东"
+        "province": "山东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -1894,11 +1894,11 @@
       "properties": {
         "rank": 95,
         "name": "广东省广新控股集团有限公司",
-        "shortName": "广东省广新控股",
+        "shortName": "广东省广新",
         "revenue": 28598575,
         "city": "广州",
-        "geocodeSource": "hq-city",
-        "province": "广东"
+        "province": "广东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -1917,8 +1917,8 @@
         "shortName": "中国中车",
         "revenue": 28393035,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -1934,11 +1934,11 @@
       "properties": {
         "rank": 97,
         "name": "上海医药集团股份有限公司",
-        "shortName": "上海医药集团",
+        "shortName": "上海医药",
         "revenue": 28357960,
         "city": "上海",
-        "geocodeSource": "hq-city",
-        "province": "上海"
+        "province": "上海",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -1957,8 +1957,8 @@
         "shortName": "北京汽车",
         "revenue": 28314151,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -1977,8 +1977,8 @@
         "shortName": "新华人寿保险",
         "revenue": 28304700,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -1997,8 +1997,8 @@
         "shortName": "杭州钢铁",
         "revenue": 28201501,
         "city": "杭州",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -2017,8 +2017,8 @@
         "shortName": "杭州市实业投资",
         "revenue": 27859149,
         "city": "杭州",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -2037,8 +2037,8 @@
         "shortName": "深圳市投资",
         "revenue": 27790379,
         "city": "深圳",
-        "geocodeSource": "hq-city",
-        "province": "广东"
+        "province": "广东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -2057,8 +2057,8 @@
         "shortName": "山东黄金",
         "revenue": 27267471,
         "city": "济南",
-        "geocodeSource": "hq-city",
-        "province": "山东"
+        "province": "山东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -2077,8 +2077,8 @@
         "shortName": "广州市建筑",
         "revenue": 27180720,
         "city": "广州",
-        "geocodeSource": "hq-city",
-        "province": "广东"
+        "province": "广东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -2097,8 +2097,8 @@
         "shortName": "海亮",
         "revenue": 26934048,
         "city": "杭州",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -2114,11 +2114,11 @@
       "properties": {
         "rank": 106,
         "name": "铜陵有色金属集团控股有限公司",
-        "shortName": "铜陵有色金属集团",
+        "shortName": "铜陵有色金属",
         "revenue": 26875581,
         "city": "铜陵",
-        "geocodeSource": "hq-city",
-        "province": "安徽"
+        "province": "安徽",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -2134,11 +2134,11 @@
       "properties": {
         "rank": 107,
         "name": "蜀道投资集团有限责任公司",
-        "shortName": "蜀道投资集团",
+        "shortName": "蜀道投资",
         "revenue": 26747876,
         "city": "成都",
-        "geocodeSource": "hq-city",
-        "province": "四川"
+        "province": "四川",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -2154,11 +2154,11 @@
       "properties": {
         "rank": 108,
         "name": "中国平煤神马控股集团有限公司",
-        "shortName": "中国平煤神马控股",
+        "shortName": "中国平煤神马",
         "revenue": 26674895,
         "city": "平顶山",
-        "geocodeSource": "hq-city",
-        "province": "河南"
+        "province": "河南",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -2167,8 +2167,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          116.391186,
-          39.886505
+          116.330706,
+          40.078084
         ]
       },
       "properties": {
@@ -2177,8 +2177,8 @@
         "shortName": "中国民生银行",
         "revenue": 26622300,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "arcgis-poi"
       }
     },
     {
@@ -2197,8 +2197,8 @@
         "shortName": "江苏沙钢",
         "revenue": 26581871,
         "city": "苏州",
-        "geocodeSource": "hq-city",
-        "province": "江苏"
+        "province": "江苏",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -2217,8 +2217,8 @@
         "shortName": "中国电子信息产业",
         "revenue": 26580466,
         "city": "深圳",
-        "geocodeSource": "hq-city",
-        "province": "广东"
+        "province": "广东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -2237,8 +2237,8 @@
         "shortName": "冀南钢铁",
         "revenue": 26508195,
         "city": "邯郸",
-        "geocodeSource": "hq-city",
-        "province": "河北"
+        "province": "河北",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -2257,8 +2257,8 @@
         "shortName": "中国大唐",
         "revenue": 26000296,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -2277,8 +2277,8 @@
         "shortName": "湖南钢铁",
         "revenue": 25604305,
         "city": "长沙",
-        "geocodeSource": "hq-city",
-        "province": "湖南"
+        "province": "湖南",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -2297,8 +2297,8 @@
         "shortName": "通威",
         "revenue": 25589465,
         "city": "成都",
-        "geocodeSource": "hq-city",
-        "province": "四川"
+        "province": "四川",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -2317,8 +2317,8 @@
         "shortName": "德龙钢铁产业",
         "revenue": 25103394,
         "city": "邢台",
-        "geocodeSource": "hq-city",
-        "province": "河北"
+        "province": "河北",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -2337,8 +2337,8 @@
         "shortName": "中国核工业",
         "revenue": 24977312,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -2357,8 +2357,8 @@
         "shortName": "广州医药",
         "revenue": 24951193,
         "city": "广州",
-        "geocodeSource": "hq-city",
-        "province": "广东"
+        "province": "广东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -2374,11 +2374,11 @@
       "properties": {
         "rank": 119,
         "name": "新希望控股集团有限公司",
-        "shortName": "新希望控股",
+        "shortName": "新希望",
         "revenue": 24770252,
         "city": "成都",
-        "geocodeSource": "hq-city",
-        "province": "四川"
+        "province": "四川",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -2397,8 +2397,8 @@
         "shortName": "北京建龙重工",
         "revenue": 24583584,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -2407,8 +2407,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          122.998063,
-          41.124121
+          122.99133,
+          41.15289
         ]
       },
       "properties": {
@@ -2417,8 +2417,8 @@
         "shortName": "鞍钢",
         "revenue": 24361705,
         "city": "鞍山",
-        "geocodeSource": "hq-city",
-        "province": "辽宁"
+        "province": "辽宁",
+        "geocodeSource": "arcgis-poi"
       }
     },
     {
@@ -2437,8 +2437,8 @@
         "shortName": "广西投资",
         "revenue": 24006232,
         "city": "南宁",
-        "geocodeSource": "hq-city",
-        "province": "广西"
+        "province": "广西",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -2457,8 +2457,8 @@
         "shortName": "万科企业",
         "revenue": 23343278,
         "city": "深圳",
-        "geocodeSource": "hq-city",
-        "province": "广东"
+        "province": "广东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -2467,8 +2467,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          117.102102,
-          36.672649
+          117.20325,
+          36.741287
         ]
       },
       "properties": {
@@ -2477,8 +2477,8 @@
         "shortName": "中国重型汽车",
         "revenue": 23026849,
         "city": "济南",
-        "geocodeSource": "hq-city",
-        "province": "山东"
+        "province": "山东",
+        "geocodeSource": "arcgis-poi"
       }
     },
     {
@@ -2497,8 +2497,8 @@
         "shortName": "中国航空油料",
         "revenue": 22988205,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -2514,11 +2514,11 @@
       "properties": {
         "rank": 126,
         "name": "桐昆控股集团有限公司",
-        "shortName": "桐昆控股",
+        "shortName": "桐昆",
         "revenue": 22722435,
         "city": "嘉兴",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -2537,8 +2537,8 @@
         "shortName": "北京嘀嘀无限科技发展",
         "revenue": 22670143,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -2547,8 +2547,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          115.477057,
-          38.863615
+          114.378065,
+          39.172935
         ]
       },
       "properties": {
@@ -2557,8 +2557,8 @@
         "shortName": "长城汽车",
         "revenue": 22282423,
         "city": "保定",
-        "geocodeSource": "hq-city",
-        "province": "河北"
+        "province": "河北",
+        "geocodeSource": "arcgis-poi"
       }
     },
     {
@@ -2577,8 +2577,8 @@
         "shortName": "亨通",
         "revenue": 22022785,
         "city": "苏州",
-        "geocodeSource": "hq-city",
-        "province": "江苏"
+        "province": "江苏",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -2594,11 +2594,11 @@
       "properties": {
         "rank": 130,
         "name": "天能控股集团有限公司",
-        "shortName": "天能控股",
+        "shortName": "天能",
         "revenue": 21680916,
         "city": "湖州",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -2614,11 +2614,11 @@
       "properties": {
         "rank": 131,
         "name": "万向集团公司",
-        "shortName": "万向集团公司",
+        "shortName": "万向公司",
         "revenue": 21538557,
         "city": "杭州",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -2637,8 +2637,8 @@
         "shortName": "首钢",
         "revenue": 21381683,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -2657,8 +2657,8 @@
         "shortName": "浪潮",
         "revenue": 21359262,
         "city": "济南",
-        "geocodeSource": "hq-city",
-        "province": "山东"
+        "province": "山东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -2674,11 +2674,11 @@
       "properties": {
         "rank": 134,
         "name": "海信集团控股股份有限公司",
-        "shortName": "海信集团控股",
+        "shortName": "海信控股",
         "revenue": 21351462,
         "city": "青岛",
-        "geocodeSource": "hq-city",
-        "province": "山东"
+        "province": "山东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -2697,8 +2697,8 @@
         "shortName": "中国化学工程",
         "revenue": 21153415,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -2714,11 +2714,11 @@
       "properties": {
         "rank": 136,
         "name": "洛阳栾川钼业集团股份有限公司",
-        "shortName": "洛阳栾川钼业集团",
+        "shortName": "洛阳栾川钼业",
         "revenue": 20668365,
         "city": "洛阳",
-        "geocodeSource": "hq-city",
-        "province": "河南"
+        "province": "河南",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -2734,11 +2734,11 @@
       "properties": {
         "rank": 137,
         "name": "上海建工集团股份有限公司",
-        "shortName": "上海建工集团",
+        "shortName": "上海建工",
         "revenue": 20599661,
         "city": "上海",
-        "geocodeSource": "hq-city",
-        "province": "上海"
+        "province": "上海",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -2747,18 +2747,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          116.400153,
-          39.877154
+          116.510286,
+          39.776745
         ]
       },
       "properties": {
         "rank": 138,
         "name": "京东方科技集团股份有限公司",
-        "shortName": "京东方科技集团",
+        "shortName": "京东方科技",
         "revenue": 20459022,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "arcgis-poi"
       }
     },
     {
@@ -2774,11 +2774,11 @@
       "properties": {
         "rank": 139,
         "name": "云南省投资控股集团有限公司",
-        "shortName": "云南省投资控股",
+        "shortName": "云南省投资",
         "revenue": 20383311,
         "city": "昆明",
-        "geocodeSource": "hq-city",
-        "province": "云南"
+        "province": "云南",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -2794,11 +2794,11 @@
       "properties": {
         "rank": 140,
         "name": "万华化学集团股份有限公司",
-        "shortName": "万华化学集团",
+        "shortName": "万华化学",
         "revenue": 20323457,
         "city": "烟台",
-        "geocodeSource": "hq-city",
-        "province": "山东"
+        "province": "山东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -2817,8 +2817,8 @@
         "shortName": "中国中煤能源",
         "revenue": 20150120,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -2837,8 +2837,8 @@
         "shortName": "山东省港口",
         "revenue": 19782324,
         "city": "济南",
-        "geocodeSource": "hq-city",
-        "province": "山东"
+        "province": "山东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -2847,8 +2847,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          119.959354,
-          31.797688
+          120.077198,
+          31.703974
         ]
       },
       "properties": {
@@ -2857,8 +2857,8 @@
         "shortName": "中天钢铁",
         "revenue": 19390301,
         "city": "常州",
-        "geocodeSource": "hq-city",
-        "province": "江苏"
+        "province": "江苏",
+        "geocodeSource": "arcgis-poi"
       }
     },
     {
@@ -2877,8 +2877,8 @@
         "shortName": "珠海华发",
         "revenue": 18652848,
         "city": "珠海",
-        "geocodeSource": "hq-city",
-        "province": "广东"
+        "province": "广东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -2894,11 +2894,11 @@
       "properties": {
         "rank": 145,
         "name": "正泰集团股份有限公司",
-        "shortName": "正泰集团",
+        "shortName": "正泰",
         "revenue": 18503107,
         "city": "温州",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -2914,11 +2914,11 @@
       "properties": {
         "rank": 146,
         "name": "TCL科技集团股份有限公司",
-        "shortName": "TCL科技集团",
+        "shortName": "TCL科技",
         "revenue": 18421092,
         "city": "惠州",
-        "geocodeSource": "hq-city",
-        "province": "广东"
+        "province": "广东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -2937,8 +2937,8 @@
         "shortName": "中国南方航空",
         "revenue": 18408089,
         "city": "广州",
-        "geocodeSource": "hq-city",
-        "province": "广东"
+        "province": "广东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -2957,8 +2957,8 @@
         "shortName": "雅戈尔",
         "revenue": 18115676,
         "city": "宁波",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -2977,8 +2977,8 @@
         "shortName": "湖北联投",
         "revenue": 18081841,
         "city": "武汉",
-        "geocodeSource": "hq-city",
-        "province": "湖北"
+        "province": "湖北",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -2987,18 +2987,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          121.468524,
-          31.249719
+          121.340795,
+          31.253839
         ]
       },
       "properties": {
         "rank": 150,
         "name": "绿地控股集团股份有限公司",
-        "shortName": "绿地控股集团",
+        "shortName": "绿地控股",
         "revenue": 18008709,
         "city": "上海",
-        "geocodeSource": "hq-city",
-        "province": "上海"
+        "province": "上海",
+        "geocodeSource": "arcgis-poi"
       }
     },
     {
@@ -3014,11 +3014,11 @@
       "properties": {
         "rank": 151,
         "name": "利华益集团股份有限公司",
-        "shortName": "利华益集团",
+        "shortName": "利华益",
         "revenue": 17521842,
         "city": "东营",
-        "geocodeSource": "hq-city",
-        "province": "山东"
+        "province": "山东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -3037,8 +3037,8 @@
         "shortName": "中国贵州茅台酒厂",
         "revenue": 17375634,
         "city": "遵义",
-        "geocodeSource": "hq-city",
-        "province": "贵州"
+        "province": "贵州",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -3057,8 +3057,8 @@
         "shortName": "复星国际",
         "revenue": 17342531,
         "city": "上海",
-        "geocodeSource": "hq-city",
-        "province": "上海"
+        "province": "上海",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -3067,8 +3067,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          116.410781,
-          39.89695
+          116.557923,
+          40.06393
         ]
       },
       "properties": {
@@ -3077,8 +3077,8 @@
         "shortName": "中国国际航空",
         "revenue": 17148465,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "arcgis-poi"
       }
     },
     {
@@ -3097,8 +3097,8 @@
         "shortName": "华勤技术",
         "revenue": 17143693,
         "city": "上海",
-        "geocodeSource": "hq-city",
-        "province": "上海"
+        "province": "上海",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -3114,11 +3114,11 @@
       "properties": {
         "rank": 156,
         "name": "陕西建工控股集团有限公司",
-        "shortName": "陕西建工控股",
+        "shortName": "陕西建工",
         "revenue": 17095471,
         "city": "西安",
-        "geocodeSource": "hq-city",
-        "province": "陕西"
+        "province": "陕西",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -3134,11 +3134,11 @@
       "properties": {
         "rank": 157,
         "name": "蚂蚁科技集团股份有限公司",
-        "shortName": "蚂蚁科技集团",
+        "shortName": "蚂蚁科技",
         "revenue": 17088968,
         "city": "杭州",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -3157,8 +3157,8 @@
         "shortName": "TCL实业控股",
         "revenue": 17069392,
         "city": "惠州",
-        "geocodeSource": "hq-city",
-        "province": "广东"
+        "province": "广东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -3167,8 +3167,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          113.573045,
-          22.24294
+          113.493442,
+          22.237908
         ]
       },
       "properties": {
@@ -3177,8 +3177,8 @@
         "shortName": "珠海格力电器",
         "revenue": 17044706,
         "city": "珠海",
-        "geocodeSource": "hq-city",
-        "province": "广东"
+        "province": "广东",
+        "geocodeSource": "arcgis-poi"
       }
     },
     {
@@ -3187,8 +3187,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          116.431913,
-          39.924769
+          116.438418,
+          39.92577
         ]
       },
       "properties": {
@@ -3197,8 +3197,8 @@
         "shortName": "华夏银行",
         "revenue": 16995400,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "arcgis-poi"
       }
     },
     {
@@ -3217,8 +3217,8 @@
         "shortName": "山东招金",
         "revenue": 16980696,
         "city": "烟台",
-        "geocodeSource": "hq-city",
-        "province": "山东"
+        "province": "山东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -3237,8 +3237,8 @@
         "shortName": "永卓",
         "revenue": 16553986,
         "city": "苏州",
-        "geocodeSource": "hq-city",
-        "province": "江苏"
+        "province": "江苏",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -3254,11 +3254,11 @@
       "properties": {
         "rank": 163,
         "name": "万达控股集团有限公司",
-        "shortName": "万达控股",
+        "shortName": "万达",
         "revenue": 16506833,
         "city": "东营",
-        "geocodeSource": "hq-city",
-        "province": "山东"
+        "province": "山东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -3274,11 +3274,11 @@
       "properties": {
         "rank": 164,
         "name": "赛力斯集团股份有限公司",
-        "shortName": "赛力斯集团",
+        "shortName": "赛力斯",
         "revenue": 16505364,
         "city": "重庆",
-        "geocodeSource": "hq-city",
-        "province": "重庆"
+        "province": "重庆",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -3294,11 +3294,11 @@
       "properties": {
         "rank": 165,
         "name": "中升集团控股有限公司",
-        "shortName": "中升集团",
+        "shortName": "中升",
         "revenue": 16440354,
         "city": "大连",
-        "geocodeSource": "hq-city",
-        "province": "辽宁"
+        "province": "辽宁",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -3317,8 +3317,8 @@
         "shortName": "江苏银行",
         "revenue": 16415752,
         "city": "南京",
-        "geocodeSource": "hq-city",
-        "province": "江苏"
+        "province": "江苏",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -3337,8 +3337,8 @@
         "shortName": "重庆长安汽车",
         "revenue": 16399980,
         "city": "重庆",
-        "geocodeSource": "hq-city",
-        "province": "重庆"
+        "province": "重庆",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -3357,8 +3357,8 @@
         "shortName": "中国东方航空",
         "revenue": 16353513,
         "city": "上海",
-        "geocodeSource": "hq-city",
-        "province": "上海"
+        "province": "上海",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -3367,8 +3367,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          116.395955,
-          39.900592
+          116.399927,
+          39.957766
         ]
       },
       "properties": {
@@ -3377,8 +3377,8 @@
         "shortName": "中国黄金",
         "revenue": 16274889,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "arcgis-poi"
       }
     },
     {
@@ -3394,11 +3394,11 @@
       "properties": {
         "rank": 170,
         "name": "河北新华联合冶金控股集团有限公司",
-        "shortName": "河北新华联合冶金控股",
+        "shortName": "河北新华联合冶金",
         "revenue": 16173514,
         "city": "沧州",
-        "geocodeSource": "hq-city",
-        "province": "河北"
+        "province": "河北",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -3414,11 +3414,11 @@
       "properties": {
         "rank": 171,
         "name": "九州通医药集团股份有限公司",
-        "shortName": "九州通医药集团",
+        "shortName": "九州通医药",
         "revenue": 16138999,
         "city": "武汉",
-        "geocodeSource": "hq-city",
-        "province": "湖北"
+        "province": "湖北",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -3437,8 +3437,8 @@
         "shortName": "弘润石化（潍坊）",
         "revenue": 16114941,
         "city": "潍坊",
-        "geocodeSource": "hq-city",
-        "province": "山东"
+        "province": "山东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -3447,8 +3447,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          115.505536,
-          35.246729
+          116.105598,
+          34.771875
         ]
       },
       "properties": {
@@ -3457,8 +3457,8 @@
         "shortName": "山东东明石化",
         "revenue": 15963916,
         "city": "菏泽",
-        "geocodeSource": "hq-city",
-        "province": "山东"
+        "province": "山东",
+        "geocodeSource": "arcgis-poi"
       }
     },
     {
@@ -3477,8 +3477,8 @@
         "shortName": "中国国际海运集装箱",
         "revenue": 15661145,
         "city": "深圳",
-        "geocodeSource": "hq-city",
-        "province": "广东"
+        "province": "广东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -3497,8 +3497,8 @@
         "shortName": "卓尔智联",
         "revenue": 15502934,
         "city": "武汉",
-        "geocodeSource": "hq-city",
-        "province": "湖北"
+        "province": "湖北",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -3507,8 +3507,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          113.123484,
-          23.033318
+          113.117523,
+          23.031235
         ]
       },
       "properties": {
@@ -3517,8 +3517,8 @@
         "shortName": "碧桂园",
         "revenue": 15489278,
         "city": "佛山",
-        "geocodeSource": "hq-city",
-        "province": "广东"
+        "province": "广东",
+        "geocodeSource": "arcgis-poi"
       }
     },
     {
@@ -3534,11 +3534,11 @@
       "properties": {
         "rank": 177,
         "name": "上海电气控股集团有限公司",
-        "shortName": "上海电气控股",
+        "shortName": "上海电气",
         "revenue": 15470425,
         "city": "上海",
-        "geocodeSource": "hq-city",
-        "province": "上海"
+        "province": "上海",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -3554,11 +3554,11 @@
       "properties": {
         "rank": 178,
         "name": "云南省建设投资控股集团有限公司",
-        "shortName": "云南省建设投资控股",
+        "shortName": "云南省建设投资",
         "revenue": 15208698,
         "city": "昆明",
-        "geocodeSource": "hq-city",
-        "province": "云南"
+        "province": "云南",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -3577,8 +3577,8 @@
         "shortName": "海澜",
         "revenue": 15182930,
         "city": "无锡",
-        "geocodeSource": "hq-city",
-        "province": "江苏"
+        "province": "江苏",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -3594,11 +3594,11 @@
       "properties": {
         "rank": 180,
         "name": "新凤鸣控股集团有限公司",
-        "shortName": "新凤鸣控股",
+        "shortName": "新凤鸣",
         "revenue": 15149446,
         "city": "嘉兴",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -3617,8 +3617,8 @@
         "shortName": "绿城房地产",
         "revenue": 15111321,
         "city": "杭州",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -3637,8 +3637,8 @@
         "shortName": "无锡产业发展",
         "revenue": 15097155,
         "city": "无锡",
-        "geocodeSource": "hq-city",
-        "province": "江苏"
+        "province": "江苏",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -3657,8 +3657,8 @@
         "shortName": "宁波金田投资",
         "revenue": 15081750,
         "city": "宁波",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -3677,8 +3677,8 @@
         "shortName": "富冶",
         "revenue": 15063612,
         "city": "杭州",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -3694,11 +3694,11 @@
       "properties": {
         "rank": 185,
         "name": "中基宁波集团股份有限公司",
-        "shortName": "中基宁波集团",
+        "shortName": "中基宁波",
         "revenue": 15031846,
         "city": "宁波",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -3717,8 +3717,8 @@
         "shortName": "中国广核",
         "revenue": 14983708,
         "city": "深圳",
-        "geocodeSource": "hq-city",
-        "province": "广东"
+        "province": "广东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -3737,8 +3737,8 @@
         "shortName": "牧原实业",
         "revenue": 14911030,
         "city": "南阳",
-        "geocodeSource": "hq-city",
-        "province": "河南"
+        "province": "河南",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -3757,8 +3757,8 @@
         "shortName": "中国有色矿业",
         "revenue": 14858261,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -3777,8 +3777,8 @@
         "shortName": "三一",
         "revenue": 14848160,
         "city": "长沙",
-        "geocodeSource": "hq-city",
-        "province": "湖南"
+        "province": "湖南",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -3797,8 +3797,8 @@
         "shortName": "浙江省能源",
         "revenue": 14807349,
         "city": "杭州",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -3814,11 +3814,11 @@
       "properties": {
         "rank": 191,
         "name": "浙江省兴合集团有限责任公司",
-        "shortName": "浙江省兴合集团",
+        "shortName": "浙江省兴合",
         "revenue": 14659118,
         "city": "杭州",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -3834,11 +3834,11 @@
       "properties": {
         "rank": 192,
         "name": "北京城建集团有限责任公司",
-        "shortName": "北京城建集团",
+        "shortName": "北京城建",
         "revenue": 14529054,
         "city": "上海",
-        "geocodeSource": "hq-city",
-        "province": "上海"
+        "province": "上海",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -3857,8 +3857,8 @@
         "shortName": "协鑫",
         "revenue": 14512990,
         "city": "苏州",
-        "geocodeSource": "hq-city",
-        "province": "江苏"
+        "province": "江苏",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -3874,11 +3874,11 @@
       "properties": {
         "rank": 194,
         "name": "山西焦煤集团有限责任公司",
-        "shortName": "山西焦煤集团",
+        "shortName": "山西焦煤",
         "revenue": 14483456,
         "city": "太原",
-        "geocodeSource": "hq-city",
-        "province": "山西"
+        "province": "山西",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -3894,11 +3894,11 @@
       "properties": {
         "rank": 195,
         "name": "神州数码集团股份有限公司",
-        "shortName": "神州数码集团",
+        "shortName": "神州数码",
         "revenue": 14375104,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -3914,11 +3914,11 @@
       "properties": {
         "rank": 196,
         "name": "陕西有色金属控股集团有限责任公司",
-        "shortName": "陕西有色金属控股集团",
+        "shortName": "陕西有色金属控股",
         "revenue": 14300041,
         "city": "西安",
-        "geocodeSource": "hq-city",
-        "province": "陕西"
+        "province": "陕西",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -3937,8 +3937,8 @@
         "shortName": "北京首农食品",
         "revenue": 14283883,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -3947,8 +3947,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          116.396086,
-          39.892886
+          116.325067,
+          39.991998
         ]
       },
       "properties": {
@@ -3957,8 +3957,8 @@
         "shortName": "北京快手科技",
         "revenue": 14277575,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "arcgis-poi"
       }
     },
     {
@@ -3977,8 +3977,8 @@
         "shortName": "其亚",
         "revenue": 14147377,
         "city": "成都",
-        "geocodeSource": "hq-city",
-        "province": "四川"
+        "province": "四川",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -3997,8 +3997,8 @@
         "shortName": "传化",
         "revenue": 14133936,
         "city": "杭州",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -4017,8 +4017,8 @@
         "shortName": "超威电源",
         "revenue": 14117523,
         "city": "湖州",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -4037,8 +4037,8 @@
         "shortName": "国家开发投资",
         "revenue": 14058054,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -4054,11 +4054,11 @@
       "properties": {
         "rank": 203,
         "name": "湖南建设投资集团有限责任公司",
-        "shortName": "湖南建设投资集团",
+        "shortName": "湖南建设投资",
         "revenue": 14012406,
         "city": "长沙",
-        "geocodeSource": "hq-city",
-        "province": "湖南"
+        "province": "湖南",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -4074,11 +4074,11 @@
       "properties": {
         "rank": 204,
         "name": "天津荣程祥泰投资控股集团有限公司",
-        "shortName": "天津荣程祥泰投资控股",
+        "shortName": "天津荣程祥泰投资",
         "revenue": 13970231,
         "city": "天津",
-        "geocodeSource": "hq-city",
-        "province": "天津"
+        "province": "天津",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -4094,11 +4094,11 @@
       "properties": {
         "rank": 205,
         "name": "河北津西钢铁集团股份有限公司",
-        "shortName": "河北津西钢铁集团",
+        "shortName": "河北津西钢铁",
         "revenue": 13800547,
         "city": "唐山",
-        "geocodeSource": "hq-city",
-        "province": "河北"
+        "province": "河北",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -4117,8 +4117,8 @@
         "shortName": "河北鑫达钢铁",
         "revenue": 13683815,
         "city": "唐山",
-        "geocodeSource": "hq-city",
-        "province": "河北"
+        "province": "河北",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -4137,8 +4137,8 @@
         "shortName": "河北普阳钢铁",
         "revenue": 13664399,
         "city": "邯郸",
-        "geocodeSource": "hq-city",
-        "province": "河北"
+        "province": "河北",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -4157,8 +4157,8 @@
         "shortName": "北京银行",
         "revenue": 13653971,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -4177,8 +4177,8 @@
         "shortName": "湖北交通投资",
         "revenue": 13640691,
         "city": "武汉",
-        "geocodeSource": "hq-city",
-        "province": "湖北"
+        "province": "湖北",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -4197,8 +4197,8 @@
         "shortName": "中国物流",
         "revenue": 13582014,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -4217,8 +4217,8 @@
         "shortName": "山西建设投资",
         "revenue": 13512212,
         "city": "太原",
-        "geocodeSource": "hq-city",
-        "province": "山西"
+        "province": "山西",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -4227,8 +4227,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          114.073657,
-          22.540322
+          113.928061,
+          22.581907
         ]
       },
       "properties": {
@@ -4237,8 +4237,8 @@
         "shortName": "中兴通讯",
         "revenue": 13389546,
         "city": "深圳",
-        "geocodeSource": "hq-city",
-        "province": "广东"
+        "province": "广东",
+        "geocodeSource": "arcgis-poi"
       }
     },
     {
@@ -4257,8 +4257,8 @@
         "shortName": "福建大东海实业",
         "revenue": 13200360,
         "city": "福州",
-        "geocodeSource": "hq-city",
-        "province": "福建"
+        "province": "福建",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -4274,11 +4274,11 @@
       "properties": {
         "rank": 214,
         "name": "华友控股集团有限公司",
-        "shortName": "华友控股",
+        "shortName": "华友",
         "revenue": 13163812,
         "city": "嘉兴",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -4297,8 +4297,8 @@
         "shortName": "新奥天然气",
         "revenue": 13145677,
         "city": "廊坊",
-        "geocodeSource": "hq-city",
-        "province": "河北"
+        "province": "河北",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -4314,11 +4314,11 @@
       "properties": {
         "rank": 216,
         "name": "安徽海螺集团有限责任公司",
-        "shortName": "安徽海螺集团",
+        "shortName": "安徽海螺",
         "revenue": 13060698,
         "city": "芜湖",
-        "geocodeSource": "hq-city",
-        "province": "安徽"
+        "province": "安徽",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -4337,8 +4337,8 @@
         "shortName": "武汉金融",
         "revenue": 12978672,
         "city": "武汉",
-        "geocodeSource": "hq-city",
-        "province": "湖北"
+        "province": "湖北",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -4354,11 +4354,11 @@
       "properties": {
         "rank": 218,
         "name": "百度集团股份有限公司",
-        "shortName": "百度集团",
+        "shortName": "百度",
         "revenue": 12907900,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -4367,18 +4367,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          116.39766,
-          39.891506
+          116.470504,
+          39.969027
         ]
       },
       "properties": {
         "rank": 219,
         "name": "北京控股集团有限公司",
-        "shortName": "北京控股",
+        "shortName": "北京",
         "revenue": 12887343,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "arcgis-poi"
       }
     },
     {
@@ -4394,11 +4394,11 @@
       "properties": {
         "rank": 220,
         "name": "广东海大集团股份有限公司",
-        "shortName": "广东海大集团",
+        "shortName": "广东海大",
         "revenue": 12846823,
         "city": "广州",
-        "geocodeSource": "hq-city",
-        "province": "广东"
+        "province": "广东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -4417,8 +4417,8 @@
         "shortName": "内蒙古电力",
         "revenue": 12805142,
         "city": "呼和浩特",
-        "geocodeSource": "hq-city",
-        "province": "内蒙古"
+        "province": "内蒙古",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -4437,8 +4437,8 @@
         "shortName": "云账户技术（天津）",
         "revenue": 12764199,
         "city": "天津",
-        "geocodeSource": "hq-city",
-        "province": "天津"
+        "province": "天津",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -4457,8 +4457,8 @@
         "shortName": "山东寿光鲁清石化",
         "revenue": 12590330,
         "city": "潍坊",
-        "geocodeSource": "hq-city",
-        "province": "山东"
+        "province": "山东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -4467,8 +4467,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          121.466182,
-          31.227664
+          121.36915,
+          31.115904
         ]
       },
       "properties": {
@@ -4477,8 +4477,8 @@
         "shortName": "光明食品",
         "revenue": 12325506,
         "city": "上海",
-        "geocodeSource": "hq-city",
-        "province": "上海"
+        "province": "上海",
+        "geocodeSource": "arcgis-poi"
       }
     },
     {
@@ -4497,8 +4497,8 @@
         "shortName": "齐成（山东）石化",
         "revenue": 12315697,
         "city": "东营",
-        "geocodeSource": "hq-city",
-        "province": "山东"
+        "province": "山东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -4517,8 +4517,8 @@
         "shortName": "江苏新长江实业",
         "revenue": 12295425,
         "city": "无锡",
-        "geocodeSource": "hq-city",
-        "province": "江苏"
+        "province": "江苏",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -4527,18 +4527,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          113.258386,
-          23.110026
+          113.265465,
+          23.152422
         ]
       },
       "properties": {
         "rank": 227,
         "name": "广州越秀集团股份有限公司",
-        "shortName": "广州越秀集团",
+        "shortName": "广州越秀",
         "revenue": 12291113,
         "city": "广州",
-        "geocodeSource": "hq-city",
-        "province": "广东"
+        "province": "广东",
+        "geocodeSource": "arcgis-poi"
       }
     },
     {
@@ -4557,8 +4557,8 @@
         "shortName": "包头钢铁",
         "revenue": 12250517,
         "city": "包头",
-        "geocodeSource": "hq-city",
-        "province": "内蒙古"
+        "province": "内蒙古",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -4577,8 +4577,8 @@
         "shortName": "荣耀终端",
         "revenue": 12196989,
         "city": "深圳",
-        "geocodeSource": "hq-city",
-        "province": "广东"
+        "province": "广东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -4587,8 +4587,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          120.173454,
-          30.247887
+          120.159473,
+          30.263412
         ]
       },
       "properties": {
@@ -4597,8 +4597,8 @@
         "shortName": "浙商银行",
         "revenue": 12192280,
         "city": "杭州",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "arcgis-poi"
       }
     },
     {
@@ -4607,8 +4607,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          115.859244,
-          28.690832
+          115.902511,
+          28.628081
         ]
       },
       "properties": {
@@ -4617,8 +4617,8 @@
         "shortName": "江铃汽车",
         "revenue": 12102596,
         "city": "南昌",
-        "geocodeSource": "hq-city",
-        "province": "江西"
+        "province": "江西",
+        "geocodeSource": "arcgis-poi"
       }
     },
     {
@@ -4637,8 +4637,8 @@
         "shortName": "江苏悦达",
         "revenue": 12051583,
         "city": "盐城",
-        "geocodeSource": "hq-city",
-        "province": "江苏"
+        "province": "江苏",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -4654,11 +4654,11 @@
       "properties": {
         "rank": 233,
         "name": "河北鑫海控股集团有限公司",
-        "shortName": "河北鑫海控股",
+        "shortName": "河北鑫海",
         "revenue": 12000014,
         "city": "沧州",
-        "geocodeSource": "hq-city",
-        "province": "河北"
+        "province": "河北",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -4677,8 +4677,8 @@
         "shortName": "江西双胞胎",
         "revenue": 11924236,
         "city": "南昌",
-        "geocodeSource": "hq-city",
-        "province": "江西"
+        "province": "江西",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -4697,8 +4697,8 @@
         "shortName": "山西潞安矿业",
         "revenue": 11780345,
         "city": "长治",
-        "geocodeSource": "hq-city",
-        "province": "山西"
+        "province": "山西",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -4717,8 +4717,8 @@
         "shortName": "徐州工程机械",
         "revenue": 11727052,
         "city": "徐州",
-        "geocodeSource": "hq-city",
-        "province": "江苏"
+        "province": "江苏",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -4737,8 +4737,8 @@
         "shortName": "浙江卫星控股",
         "revenue": 11663272,
         "city": "嘉兴",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -4754,11 +4754,11 @@
       "properties": {
         "rank": 238,
         "name": "内蒙古伊利实业集团股份有限公司",
-        "shortName": "内蒙古伊利实业集团",
+        "shortName": "内蒙古伊利实业",
         "revenue": 11593111,
         "city": "呼和浩特",
-        "geocodeSource": "hq-city",
-        "province": "内蒙古"
+        "province": "内蒙古",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -4774,11 +4774,11 @@
       "properties": {
         "rank": 239,
         "name": "永荣控股集团有限公司",
-        "shortName": "永荣控股",
+        "shortName": "永荣",
         "revenue": 11501610,
         "city": "福州",
-        "geocodeSource": "hq-city",
-        "province": "福建"
+        "province": "福建",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -4797,8 +4797,8 @@
         "shortName": "中景石化",
         "revenue": 11348415,
         "city": "福州",
-        "geocodeSource": "hq-city",
-        "province": "福建"
+        "province": "福建",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -4807,8 +4807,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          120.174174,
-          30.280114
+          120.185351,
+          30.190996
         ]
       },
       "properties": {
@@ -4817,8 +4817,8 @@
         "shortName": "网易",
         "revenue": 11262581,
         "city": "杭州",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "arcgis-poi"
       }
     },
     {
@@ -4827,8 +4827,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          116.385649,
-          39.914343
+          116.185112,
+          40.228982
         ]
       },
       "properties": {
@@ -4837,8 +4837,8 @@
         "shortName": "北京理想汽车",
         "revenue": 11231284,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "arcgis-poi"
       }
     },
     {
@@ -4854,11 +4854,11 @@
       "properties": {
         "rank": 243,
         "name": "四川能源发展集团有限责任公司",
-        "shortName": "四川能源发展集团",
+        "shortName": "四川能源发展",
         "revenue": 11130339,
         "city": "成都",
-        "geocodeSource": "hq-city",
-        "province": "四川"
+        "province": "四川",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -4877,8 +4877,8 @@
         "shortName": "宁波开发投资",
         "revenue": 11099249,
         "city": "宁波",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -4894,11 +4894,11 @@
       "properties": {
         "rank": 245,
         "name": "山东京博控股集团有限公司",
-        "shortName": "山东京博控股",
+        "shortName": "山东京博",
         "revenue": 11080026,
         "city": "滨州",
-        "geocodeSource": "hq-city",
-        "province": "山东"
+        "province": "山东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -4917,8 +4917,8 @@
         "shortName": "广西盛隆冶金",
         "revenue": 11049975,
         "city": "防城港",
-        "geocodeSource": "hq-city",
-        "province": "广西"
+        "province": "广西",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -4927,8 +4927,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          120.885703,
-          31.993694
+          120.925355,
+          31.893525
         ]
       },
       "properties": {
@@ -4937,8 +4937,8 @@
         "shortName": "中天科技",
         "revenue": 10968279,
         "city": "南通",
-        "geocodeSource": "hq-city",
-        "province": "江苏"
+        "province": "江苏",
+        "geocodeSource": "arcgis-poi"
       }
     },
     {
@@ -4957,8 +4957,8 @@
         "shortName": "南京银行",
         "revenue": 10907047,
         "city": "南京",
-        "geocodeSource": "hq-city",
-        "province": "江苏"
+        "province": "江苏",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -4977,8 +4977,8 @@
         "shortName": "河北太行钢铁",
         "revenue": 10682640,
         "city": "邯郸",
-        "geocodeSource": "hq-city",
-        "province": "河北"
+        "province": "河北",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -4997,8 +4997,8 @@
         "shortName": "山西鹏飞",
         "revenue": 10604524,
         "city": "吕梁",
-        "geocodeSource": "hq-city",
-        "province": "山西"
+        "province": "山西",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -5007,8 +5007,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          113.286019,
-          23.105507
+          113.237588,
+          23.100756
         ]
       },
       "properties": {
@@ -5017,8 +5017,8 @@
         "shortName": "唯品会",
         "revenue": 10591954,
         "city": "广州",
-        "geocodeSource": "hq-city",
-        "province": "广东"
+        "province": "广东",
+        "geocodeSource": "arcgis-poi"
       }
     },
     {
@@ -5037,8 +5037,8 @@
         "shortName": "河北省物流产业",
         "revenue": 10574435,
         "city": "石家庄",
-        "geocodeSource": "hq-city",
-        "province": "河北"
+        "province": "河北",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -5054,11 +5054,11 @@
       "properties": {
         "rank": 253,
         "name": "恒申控股集团有限公司",
-        "shortName": "恒申控股",
+        "shortName": "恒申",
         "revenue": 10538934,
         "city": "福州",
-        "geocodeSource": "hq-city",
-        "province": "福建"
+        "province": "福建",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -5077,8 +5077,8 @@
         "shortName": "江苏交通",
         "revenue": 10500459,
         "city": "南京",
-        "geocodeSource": "hq-city",
-        "province": "江苏"
+        "province": "江苏",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -5097,8 +5097,8 @@
         "shortName": "福建广源再生资源回收",
         "revenue": 10466041,
         "city": "福州",
-        "geocodeSource": "hq-city",
-        "province": "福建"
+        "province": "福建",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -5114,11 +5114,11 @@
       "properties": {
         "rank": 256,
         "name": "广东省广晟控股集团有限公司",
-        "shortName": "广东省广晟控股",
+        "shortName": "广东省广晟",
         "revenue": 10422541,
         "city": "广州",
-        "geocodeSource": "hq-city",
-        "province": "广东"
+        "province": "广东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -5134,11 +5134,11 @@
       "properties": {
         "rank": 257,
         "name": "温氏食品集团股份有限公司",
-        "shortName": "温氏食品集团",
+        "shortName": "温氏食品",
         "revenue": 10386219,
         "city": "云浮",
-        "geocodeSource": "hq-city",
-        "province": "广东"
+        "province": "广东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -5157,8 +5157,8 @@
         "shortName": "河南豫光",
         "revenue": 10385533,
         "city": "济源",
-        "geocodeSource": "hq-city",
-        "province": "河南"
+        "province": "河南",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -5177,8 +5177,8 @@
         "shortName": "国泰海通证券",
         "revenue": 10371276,
         "city": "上海",
-        "geocodeSource": "hq-city",
-        "province": "上海"
+        "province": "上海",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -5197,8 +5197,8 @@
         "shortName": "长江产业投资",
         "revenue": 10358398,
         "city": "武汉",
-        "geocodeSource": "hq-city",
-        "province": "湖北"
+        "province": "湖北",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -5217,8 +5217,8 @@
         "shortName": "远景能源",
         "revenue": 10313731,
         "city": "无锡",
-        "geocodeSource": "hq-city",
-        "province": "江苏"
+        "province": "江苏",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -5237,8 +5237,8 @@
         "shortName": "广西柳州钢铁",
         "revenue": 10311890,
         "city": "柳州",
-        "geocodeSource": "hq-city",
-        "province": "广西"
+        "province": "广西",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -5257,8 +5257,8 @@
         "shortName": "上海银行",
         "revenue": 10292057,
         "city": "上海",
-        "geocodeSource": "hq-city",
-        "province": "上海"
+        "province": "上海",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -5274,11 +5274,11 @@
       "properties": {
         "rank": 264,
         "name": "宁波富邦控股集团有限公司",
-        "shortName": "宁波富邦控股",
+        "shortName": "宁波富邦",
         "revenue": 10288856,
         "city": "宁波",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -5297,8 +5297,8 @@
         "shortName": "旭阳",
         "revenue": 10261744,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -5317,8 +5317,8 @@
         "shortName": "新疆特变电工",
         "revenue": 10228754,
         "city": "昌吉",
-        "geocodeSource": "hq-city",
-        "province": "新疆"
+        "province": "新疆",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -5337,8 +5337,8 @@
         "shortName": "山东融汇物产",
         "revenue": 10220462,
         "city": "济宁",
-        "geocodeSource": "hq-city",
-        "province": "山东"
+        "province": "山东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -5357,8 +5357,8 @@
         "shortName": "广西北部湾国际港务",
         "revenue": 10143610,
         "city": "南宁",
-        "geocodeSource": "hq-city",
-        "province": "广西"
+        "province": "广西",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -5374,11 +5374,11 @@
       "properties": {
         "rank": 269,
         "name": "富海集团新能源控股有限公司",
-        "shortName": "富海集团新能源",
+        "shortName": "富海新能源",
         "revenue": 10122611,
         "city": "东营",
-        "geocodeSource": "hq-city",
-        "province": "山东"
+        "province": "山东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -5397,8 +5397,8 @@
         "shortName": "江西方大钢铁",
         "revenue": 10110818,
         "city": "南昌",
-        "geocodeSource": "hq-city",
-        "province": "江西"
+        "province": "江西",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -5417,8 +5417,8 @@
         "shortName": "云南省能源",
         "revenue": 10101118,
         "city": "昆明",
-        "geocodeSource": "hq-city",
-        "province": "云南"
+        "province": "云南",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -5434,11 +5434,11 @@
       "properties": {
         "rank": 272,
         "name": "北京建工集团有限责任公司",
-        "shortName": "北京建工集团",
+        "shortName": "北京建工",
         "revenue": 10063859,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -5457,8 +5457,8 @@
         "shortName": "中国铁塔",
         "revenue": 10041100,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -5477,8 +5477,8 @@
         "shortName": "华泰",
         "revenue": 10026326,
         "city": "东营",
-        "geocodeSource": "hq-city",
-        "province": "山东"
+        "province": "山东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -5494,11 +5494,11 @@
       "properties": {
         "rank": 275,
         "name": "巨星控股集团有限公司",
-        "shortName": "巨星控股",
+        "shortName": "巨星",
         "revenue": 10017437,
         "city": "成都",
-        "geocodeSource": "hq-city",
-        "province": "四川"
+        "province": "四川",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -5517,8 +5517,8 @@
         "shortName": "深圳市立业",
         "revenue": 9838956,
         "city": "深圳",
-        "geocodeSource": "hq-city",
-        "province": "广东"
+        "province": "广东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -5534,11 +5534,11 @@
       "properties": {
         "rank": 277,
         "name": "冀中能源集团有限责任公司",
-        "shortName": "冀中能源集团",
+        "shortName": "冀中能源",
         "revenue": 9781650,
         "city": "邢台",
-        "geocodeSource": "hq-city",
-        "province": "河北"
+        "province": "河北",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -5554,11 +5554,11 @@
       "properties": {
         "rank": 278,
         "name": "龙湖集团控股有限公司",
-        "shortName": "龙湖集团",
+        "shortName": "龙湖",
         "revenue": 9730863,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -5574,11 +5574,11 @@
       "properties": {
         "rank": 279,
         "name": "多弗国际控股集团有限公司",
-        "shortName": "多弗国际控股",
+        "shortName": "多弗国际",
         "revenue": 9655394,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -5597,8 +5597,8 @@
         "shortName": "歌尔",
         "revenue": 9655016,
         "city": "潍坊",
-        "geocodeSource": "hq-city",
-        "province": "山东"
+        "province": "山东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -5607,18 +5607,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          116.401859,
-          39.914844
+          117.212311,
+          39.115128
         ]
       },
       "properties": {
         "rank": 281,
         "name": "阳光保险集团股份有限公司",
-        "shortName": "阳光保险集团",
+        "shortName": "阳光保险",
         "revenue": 9460466,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "arcgis-poi"
       }
     },
     {
@@ -5637,8 +5637,8 @@
         "shortName": "贝壳",
         "revenue": 9458020,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -5657,8 +5657,8 @@
         "shortName": "方同舟",
         "revenue": 9350871,
         "city": "沈阳",
-        "geocodeSource": "hq-city",
-        "province": "辽宁"
+        "province": "辽宁",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -5667,8 +5667,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          117.177365,
-          39.088368
+          117.29086,
+          39.690778
         ]
       },
       "properties": {
@@ -5677,8 +5677,8 @@
         "shortName": "天津泰达投资",
         "revenue": 9344962,
         "city": "天津",
-        "geocodeSource": "hq-city",
-        "province": "天津"
+        "province": "天津",
+        "geocodeSource": "arcgis-poi"
       }
     },
     {
@@ -5694,11 +5694,11 @@
       "properties": {
         "rank": 285,
         "name": "山东齐润控股集团有限公司",
-        "shortName": "山东齐润控股",
+        "shortName": "山东齐润",
         "revenue": 9283628,
         "city": "滨州",
-        "geocodeSource": "hq-city",
-        "province": "山东"
+        "province": "山东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -5717,8 +5717,8 @@
         "shortName": "四川省川威",
         "revenue": 9251212,
         "city": "成都",
-        "geocodeSource": "hq-city",
-        "province": "四川"
+        "province": "四川",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -5734,11 +5734,11 @@
       "properties": {
         "rank": 287,
         "name": "安徽建工集团控股有限公司",
-        "shortName": "安徽建工集团",
+        "shortName": "安徽建工",
         "revenue": 9210385,
         "city": "合肥",
-        "geocodeSource": "hq-city",
-        "province": "安徽"
+        "province": "安徽",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -5757,8 +5757,8 @@
         "shortName": "内蒙古伊泰",
         "revenue": 8990374,
         "city": "鄂尔多斯",
-        "geocodeSource": "hq-city",
-        "province": "内蒙古"
+        "province": "内蒙古",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -5777,8 +5777,8 @@
         "shortName": "陕西榆林能源",
         "revenue": 8961416,
         "city": "榆林",
-        "geocodeSource": "hq-city",
-        "province": "陕西"
+        "province": "陕西",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -5797,8 +5797,8 @@
         "shortName": "阳光电源",
         "revenue": 8918436,
         "city": "合肥",
-        "geocodeSource": "hq-city",
-        "province": "安徽"
+        "province": "安徽",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -5817,8 +5817,8 @@
         "shortName": "东方润安",
         "revenue": 8896139,
         "city": "常州",
-        "geocodeSource": "hq-city",
-        "province": "江苏"
+        "province": "江苏",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -5837,8 +5837,8 @@
         "shortName": "蔚来",
         "revenue": 8791654,
         "city": "上海",
-        "geocodeSource": "hq-city",
-        "province": "上海"
+        "province": "上海",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -5857,8 +5857,8 @@
         "shortName": "新疆中泰",
         "revenue": 8733856,
         "city": "乌鲁木齐",
-        "geocodeSource": "hq-city",
-        "province": "新疆"
+        "province": "新疆",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -5877,8 +5877,8 @@
         "shortName": "酒泉钢铁",
         "revenue": 8573607,
         "city": "嘉峪关",
-        "geocodeSource": "hq-city",
-        "province": "甘肃"
+        "province": "甘肃",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -5894,11 +5894,11 @@
       "properties": {
         "rank": 295,
         "name": "白银有色集团股份有限公司",
-        "shortName": "白银有色集团",
+        "shortName": "白银有色",
         "revenue": 8545785,
         "city": "白银",
-        "geocodeSource": "hq-city",
-        "province": "甘肃"
+        "province": "甘肃",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -5917,8 +5917,8 @@
         "shortName": "中国旅游",
         "revenue": 8529978,
         "city": "海口",
-        "geocodeSource": "hq-city",
-        "province": "海南"
+        "province": "海南",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -5934,11 +5934,11 @@
       "properties": {
         "rank": 297,
         "name": "中天控股集团有限公司",
-        "shortName": "中天控股",
+        "shortName": "中天",
         "revenue": 8503163,
         "city": "杭州",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -5957,8 +5957,8 @@
         "shortName": "中国东方电气",
         "revenue": 8502764,
         "city": "成都",
-        "geocodeSource": "hq-city",
-        "province": "四川"
+        "province": "四川",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -5974,11 +5974,11 @@
       "properties": {
         "rank": 299,
         "name": "山东太阳控股集团有限公司",
-        "shortName": "山东太阳控股",
+        "shortName": "山东太阳",
         "revenue": 8366931,
         "city": "济宁",
-        "geocodeSource": "hq-city",
-        "province": "山东"
+        "province": "山东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -5997,8 +5997,8 @@
         "shortName": "四川华西",
         "revenue": 8351255,
         "city": "成都",
-        "geocodeSource": "hq-city",
-        "province": "四川"
+        "province": "四川",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -6014,11 +6014,11 @@
       "properties": {
         "rank": 301,
         "name": "杭州滨江房产集团股份有限公司",
-        "shortName": "杭州滨江房产集团",
+        "shortName": "杭州滨江房产",
         "revenue": 8288776,
         "city": "杭州",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -6034,11 +6034,11 @@
       "properties": {
         "rank": 302,
         "name": "陕西泰丰盛合控股集团有限公司",
-        "shortName": "陕西泰丰盛合控股",
+        "shortName": "陕西泰丰盛合",
         "revenue": 8269260,
         "city": "西安",
-        "geocodeSource": "hq-city",
-        "province": "陕西"
+        "province": "陕西",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -6057,8 +6057,8 @@
         "shortName": "广东省能源",
         "revenue": 8251331,
         "city": "广州",
-        "geocodeSource": "hq-city",
-        "province": "广东"
+        "province": "广东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -6077,8 +6077,8 @@
         "shortName": "中国蒙牛乳业",
         "revenue": 8224526,
         "city": "呼和浩特",
-        "geocodeSource": "hq-city",
-        "province": "内蒙古"
+        "province": "内蒙古",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -6094,11 +6094,11 @@
       "properties": {
         "rank": 305,
         "name": "人民控股集团有限公司",
-        "shortName": "人民控股",
+        "shortName": "人民",
         "revenue": 8211271,
         "city": "温州",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -6114,11 +6114,11 @@
       "properties": {
         "rank": 306,
         "name": "心里程控股集团有限公司",
-        "shortName": "心里程控股",
+        "shortName": "心里程",
         "revenue": 8200568,
         "city": "深圳",
-        "geocodeSource": "hq-city",
-        "province": "广东"
+        "province": "广东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -6137,8 +6137,8 @@
         "shortName": "奥克斯",
         "revenue": 8162771,
         "city": "宁波",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -6157,8 +6157,8 @@
         "shortName": "广西南丹南方金属",
         "revenue": 8150222,
         "city": "河池",
-        "geocodeSource": "hq-city",
-        "province": "广西"
+        "province": "广西",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -6174,11 +6174,11 @@
       "properties": {
         "rank": 309,
         "name": "浙江省建设投资集团股份有限公司",
-        "shortName": "浙江省建设投资集团",
+        "shortName": "浙江省建设投资",
         "revenue": 8110825,
         "city": "杭州",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -6197,8 +6197,8 @@
         "shortName": "杭州东恒石油",
         "revenue": 8038069,
         "city": "杭州",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -6217,8 +6217,8 @@
         "shortName": "安踏体育用品",
         "revenue": 8021900,
         "city": "泉州",
-        "geocodeSource": "hq-city",
-        "province": "福建"
+        "province": "福建",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -6237,8 +6237,8 @@
         "shortName": "申能",
         "revenue": 7984245,
         "city": "上海",
-        "geocodeSource": "hq-city",
-        "province": "上海"
+        "province": "上海",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -6257,8 +6257,8 @@
         "shortName": "海南省发展",
         "revenue": 7965138,
         "city": "海口",
-        "geocodeSource": "hq-city",
-        "province": "海南"
+        "province": "海南",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -6277,8 +6277,8 @@
         "shortName": "宁夏天元锰业",
         "revenue": 7917809,
         "city": "中卫",
-        "geocodeSource": "hq-city",
-        "province": "宁夏"
+        "province": "宁夏",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -6294,11 +6294,11 @@
       "properties": {
         "rank": 315,
         "name": "广西国控资本运营集团有限责任公司",
-        "shortName": "广西国控资本运营集团",
+        "shortName": "广西国控资本运营",
         "revenue": 7809188,
         "city": "南宁",
-        "geocodeSource": "hq-city",
-        "province": "广西"
+        "province": "广西",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -6317,8 +6317,8 @@
         "shortName": "山东金诚石化",
         "revenue": 7799706,
         "city": "淄博",
-        "geocodeSource": "hq-city",
-        "province": "山东"
+        "province": "山东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -6327,8 +6327,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          118.194392,
-          39.638288
+          118.068625,
+          40.185076
         ]
       },
       "properties": {
@@ -6337,8 +6337,8 @@
         "shortName": "唐山港陆钢铁",
         "revenue": 7778904,
         "city": "唐山",
-        "geocodeSource": "hq-city",
-        "province": "河北"
+        "province": "河北",
+        "geocodeSource": "arcgis-poi"
       }
     },
     {
@@ -6354,11 +6354,11 @@
       "properties": {
         "rank": 318,
         "name": "日照钢铁控股集团有限公司",
-        "shortName": "日照钢铁控股",
+        "shortName": "日照钢铁",
         "revenue": 7765072,
         "city": "日照",
-        "geocodeSource": "hq-city",
-        "province": "山东"
+        "province": "山东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -6377,8 +6377,8 @@
         "shortName": "河南交通投资",
         "revenue": 7732225,
         "city": "郑州",
-        "geocodeSource": "hq-city",
-        "province": "河南"
+        "province": "河南",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -6397,8 +6397,8 @@
         "shortName": "山东创新金属科技",
         "revenue": 7681871,
         "city": "滨州",
-        "geocodeSource": "hq-city",
-        "province": "山东"
+        "province": "山东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -6417,8 +6417,8 @@
         "shortName": "广东小鹏汽车科技",
         "revenue": 7679426,
         "city": "广州",
-        "geocodeSource": "hq-city",
-        "province": "广东"
+        "province": "广东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -6437,8 +6437,8 @@
         "shortName": "河北新金钢铁",
         "revenue": 7665251,
         "city": "邯郸",
-        "geocodeSource": "hq-city",
-        "province": "河北"
+        "province": "河北",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -6457,8 +6457,8 @@
         "shortName": "云南省交通投资建设",
         "revenue": 7634255,
         "city": "昆明",
-        "geocodeSource": "hq-city",
-        "province": "云南"
+        "province": "云南",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -6477,8 +6477,8 @@
         "shortName": "浙江省国际贸易",
         "revenue": 7607006,
         "city": "杭州",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -6497,8 +6497,8 @@
         "shortName": "新华三信息技术",
         "revenue": 7598475,
         "city": "杭州",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -6517,8 +6517,8 @@
         "shortName": "德力西",
         "revenue": 7583101,
         "city": "温州",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -6537,8 +6537,8 @@
         "shortName": "圆通速递",
         "revenue": 7527685,
         "city": "上海",
-        "geocodeSource": "hq-city",
-        "province": "上海"
+        "province": "上海",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -6557,8 +6557,8 @@
         "shortName": "杭州锦江",
         "revenue": 7523063,
         "city": "杭州",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -6577,8 +6577,8 @@
         "shortName": "杭州银行",
         "revenue": 7518550,
         "city": "杭州",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -6594,11 +6594,11 @@
       "properties": {
         "rank": 330,
         "name": "云天化集团有限责任公司",
-        "shortName": "云天化集团",
+        "shortName": "云天化",
         "revenue": 7487934,
         "city": "昆明",
-        "geocodeSource": "hq-city",
-        "province": "云南"
+        "province": "云南",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -6614,11 +6614,11 @@
       "properties": {
         "rank": 331,
         "name": "广东省广物控股集团有限公司",
-        "shortName": "广东省广物控股",
+        "shortName": "广东省广物",
         "revenue": 7482976,
         "city": "广州",
-        "geocodeSource": "hq-city",
-        "province": "广东"
+        "province": "广东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -6634,11 +6634,11 @@
       "properties": {
         "rank": 332,
         "name": "陕西汽车控股集团有限公司",
-        "shortName": "陕西汽车控股",
+        "shortName": "陕西汽车",
         "revenue": 7471802,
         "city": "西安",
-        "geocodeSource": "hq-city",
-        "province": "陕西"
+        "province": "陕西",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -6657,8 +6657,8 @@
         "shortName": "兰州新区商贸物流投资",
         "revenue": 7458882,
         "city": "兰州",
-        "geocodeSource": "hq-city",
-        "province": "甘肃"
+        "province": "甘肃",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -6677,8 +6677,8 @@
         "shortName": "远大物产",
         "revenue": 7448943,
         "city": "宁波",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -6687,8 +6687,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          112.969319,
-          28.218577
+          113.133695,
+          28.194216
         ]
       },
       "properties": {
@@ -6697,8 +6697,8 @@
         "shortName": "蓝思科技",
         "revenue": 7440995,
         "city": "长沙",
-        "geocodeSource": "hq-city",
-        "province": "湖南"
+        "province": "湖南",
+        "geocodeSource": "arcgis-poi"
       }
     },
     {
@@ -6717,8 +6717,8 @@
         "shortName": "山东海科",
         "revenue": 7413337,
         "city": "东营",
-        "geocodeSource": "hq-city",
-        "province": "山东"
+        "province": "山东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -6737,8 +6737,8 @@
         "shortName": "西部矿业",
         "revenue": 7362622,
         "city": "西宁",
-        "geocodeSource": "hq-city",
-        "province": "青海"
+        "province": "青海",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -6757,8 +6757,8 @@
         "shortName": "东方国际",
         "revenue": 7355392,
         "city": "上海",
-        "geocodeSource": "hq-city",
-        "province": "上海"
+        "province": "上海",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -6774,11 +6774,11 @@
       "properties": {
         "rank": 339,
         "name": "恒信汽车集团股份有限公司",
-        "shortName": "恒信汽车集团",
+        "shortName": "恒信汽车",
         "revenue": 7342800,
         "city": "武汉",
-        "geocodeSource": "hq-city",
-        "province": "湖北"
+        "province": "湖北",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -6794,11 +6794,11 @@
       "properties": {
         "rank": 340,
         "name": "江苏国泰国际集团股份有限公司",
-        "shortName": "江苏国泰国际集团",
+        "shortName": "江苏国泰国际",
         "revenue": 7328554,
         "city": "苏州",
-        "geocodeSource": "hq-city",
-        "province": "江苏"
+        "province": "江苏",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -6817,8 +6817,8 @@
         "shortName": "湖北农业发展",
         "revenue": 7324996,
         "city": "武汉",
-        "geocodeSource": "hq-city",
-        "province": "湖北"
+        "province": "湖北",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -6837,8 +6837,8 @@
         "shortName": "金风科技",
         "revenue": 7302348,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -6854,11 +6854,11 @@
       "properties": {
         "rank": 343,
         "name": "广东省建筑工程集团控股有限公司",
-        "shortName": "广东省建筑工程集团",
+        "shortName": "广东省建筑工程",
         "revenue": 7285250,
         "city": "广州",
-        "geocodeSource": "hq-city",
-        "province": "广东"
+        "province": "广东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -6877,8 +6877,8 @@
         "shortName": "河南金利金铅",
         "revenue": 7264952,
         "city": "济源",
-        "geocodeSource": "hq-city",
-        "province": "河南"
+        "province": "河南",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -6897,8 +6897,8 @@
         "shortName": "天津华北",
         "revenue": 7258680,
         "city": "天津",
-        "geocodeSource": "hq-city",
-        "province": "天津"
+        "province": "天津",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -6914,11 +6914,11 @@
       "properties": {
         "rank": 346,
         "name": "山西晋城钢铁控股集团有限公司",
-        "shortName": "山西晋城钢铁控股",
+        "shortName": "山西晋城钢铁",
         "revenue": 7253268,
         "city": "晋城",
-        "geocodeSource": "hq-city",
-        "province": "山西"
+        "province": "山西",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -6937,8 +6937,8 @@
         "shortName": "兴华财富",
         "revenue": 7252894,
         "city": "福州",
-        "geocodeSource": "hq-city",
-        "province": "福建"
+        "province": "福建",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -6954,11 +6954,11 @@
       "properties": {
         "rank": 348,
         "name": "胜星集团有限责任公司",
-        "shortName": "胜星集团",
+        "shortName": "胜星",
         "revenue": 7225311,
         "city": "东营",
-        "geocodeSource": "hq-city",
-        "province": "山东"
+        "province": "山东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -6977,8 +6977,8 @@
         "shortName": "通鼎",
         "revenue": 7212695,
         "city": "苏州",
-        "geocodeSource": "hq-city",
-        "province": "江苏"
+        "province": "江苏",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -6997,8 +6997,8 @@
         "shortName": "福建省金纶高纤",
         "revenue": 7186597,
         "city": "福州",
-        "geocodeSource": "hq-city",
-        "province": "福建"
+        "province": "福建",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -7014,11 +7014,11 @@
       "properties": {
         "rank": 351,
         "name": "安徽省交通控股集团有限公司",
-        "shortName": "安徽省交通控股",
+        "shortName": "安徽省交通",
         "revenue": 7157478,
         "city": "合肥",
-        "geocodeSource": "hq-city",
-        "province": "安徽"
+        "province": "安徽",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -7037,8 +7037,8 @@
         "shortName": "山东东方华龙工贸",
         "revenue": 7100136,
         "city": "东营",
-        "geocodeSource": "hq-city",
-        "province": "山东"
+        "province": "山东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -7057,8 +7057,8 @@
         "shortName": "贵州磷化",
         "revenue": 7048532,
         "city": "贵阳",
-        "geocodeSource": "hq-city",
-        "province": "贵州"
+        "province": "贵州",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -7077,8 +7077,8 @@
         "shortName": "隆基绿能科技",
         "revenue": 7034705,
         "city": "西安",
-        "geocodeSource": "hq-city",
-        "province": "陕西"
+        "province": "陕西",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -7094,11 +7094,11 @@
       "properties": {
         "rank": 355,
         "name": "中华联合保险集团股份有限公司",
-        "shortName": "中华联合保险集团",
+        "shortName": "中华联合保险",
         "revenue": 7034316,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -7117,8 +7117,8 @@
         "shortName": "创维",
         "revenue": 7032400,
         "city": "深圳",
-        "geocodeSource": "hq-city",
-        "province": "广东"
+        "province": "广东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -7127,8 +7127,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          116.79343,
-          33.962147
+          116.816598,
+          33.959372
         ]
       },
       "properties": {
@@ -7137,8 +7137,8 @@
         "shortName": "淮北矿业",
         "revenue": 7032276,
         "city": "淮北",
-        "geocodeSource": "hq-city",
-        "province": "安徽"
+        "province": "安徽",
+        "geocodeSource": "arcgis-poi"
       }
     },
     {
@@ -7157,8 +7157,8 @@
         "shortName": "华勤橡胶工业",
         "revenue": 7029502,
         "city": "济宁",
-        "geocodeSource": "hq-city",
-        "province": "山东"
+        "province": "山东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -7174,11 +7174,11 @@
       "properties": {
         "rank": 359,
         "name": "明阳新能源投资控股集团有限公司",
-        "shortName": "明阳新能源投资控股",
+        "shortName": "明阳新能源投资",
         "revenue": 7000128,
         "city": "中山",
-        "geocodeSource": "hq-city",
-        "province": "广东"
+        "province": "广东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -7197,8 +7197,8 @@
         "shortName": "上海钢银电子商务",
         "revenue": 6994840,
         "city": "上海",
-        "geocodeSource": "hq-city",
-        "province": "上海"
+        "province": "上海",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -7217,8 +7217,8 @@
         "shortName": "山东金岭",
         "revenue": 6982140,
         "city": "东营",
-        "geocodeSource": "hq-city",
-        "province": "山东"
+        "province": "山东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -7234,11 +7234,11 @@
       "properties": {
         "rank": 362,
         "name": "广州产业投资控股集团有限公司",
-        "shortName": "广州产业投资控股",
+        "shortName": "广州产业投资",
         "revenue": 6973578,
         "city": "广州",
-        "geocodeSource": "hq-city",
-        "province": "广东"
+        "province": "广东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -7257,8 +7257,8 @@
         "shortName": "江西省投资",
         "revenue": 6904049,
         "city": "南昌",
-        "geocodeSource": "hq-city",
-        "province": "江西"
+        "province": "江西",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -7274,11 +7274,11 @@
       "properties": {
         "rank": 364,
         "name": "永道控股集团股份有限公司",
-        "shortName": "永道控股集团",
+        "shortName": "永道控股",
         "revenue": 6881012,
         "city": "南京",
-        "geocodeSource": "hq-city",
-        "province": "江苏"
+        "province": "江苏",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -7294,11 +7294,11 @@
       "properties": {
         "rank": 365,
         "name": "南京新工投资集团有限责任公司",
-        "shortName": "南京新工投资集团",
+        "shortName": "南京新工投资",
         "revenue": 6871510,
         "city": "南京",
-        "geocodeSource": "hq-city",
-        "province": "江苏"
+        "province": "江苏",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -7314,11 +7314,11 @@
       "properties": {
         "rank": 366,
         "name": "北京蓝色光标数据科技集团股份有限公司",
-        "shortName": "北京蓝色光标数据科技集团",
+        "shortName": "北京蓝色光标数据科技",
         "revenue": 6869267,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -7337,8 +7337,8 @@
         "shortName": "玖龙纸业",
         "revenue": 6862543,
         "city": "东莞",
-        "geocodeSource": "hq-city",
-        "province": "广东"
+        "province": "广东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -7357,8 +7357,8 @@
         "shortName": "鲁丽",
         "revenue": 6821709,
         "city": "潍坊",
-        "geocodeSource": "hq-city",
-        "province": "山东"
+        "province": "山东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -7377,8 +7377,8 @@
         "shortName": "杭州市城市建设投资",
         "revenue": 6759761,
         "city": "杭州",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -7397,8 +7397,8 @@
         "shortName": "山西晋南钢铁",
         "revenue": 6718490,
         "city": "临汾",
-        "geocodeSource": "hq-city",
-        "province": "山西"
+        "province": "山西",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -7417,8 +7417,8 @@
         "shortName": "中芯国际集成电路制造",
         "revenue": 6703824,
         "city": "上海",
-        "geocodeSource": "hq-city",
-        "province": "上海"
+        "province": "上海",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -7437,8 +7437,8 @@
         "shortName": "天合光能",
         "revenue": 6697455,
         "city": "常州",
-        "geocodeSource": "hq-city",
-        "province": "江苏"
+        "province": "江苏",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -7454,11 +7454,11 @@
       "properties": {
         "rank": 373,
         "name": "三花控股集团有限公司",
-        "shortName": "三花控股",
+        "shortName": "三花",
         "revenue": 6670460,
         "city": "绍兴",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -7477,8 +7477,8 @@
         "shortName": "中国燃气",
         "revenue": 6661156,
         "city": "深圳",
-        "geocodeSource": "hq-city",
-        "province": "广东"
+        "province": "广东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -7497,8 +7497,8 @@
         "shortName": "上海城建",
         "revenue": 6653014,
         "city": "上海",
-        "geocodeSource": "hq-city",
-        "province": "上海"
+        "province": "上海",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -7514,11 +7514,11 @@
       "properties": {
         "rank": 376,
         "name": "振石控股集团有限公司",
-        "shortName": "振石控股",
+        "shortName": "振石",
         "revenue": 6645670,
         "city": "嘉兴",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -7537,8 +7537,8 @@
         "shortName": "重庆市博赛矿业",
         "revenue": 6629926,
         "city": "重庆",
-        "geocodeSource": "hq-city",
-        "province": "重庆"
+        "province": "重庆",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -7557,8 +7557,8 @@
         "shortName": "湖南鸣鸣很忙商业连锁",
         "revenue": 6617034,
         "city": "长沙",
-        "geocodeSource": "hq-city",
-        "province": "湖南"
+        "province": "湖南",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -7574,11 +7574,11 @@
       "properties": {
         "rank": 379,
         "name": "金龙精密铜管集团股份有限公司",
-        "shortName": "金龙精密铜管集团",
+        "shortName": "金龙精密铜管",
         "revenue": 6596102,
         "city": "新乡",
-        "geocodeSource": "hq-city",
-        "province": "河南"
+        "province": "河南",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -7597,8 +7597,8 @@
         "shortName": "深圳前海微众银行",
         "revenue": 6585249,
         "city": "深圳",
-        "geocodeSource": "hq-city",
-        "province": "广东"
+        "province": "广东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -7617,8 +7617,8 @@
         "shortName": "浙江东南网架",
         "revenue": 6559675,
         "city": "杭州",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -7637,8 +7637,8 @@
         "shortName": "深圳传音控股",
         "revenue": 6559124,
         "city": "深圳",
-        "geocodeSource": "hq-city",
-        "province": "广东"
+        "province": "广东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -7657,8 +7657,8 @@
         "shortName": "晶科能源",
         "revenue": 6549187,
         "city": "上饶",
-        "geocodeSource": "hq-city",
-        "province": "江西"
+        "province": "江西",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -7674,11 +7674,11 @@
       "properties": {
         "rank": 384,
         "name": "宜昌兴发集团有限责任公司",
-        "shortName": "宜昌兴发集团",
+        "shortName": "宜昌兴发",
         "revenue": 6546252,
         "city": "宜昌",
-        "geocodeSource": "hq-city",
-        "province": "湖北"
+        "province": "湖北",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -7697,8 +7697,8 @@
         "shortName": "金发科技",
         "revenue": 6539621,
         "city": "广州",
-        "geocodeSource": "hq-city",
-        "province": "广东"
+        "province": "广东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -7714,11 +7714,11 @@
       "properties": {
         "rank": 386,
         "name": "伊电控股集团有限公司",
-        "shortName": "伊电控股",
+        "shortName": "伊电",
         "revenue": 6532203,
         "city": "洛阳",
-        "geocodeSource": "hq-city",
-        "province": "河南"
+        "province": "河南",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -7734,11 +7734,11 @@
       "properties": {
         "rank": 387,
         "name": "宏旺控股集团有限公司",
-        "shortName": "宏旺控股",
+        "shortName": "宏旺",
         "revenue": 6505793,
         "city": "佛山",
-        "geocodeSource": "hq-city",
-        "province": "广东"
+        "province": "广东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -7757,8 +7757,8 @@
         "shortName": "均胜",
         "revenue": 6505561,
         "city": "宁波",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -7774,11 +7774,11 @@
       "properties": {
         "rank": 389,
         "name": "远东控股集团有限公司",
-        "shortName": "远东控股",
+        "shortName": "远东",
         "revenue": 6504419,
         "city": "无锡",
-        "geocodeSource": "hq-city",
-        "province": "江苏"
+        "province": "江苏",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -7797,8 +7797,8 @@
         "shortName": "浙江零跑科技",
         "revenue": 6473186,
         "city": "杭州",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -7817,8 +7817,8 @@
         "shortName": "山西建邦",
         "revenue": 6460416,
         "city": "临汾",
-        "geocodeSource": "hq-city",
-        "province": "山西"
+        "province": "山西",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -7827,8 +7827,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          120.892911,
-          31.972322
+          120.929723,
+          32.033132
         ]
       },
       "properties": {
@@ -7837,8 +7837,8 @@
         "shortName": "南通四建",
         "revenue": 6454826,
         "city": "南通",
-        "geocodeSource": "hq-city",
-        "province": "江苏"
+        "province": "江苏",
+        "geocodeSource": "arcgis-poi"
       }
     },
     {
@@ -7857,8 +7857,8 @@
         "shortName": "山东渤海实业",
         "revenue": 6450831,
         "city": "滨州",
-        "geocodeSource": "hq-city",
-        "province": "山东"
+        "province": "山东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -7877,8 +7877,8 @@
         "shortName": "广西交通投资",
         "revenue": 6431409,
         "city": "南宁",
-        "geocodeSource": "hq-city",
-        "province": "广西"
+        "province": "广西",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -7897,8 +7897,8 @@
         "shortName": "甘肃省公路航空旅游投资",
         "revenue": 6352546,
         "city": "兰州",
-        "geocodeSource": "hq-city",
-        "province": "甘肃"
+        "province": "甘肃",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -7917,8 +7917,8 @@
         "shortName": "欣旺达电子",
         "revenue": 6324625,
         "city": "深圳",
-        "geocodeSource": "hq-city",
-        "province": "广东"
+        "province": "广东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -7937,8 +7937,8 @@
         "shortName": "新兴际华",
         "revenue": 6296386,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -7957,8 +7957,8 @@
         "shortName": "三河汇福粮油",
         "revenue": 6263443,
         "city": "廊坊",
-        "geocodeSource": "hq-city",
-        "province": "河北"
+        "province": "河北",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -7977,8 +7977,8 @@
         "shortName": "彬县煤炭",
         "revenue": 6257761,
         "city": "咸阳",
-        "geocodeSource": "hq-city",
-        "province": "陕西"
+        "province": "陕西",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -7994,11 +7994,11 @@
       "properties": {
         "rank": 400,
         "name": "福建省能源石化集团有限责任公司",
-        "shortName": "福建省能源石化集团",
+        "shortName": "福建省能源石化",
         "revenue": 6253821,
         "city": "福州",
-        "geocodeSource": "hq-city",
-        "province": "福建"
+        "province": "福建",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -8017,8 +8017,8 @@
         "shortName": "携程",
         "revenue": 6251000,
         "city": "上海",
-        "geocodeSource": "hq-city",
-        "province": "上海"
+        "province": "上海",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -8037,8 +8037,8 @@
         "shortName": "山东垦利石化",
         "revenue": 6200507,
         "city": "东营",
-        "geocodeSource": "hq-city",
-        "province": "山东"
+        "province": "山东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -8054,11 +8054,11 @@
       "properties": {
         "rank": 403,
         "name": "海南省农垦投资控股集团有限公司",
-        "shortName": "海南省农垦投资控股",
+        "shortName": "海南省农垦投资",
         "revenue": 6199193,
         "city": "海口",
-        "geocodeSource": "hq-city",
-        "province": "海南"
+        "province": "海南",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -8074,11 +8074,11 @@
       "properties": {
         "rank": 404,
         "name": "湖南省矿产资源集团有限责任公司",
-        "shortName": "湖南省矿产资源集团",
+        "shortName": "湖南省矿产资源",
         "revenue": 6168977,
         "city": "长沙",
-        "geocodeSource": "hq-city",
-        "province": "湖南"
+        "province": "湖南",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -8097,8 +8097,8 @@
         "shortName": "浙江前程投资",
         "revenue": 6150744,
         "city": "宁波",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -8117,8 +8117,8 @@
         "shortName": "惠州亿纬锂能",
         "revenue": 6146963,
         "city": "惠州",
-        "geocodeSource": "hq-city",
-        "province": "广东"
+        "province": "广东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -8137,8 +8137,8 @@
         "shortName": "中铁集装箱运输",
         "revenue": 6124666,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -8154,11 +8154,11 @@
       "properties": {
         "rank": 408,
         "name": "稻花香集团",
-        "shortName": "稻花香集团",
+        "shortName": "稻花香",
         "revenue": 6103570,
         "city": "宜昌",
-        "geocodeSource": "hq-city",
-        "province": "湖北"
+        "province": "湖北",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -8177,8 +8177,8 @@
         "shortName": "湖北文化旅游",
         "revenue": 6089326,
         "city": "武汉",
-        "geocodeSource": "hq-city",
-        "province": "湖北"
+        "province": "湖北",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -8187,8 +8187,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          117.18134,
-          39.070434
+          117.700665,
+          39.003057
         ]
       },
       "properties": {
@@ -8197,8 +8197,8 @@
         "shortName": "渤海银行",
         "revenue": 6081149,
         "city": "天津",
-        "geocodeSource": "hq-city",
-        "province": "天津"
+        "province": "天津",
+        "geocodeSource": "arcgis-poi"
       }
     },
     {
@@ -8217,8 +8217,8 @@
         "shortName": "新疆生产建设兵团建设工程",
         "revenue": 6058994,
         "city": "乌鲁木齐",
-        "geocodeSource": "hq-city",
-        "province": "新疆"
+        "province": "新疆",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -8237,8 +8237,8 @@
         "shortName": "安徽楚江科技新材料",
         "revenue": 6057669,
         "city": "芜湖",
-        "geocodeSource": "hq-city",
-        "province": "安徽"
+        "province": "安徽",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -8247,8 +8247,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          118.179851,
-          39.622908
+          118.18754,
+          39.622315
         ]
       },
       "properties": {
@@ -8257,8 +8257,8 @@
         "shortName": "开滦",
         "revenue": 6050227,
         "city": "唐山",
-        "geocodeSource": "hq-city",
-        "province": "河北"
+        "province": "河北",
+        "geocodeSource": "arcgis-poi"
       }
     },
     {
@@ -8277,8 +8277,8 @@
         "shortName": "广西北部湾投资",
         "revenue": 6044574,
         "city": "南宁",
-        "geocodeSource": "hq-city",
-        "province": "广西"
+        "province": "广西",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -8294,11 +8294,11 @@
       "properties": {
         "rank": 415,
         "name": "三宝集团股份有限公司",
-        "shortName": "三宝集团",
+        "shortName": "三宝",
         "revenue": 6034941,
         "city": "漳州",
-        "geocodeSource": "hq-city",
-        "province": "福建"
+        "province": "福建",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -8317,8 +8317,8 @@
         "shortName": "华峰",
         "revenue": 6015998,
         "city": "温州",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -8337,8 +8337,8 @@
         "shortName": "贵州能源",
         "revenue": 6007684,
         "city": "贵阳",
-        "geocodeSource": "hq-city",
-        "province": "贵州"
+        "province": "贵州",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -8357,8 +8357,8 @@
         "shortName": "宗申产业",
         "revenue": 6001217,
         "city": "重庆",
-        "geocodeSource": "hq-city",
-        "province": "重庆"
+        "province": "重庆",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -8374,11 +8374,11 @@
       "properties": {
         "rank": 419,
         "name": "天津渤海化工集团有限责任公司",
-        "shortName": "天津渤海化工集团",
+        "shortName": "天津渤海化工",
         "revenue": 6000061,
         "city": "天津",
-        "geocodeSource": "hq-city",
-        "province": "天津"
+        "province": "天津",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -8397,8 +8397,8 @@
         "shortName": "福佳",
         "revenue": 5997547,
         "city": "大连",
-        "geocodeSource": "hq-city",
-        "province": "辽宁"
+        "province": "辽宁",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -8417,8 +8417,8 @@
         "shortName": "河南双汇投资发展",
         "revenue": 5945972,
         "city": "漯河",
-        "geocodeSource": "hq-city",
-        "province": "河南"
+        "province": "河南",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -8437,8 +8437,8 @@
         "shortName": "南昌市政公用",
         "revenue": 5933634,
         "city": "南昌",
-        "geocodeSource": "hq-city",
-        "province": "江西"
+        "province": "江西",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -8454,11 +8454,11 @@
       "properties": {
         "rank": 423,
         "name": "浙江中成控股集团有限公司",
-        "shortName": "浙江中成控股",
+        "shortName": "浙江中成",
         "revenue": 5831125,
         "city": "绍兴",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -8477,8 +8477,8 @@
         "shortName": "厦门路桥工程物资",
         "revenue": 5828315,
         "city": "厦门",
-        "geocodeSource": "hq-city",
-        "province": "福建"
+        "province": "福建",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -8487,8 +8487,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          113.612371,
-          34.771436
+          113.730978,
+          34.823381
         ]
       },
       "properties": {
@@ -8497,8 +8497,8 @@
         "shortName": "超聚变数字技术",
         "revenue": 5824616,
         "city": "郑州",
-        "geocodeSource": "hq-city",
-        "province": "河南"
+        "province": "河南",
+        "geocodeSource": "osm-photon"
       }
     },
     {
@@ -8514,11 +8514,11 @@
       "properties": {
         "rank": 426,
         "name": "上海华谊控股集团有限公司",
-        "shortName": "上海华谊控股",
+        "shortName": "上海华谊",
         "revenue": 5803357,
         "city": "上海",
-        "geocodeSource": "hq-city",
-        "province": "上海"
+        "province": "上海",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -8537,8 +8537,8 @@
         "shortName": "漳州市九龙江",
         "revenue": 5794556,
         "city": "漳州",
-        "geocodeSource": "hq-city",
-        "province": "福建"
+        "province": "福建",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -8554,11 +8554,11 @@
       "properties": {
         "rank": 428,
         "name": "卧龙控股集团有限公司",
-        "shortName": "卧龙控股",
+        "shortName": "卧龙",
         "revenue": 5789758,
         "city": "绍兴",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -8567,8 +8567,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          116.41714,
-          39.891506
+          116.226927,
+          40.223314
         ]
       },
       "properties": {
@@ -8577,8 +8577,8 @@
         "shortName": "物美科技",
         "revenue": 5773882,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "arcgis-poi"
       }
     },
     {
@@ -8594,11 +8594,11 @@
       "properties": {
         "rank": 430,
         "name": "佛山市投资控股集团有限公司",
-        "shortName": "佛山市投资控股",
+        "shortName": "佛山市投资",
         "revenue": 5769784,
         "city": "佛山",
-        "geocodeSource": "hq-city",
-        "province": "广东"
+        "province": "广东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -8614,11 +8614,11 @@
       "properties": {
         "rank": 431,
         "name": "青岛西海岸新区海洋控股集团有限公司",
-        "shortName": "青岛西海岸新区海洋控股",
+        "shortName": "青岛西海岸新区海洋",
         "revenue": 5725732,
         "city": "青岛",
-        "geocodeSource": "hq-city",
-        "province": "山东"
+        "province": "山东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -8637,8 +8637,8 @@
         "shortName": "金澳科技（湖北）化工",
         "revenue": 5693963,
         "city": "潜江",
-        "geocodeSource": "hq-city",
-        "province": "湖北"
+        "province": "湖北",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -8657,8 +8657,8 @@
         "shortName": "广西玉柴机器",
         "revenue": 5693360,
         "city": "玉林",
-        "geocodeSource": "hq-city",
-        "province": "广西"
+        "province": "广西",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -8674,11 +8674,11 @@
       "properties": {
         "rank": 434,
         "name": "山西交通控股集团有限公司",
-        "shortName": "山西交通控股",
+        "shortName": "山西交通",
         "revenue": 5667396,
         "city": "太原",
-        "geocodeSource": "hq-city",
-        "province": "山西"
+        "province": "山西",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -8697,8 +8697,8 @@
         "shortName": "龙信建设",
         "revenue": 5662310,
         "city": "南通",
-        "geocodeSource": "hq-city",
-        "province": "江苏"
+        "province": "江苏",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -8717,8 +8717,8 @@
         "shortName": "福建漳龙",
         "revenue": 5618291,
         "city": "漳州",
-        "geocodeSource": "hq-city",
-        "province": "福建"
+        "province": "福建",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -8737,8 +8737,8 @@
         "shortName": "济源市万洋冶炼",
         "revenue": 5613841,
         "city": "济源",
-        "geocodeSource": "hq-city",
-        "province": "河南"
+        "province": "河南",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -8757,8 +8757,8 @@
         "shortName": "湖南省高速公路",
         "revenue": 5611166,
         "city": "长沙",
-        "geocodeSource": "hq-city",
-        "province": "湖南"
+        "province": "湖南",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -8777,8 +8777,8 @@
         "shortName": "弘阳",
         "revenue": 5608865,
         "city": "南京",
-        "geocodeSource": "hq-city",
-        "province": "江苏"
+        "province": "江苏",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -8794,11 +8794,11 @@
       "properties": {
         "rank": 440,
         "name": "青岛西海岸新区融合控股集团有限公司",
-        "shortName": "青岛西海岸新区融合控股",
+        "shortName": "青岛西海岸新区融合",
         "revenue": 5607635,
         "city": "青岛",
-        "geocodeSource": "hq-city",
-        "province": "山东"
+        "province": "山东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -8817,8 +8817,8 @@
         "shortName": "广东德赛",
         "revenue": 5598872,
         "city": "惠州",
-        "geocodeSource": "hq-city",
-        "province": "广东"
+        "province": "广东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -8837,8 +8837,8 @@
         "shortName": "双良",
         "revenue": 5574047,
         "city": "无锡",
-        "geocodeSource": "hq-city",
-        "province": "江苏"
+        "province": "江苏",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -8854,11 +8854,11 @@
       "properties": {
         "rank": 443,
         "name": "万通海欣控股集团股份有限公司",
-        "shortName": "万通海欣控股集团",
+        "shortName": "万通海欣控股",
         "revenue": 5573920,
         "city": "东营",
-        "geocodeSource": "hq-city",
-        "province": "山东"
+        "province": "山东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -8877,8 +8877,8 @@
         "shortName": "太平鸟",
         "revenue": 5561914,
         "city": "宁波",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -8897,8 +8897,8 @@
         "shortName": "深圳市爱施德",
         "revenue": 5522220,
         "city": "深圳",
-        "geocodeSource": "hq-city",
-        "province": "广东"
+        "province": "广东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -8914,11 +8914,11 @@
       "properties": {
         "rank": 446,
         "name": "内蒙古鄂尔多斯投资控股集团有限公司",
-        "shortName": "内蒙古鄂尔多斯投资控股",
+        "shortName": "内蒙古鄂尔多斯投资",
         "revenue": 5515418,
         "city": "鄂尔多斯",
-        "geocodeSource": "hq-city",
-        "province": "内蒙古"
+        "province": "内蒙古",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -8934,11 +8934,11 @@
       "properties": {
         "rank": 447,
         "name": "四川九洲投资控股集团有限公司",
-        "shortName": "四川九洲投资控股",
+        "shortName": "四川九洲投资",
         "revenue": 5508291,
         "city": "绵阳",
-        "geocodeSource": "hq-city",
-        "province": "四川"
+        "province": "四川",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -8954,11 +8954,11 @@
       "properties": {
         "rank": 448,
         "name": "石横特钢控股集团有限公司",
-        "shortName": "石横特钢控股",
+        "shortName": "石横特钢",
         "revenue": 5492942,
         "city": "泰安",
-        "geocodeSource": "hq-city",
-        "province": "山东"
+        "province": "山东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -8974,11 +8974,11 @@
       "properties": {
         "rank": 449,
         "name": "湖南博长控股集团有限公司",
-        "shortName": "湖南博长控股",
+        "shortName": "湖南博长",
         "revenue": 5483140,
         "city": "娄底",
-        "geocodeSource": "hq-city",
-        "province": "湖南"
+        "province": "湖南",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -8997,8 +8997,8 @@
         "shortName": "广东省交通",
         "revenue": 5460479,
         "city": "广州",
-        "geocodeSource": "hq-city",
-        "province": "广东"
+        "province": "广东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -9017,8 +9017,8 @@
         "shortName": "中国永达汽车服务",
         "revenue": 5459993,
         "city": "上海",
-        "geocodeSource": "hq-city",
-        "province": "上海"
+        "province": "上海",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -9027,18 +9027,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          120.071373,
-          30.875915
+          120.340108,
+          30.317464
         ]
       },
       "properties": {
         "rank": 452,
         "name": "浙江升华控股集团有限公司",
-        "shortName": "浙江升华控股",
+        "shortName": "浙江升华",
         "revenue": 5429588,
         "city": "湖州",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "arcgis-poi"
       }
     },
     {
@@ -9057,8 +9057,8 @@
         "shortName": "河南钢铁",
         "revenue": 5411986,
         "city": "郑州",
-        "geocodeSource": "hq-city",
-        "province": "河南"
+        "province": "河南",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -9077,8 +9077,8 @@
         "shortName": "山东九羊",
         "revenue": 5409064,
         "city": "济南",
-        "geocodeSource": "hq-city",
-        "province": "山东"
+        "province": "山东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -9097,8 +9097,8 @@
         "shortName": "华阳新材料科技",
         "revenue": 5400360,
         "city": "阳泉",
-        "geocodeSource": "hq-city",
-        "province": "山西"
+        "province": "山西",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -9107,8 +9107,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          117.1261,
-          36.661592
+          117.044072,
+          36.666319
         ]
       },
       "properties": {
@@ -9117,8 +9117,8 @@
         "shortName": "恒丰银行",
         "revenue": 5372734,
         "city": "济南",
-        "geocodeSource": "hq-city",
-        "province": "山东"
+        "province": "山东",
+        "geocodeSource": "arcgis-poi"
       }
     },
     {
@@ -9137,8 +9137,8 @@
         "shortName": "武汉城市建设",
         "revenue": 5363551,
         "city": "武汉",
-        "geocodeSource": "hq-city",
-        "province": "湖北"
+        "province": "湖北",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -9154,11 +9154,11 @@
       "properties": {
         "rank": 458,
         "name": "云南锡业集团（控股）有限责任公司",
-        "shortName": "云南锡业集团",
+        "shortName": "云南锡业",
         "revenue": 5360114,
         "city": "昆明",
-        "geocodeSource": "hq-city",
-        "province": "云南"
+        "province": "云南",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -9167,8 +9167,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          120.885116,
-          32.002373
+          121.068562,
+          32.085227
         ]
       },
       "properties": {
@@ -9177,8 +9177,8 @@
         "shortName": "通州建总",
         "revenue": 5352533,
         "city": "南通",
-        "geocodeSource": "hq-city",
-        "province": "江苏"
+        "province": "江苏",
+        "geocodeSource": "arcgis-poi"
       }
     },
     {
@@ -9187,8 +9187,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          119.286923,
-          26.048189
+          119.304822,
+          26.024528
         ]
       },
       "properties": {
@@ -9197,8 +9197,8 @@
         "shortName": "永辉超市",
         "revenue": 5350757,
         "city": "福州",
-        "geocodeSource": "hq-city",
-        "province": "福建"
+        "province": "福建",
+        "geocodeSource": "arcgis-poi"
       }
     },
     {
@@ -9217,8 +9217,8 @@
         "shortName": "水发",
         "revenue": 5343422,
         "city": "济南",
-        "geocodeSource": "hq-city",
-        "province": "山东"
+        "province": "山东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -9234,11 +9234,11 @@
       "properties": {
         "rank": 462,
         "name": "武汉产业投资控股集团有限公司",
-        "shortName": "武汉产业投资控股",
+        "shortName": "武汉产业投资",
         "revenue": 5323740,
         "city": "武汉",
-        "geocodeSource": "hq-city",
-        "province": "湖北"
+        "province": "湖北",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -9247,8 +9247,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          121.480148,
-          31.220279
+          121.48609,
+          31.241842
         ]
       },
       "properties": {
@@ -9257,8 +9257,8 @@
         "shortName": "老凤祥",
         "revenue": 5282338,
         "city": "上海",
-        "geocodeSource": "hq-city",
-        "province": "上海"
+        "province": "上海",
+        "geocodeSource": "arcgis-poi"
       }
     },
     {
@@ -9277,8 +9277,8 @@
         "shortName": "农夫山泉",
         "revenue": 5255291,
         "city": "杭州",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -9297,8 +9297,8 @@
         "shortName": "淄博鑫泰石化",
         "revenue": 5239233,
         "city": "淄博",
-        "geocodeSource": "hq-city",
-        "province": "山东"
+        "province": "山东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -9317,8 +9317,8 @@
         "shortName": "万洋",
         "revenue": 5234469,
         "city": "温州",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -9337,8 +9337,8 @@
         "shortName": "汇通达网络",
         "revenue": 5229746,
         "city": "南京",
-        "geocodeSource": "hq-city",
-        "province": "江苏"
+        "province": "江苏",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -9347,8 +9347,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          112.9388,
-          28.1962
+          112.876685,
+          28.214232
         ]
       },
       "properties": {
@@ -9357,8 +9357,8 @@
         "shortName": "中联重科",
         "revenue": 5210713,
         "city": "长沙",
-        "geocodeSource": "hq-city",
-        "province": "湖南"
+        "province": "湖南",
+        "geocodeSource": "arcgis-poi"
       }
     },
     {
@@ -9377,8 +9377,8 @@
         "shortName": "江苏华宏实业",
         "revenue": 5203183,
         "city": "无锡",
-        "geocodeSource": "hq-city",
-        "province": "江苏"
+        "province": "江苏",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -9397,8 +9397,8 @@
         "shortName": "五得利面粉",
         "revenue": 5193821,
         "city": "邯郸",
-        "geocodeSource": "hq-city",
-        "province": "河北"
+        "province": "河北",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -9417,8 +9417,8 @@
         "shortName": "宁波海天企业管理",
         "revenue": 5166443,
         "city": "宁波",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -9437,8 +9437,8 @@
         "shortName": "河南丰利石化",
         "revenue": 5157237,
         "city": "濮阳",
-        "geocodeSource": "hq-city",
-        "province": "河南"
+        "province": "河南",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -9457,8 +9457,8 @@
         "shortName": "道恩",
         "revenue": 5156417,
         "city": "烟台",
-        "geocodeSource": "hq-city",
-        "province": "山东"
+        "province": "山东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -9474,11 +9474,11 @@
       "properties": {
         "rank": 474,
         "name": "韵达控股集团股份有限公司",
-        "shortName": "韵达控股集团",
+        "shortName": "韵达控股",
         "revenue": 5147471,
         "city": "上海",
-        "geocodeSource": "hq-city",
-        "province": "上海"
+        "province": "上海",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -9494,11 +9494,11 @@
       "properties": {
         "rank": 475,
         "name": "福建万辰食品集团股份有限公司",
-        "shortName": "福建万辰食品集团",
+        "shortName": "福建万辰食品",
         "revenue": 5145890,
         "city": "漳州",
-        "geocodeSource": "hq-city",
-        "province": "福建"
+        "province": "福建",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -9517,8 +9517,8 @@
         "shortName": "广东领益智造",
         "revenue": 5142894,
         "city": "江门",
-        "geocodeSource": "hq-city",
-        "province": "广东"
+        "province": "广东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -9537,8 +9537,8 @@
         "shortName": "甘肃省建设投资",
         "revenue": 5133519,
         "city": "兰州",
-        "geocodeSource": "hq-city",
-        "province": "甘肃"
+        "province": "甘肃",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -9557,8 +9557,8 @@
         "shortName": "中国信息通信科技",
         "revenue": 5132165,
         "city": "武汉",
-        "geocodeSource": "hq-city",
-        "province": "湖北"
+        "province": "湖北",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -9567,8 +9567,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          106.570674,
-          29.556986
+          106.379106,
+          29.708049
         ]
       },
       "properties": {
@@ -9577,8 +9577,8 @@
         "shortName": "重庆农村商业银行",
         "revenue": 5121769,
         "city": "重庆",
-        "geocodeSource": "hq-city",
-        "province": "重庆"
+        "province": "重庆",
+        "geocodeSource": "arcgis-poi"
       }
     },
     {
@@ -9597,8 +9597,8 @@
         "shortName": "山东民生",
         "revenue": 5119571,
         "city": "济南",
-        "geocodeSource": "hq-city",
-        "province": "山东"
+        "province": "山东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -9614,11 +9614,11 @@
       "properties": {
         "rank": 481,
         "name": "福州左海控股集团有限公司",
-        "shortName": "福州左海控股",
+        "shortName": "福州左海",
         "revenue": 5101817,
         "city": "福州",
-        "geocodeSource": "hq-city",
-        "province": "福建"
+        "province": "福建",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -9637,8 +9637,8 @@
         "shortName": "北京国联视讯信息技术",
         "revenue": 5098136,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -9654,11 +9654,11 @@
       "properties": {
         "rank": 483,
         "name": "湖南五江控股集团有限公司",
-        "shortName": "湖南五江控股",
+        "shortName": "湖南五江",
         "revenue": 5068621,
         "city": "娄底",
-        "geocodeSource": "hq-city",
-        "province": "湖南"
+        "province": "湖南",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -9674,11 +9674,11 @@
       "properties": {
         "rank": 484,
         "name": "天津友发钢管集团股份有限公司",
-        "shortName": "天津友发钢管集团",
+        "shortName": "天津友发钢管",
         "revenue": 5067109,
         "city": "天津",
-        "geocodeSource": "hq-city",
-        "province": "天津"
+        "province": "天津",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -9687,8 +9687,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          113.625998,
-          34.762585
+          113.182101,
+          33.769065
         ]
       },
       "properties": {
@@ -9697,8 +9697,8 @@
         "shortName": "中原银行",
         "revenue": 5042962,
         "city": "郑州",
-        "geocodeSource": "hq-city",
-        "province": "河南"
+        "province": "河南",
+        "geocodeSource": "arcgis-poi"
       }
     },
     {
@@ -9717,8 +9717,8 @@
         "shortName": "东浩兰生",
         "revenue": 5042441,
         "city": "上海",
-        "geocodeSource": "hq-city",
-        "province": "上海"
+        "province": "上海",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -9737,8 +9737,8 @@
         "shortName": "波司登",
         "revenue": 5027592,
         "city": "苏州",
-        "geocodeSource": "hq-city",
-        "province": "江苏"
+        "province": "江苏",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -9757,8 +9757,8 @@
         "shortName": "极兔速递",
         "revenue": 4962612,
         "city": "上海",
-        "geocodeSource": "hq-city",
-        "province": "上海"
+        "province": "上海",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -9767,18 +9767,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          113.629477,
-          34.714874
+          113.682362,
+          34.689394
         ]
       },
       "properties": {
         "rank": 489,
         "name": "郑州宇通企业集团",
-        "shortName": "郑州宇通企业集团",
+        "shortName": "郑州宇通",
         "revenue": 4937544,
         "city": "郑州",
-        "geocodeSource": "hq-city",
-        "province": "河南"
+        "province": "河南",
+        "geocodeSource": "osm-photon"
       }
     },
     {
@@ -9797,8 +9797,8 @@
         "shortName": "晶澳太阳能科技",
         "revenue": 4912871,
         "city": "北京",
-        "geocodeSource": "hq-city",
-        "province": "北京"
+        "province": "北京",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -9817,8 +9817,8 @@
         "shortName": "中通快递",
         "revenue": 4909867,
         "city": "上海",
-        "geocodeSource": "hq-city",
-        "province": "上海"
+        "province": "上海",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -9834,11 +9834,11 @@
       "properties": {
         "rank": 492,
         "name": "苏宁易购集团股份有限公司",
-        "shortName": "苏宁易购集团",
+        "shortName": "苏宁易购",
         "revenue": 4895791,
         "city": "南京",
-        "geocodeSource": "hq-city",
-        "province": "江苏"
+        "province": "江苏",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -9857,8 +9857,8 @@
         "shortName": "广西现代物流",
         "revenue": 4882688,
         "city": "南宁",
-        "geocodeSource": "hq-city",
-        "province": "广西"
+        "province": "广西",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -9877,8 +9877,8 @@
         "shortName": "得力",
         "revenue": 4880605,
         "city": "宁波",
-        "geocodeSource": "hq-city",
-        "province": "浙江"
+        "province": "浙江",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -9897,8 +9897,8 @@
         "shortName": "桂林力源粮油食品",
         "revenue": 4875669,
         "city": "桂林",
-        "geocodeSource": "hq-city",
-        "province": "广西"
+        "province": "广西",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -9914,11 +9914,11 @@
       "properties": {
         "rank": 496,
         "name": "华鲁控股集团有限公司",
-        "shortName": "华鲁控股",
+        "shortName": "华鲁",
         "revenue": 4855574,
         "city": "济南",
-        "geocodeSource": "hq-city",
-        "province": "山东"
+        "province": "山东",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -9937,8 +9937,8 @@
         "shortName": "中伟新材料",
         "revenue": 4813998,
         "city": "长沙",
-        "geocodeSource": "hq-city",
-        "province": "湖南"
+        "province": "湖南",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -9957,8 +9957,8 @@
         "shortName": "上海闽路润贸易",
         "revenue": 4813927,
         "city": "上海",
-        "geocodeSource": "hq-city",
-        "province": "上海"
+        "province": "上海",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -9974,11 +9974,11 @@
       "properties": {
         "rank": 499,
         "name": "宁夏宝丰能源集团股份有限公司",
-        "shortName": "宁夏宝丰能源集团",
+        "shortName": "宁夏宝丰能源",
         "revenue": 4803756,
         "city": "银川",
-        "geocodeSource": "hq-city",
-        "province": "宁夏"
+        "province": "宁夏",
+        "geocodeSource": "hq-city"
       }
     },
     {
@@ -9994,11 +9994,11 @@
       "properties": {
         "rank": 500,
         "name": "广东粤海控股集团有限公司",
-        "shortName": "广东粤海控股",
+        "shortName": "广东粤海",
         "revenue": 4793562,
         "city": "广州",
-        "geocodeSource": "hq-city",
-        "province": "广东"
+        "province": "广东",
+        "geocodeSource": "hq-city"
       }
     }
   ]
