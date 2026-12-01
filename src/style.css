@@ -55,7 +55,7 @@ html, body, #app {
   gap: 8px;
 }
 
-.mobile-close-btn {
+.sidebar-header .mobile-close-btn {
   display: none;
   color: #e2e8f0;
   font-size: 15px;
@@ -573,7 +573,7 @@ html, body, #app {
     transform: translateY(0);
   }
 
-  .mobile-close-btn {
+  .sidebar-header .mobile-close-btn {
     display: inline-flex;
   }
 
