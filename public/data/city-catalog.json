@@ -1,0 +1,1383 @@
+[
+  {
+    "cityId": "beijing",
+    "city": "北京",
+    "province": "北京",
+    "coordinates": [
+      116.4074,
+      39.9042
+    ],
+    "aliases": [
+      "北京市"
+    ]
+  },
+  {
+    "cityId": "shanghai",
+    "city": "上海",
+    "province": "上海",
+    "coordinates": [
+      121.4737,
+      31.2304
+    ],
+    "aliases": [
+      "上海市"
+    ]
+  },
+  {
+    "cityId": "tianjin",
+    "city": "天津",
+    "province": "天津",
+    "coordinates": [
+      117.201,
+      39.0842
+    ],
+    "aliases": [
+      "天津市"
+    ]
+  },
+  {
+    "cityId": "chongqing",
+    "city": "重庆",
+    "province": "重庆",
+    "coordinates": [
+      106.5516,
+      29.563
+    ],
+    "aliases": [
+      "重庆市"
+    ]
+  },
+  {
+    "cityId": "shenzhen",
+    "city": "深圳",
+    "province": "广东",
+    "coordinates": [
+      114.0579,
+      22.5431
+    ],
+    "aliases": [
+      "深圳市"
+    ]
+  },
+  {
+    "cityId": "guangzhou",
+    "city": "广州",
+    "province": "广东",
+    "coordinates": [
+      113.2644,
+      23.1291
+    ],
+    "aliases": [
+      "广州市"
+    ]
+  },
+  {
+    "cityId": "wuhan",
+    "city": "武汉",
+    "province": "湖北",
+    "coordinates": [
+      114.3054,
+      30.5931
+    ],
+    "aliases": [
+      "武汉市"
+    ]
+  },
+  {
+    "cityId": "chengdu",
+    "city": "成都",
+    "province": "四川",
+    "coordinates": [
+      104.0668,
+      30.5728
+    ],
+    "aliases": [
+      "成都市"
+    ]
+  },
+  {
+    "cityId": "changchun",
+    "city": "长春",
+    "province": "吉林",
+    "coordinates": [
+      125.3235,
+      43.8171
+    ],
+    "aliases": [
+      "长春市"
+    ]
+  },
+  {
+    "cityId": "harbin",
+    "city": "哈尔滨",
+    "province": "黑龙江",
+    "coordinates": [
+      126.535,
+      45.8038
+    ],
+    "aliases": [
+      "哈尔滨市"
+    ]
+  },
+  {
+    "cityId": "anshan",
+    "city": "鞍山",
+    "province": "辽宁",
+    "coordinates": [
+      122.9946,
+      41.1085
+    ],
+    "aliases": [
+      "鞍山市"
+    ]
+  },
+  {
+    "cityId": "ganzhou",
+    "city": "赣州",
+    "province": "江西",
+    "coordinates": [
+      114.9336,
+      25.831
+    ],
+    "aliases": [
+      "赣州市"
+    ]
+  },
+  {
+    "cityId": "linzhi",
+    "city": "林芝",
+    "province": "西藏",
+    "coordinates": [
+      94.3615,
+      29.6491
+    ],
+    "aliases": [
+      "林芝市"
+    ]
+  },
+  {
+    "cityId": "qiqihar",
+    "city": "齐齐哈尔",
+    "province": "黑龙江",
+    "coordinates": [
+      123.9182,
+      47.3543
+    ],
+    "aliases": [
+      "齐齐哈尔市"
+    ]
+  },
+  {
+    "cityId": "xiongan",
+    "city": "雄安新区",
+    "province": "河北",
+    "coordinates": [
+      115.9838,
+      39.0485
+    ],
+    "aliases": [
+      "雄安",
+      "河北雄安新区"
+    ]
+  },
+  {
+    "cityId": "hongkong",
+    "city": "香港",
+    "province": "香港特别行政区",
+    "coordinates": [
+      114.1694,
+      22.3193
+    ],
+    "aliases": [
+      "香港特别行政区"
+    ]
+  },
+  {
+    "cityId": "macau",
+    "city": "澳门",
+    "province": "澳门特别行政区",
+    "coordinates": [
+      113.5439,
+      22.1987
+    ],
+    "aliases": [
+      "澳门特别行政区"
+    ]
+  },
+  {
+    "cityId": "nanjing",
+    "city": "南京",
+    "province": "江苏",
+    "coordinates": [
+      118.7969,
+      32.0603
+    ],
+    "aliases": [
+      "南京市"
+    ]
+  },
+  {
+    "cityId": "hangzhou",
+    "city": "杭州",
+    "province": "浙江",
+    "coordinates": [
+      120.1551,
+      30.2741
+    ],
+    "aliases": [
+      "杭州市"
+    ]
+  },
+  {
+    "cityId": "qingdao",
+    "city": "青岛",
+    "province": "山东",
+    "coordinates": [
+      120.3826,
+      36.0671
+    ],
+    "aliases": [
+      "青岛市"
+    ]
+  },
+  {
+    "cityId": "shenyang",
+    "city": "沈阳",
+    "province": "辽宁",
+    "coordinates": [
+      123.4315,
+      41.8057
+    ],
+    "aliases": [
+      "沈阳市"
+    ]
+  },
+  {
+    "cityId": "fuzhou",
+    "city": "福州",
+    "province": "福建",
+    "coordinates": [
+      119.2965,
+      26.0745
+    ],
+    "aliases": [
+      "福州市"
+    ]
+  },
+  {
+    "cityId": "meishan",
+    "city": "眉山",
+    "province": "四川",
+    "coordinates": [
+      103.8485,
+      30.0754
+    ],
+    "aliases": [
+      "眉山市"
+    ]
+  },
+  {
+    "cityId": "jinan",
+    "city": "济南",
+    "province": "山东",
+    "coordinates": [
+      117.1201,
+      36.6512
+    ],
+    "aliases": [
+      "济南市"
+    ]
+  },
+  {
+    "cityId": "hefei",
+    "city": "合肥",
+    "province": "安徽",
+    "coordinates": [
+      117.2272,
+      31.8206
+    ],
+    "aliases": [
+      "合肥市"
+    ]
+  },
+  {
+    "cityId": "dalian",
+    "city": "大连",
+    "province": "辽宁",
+    "coordinates": [
+      121.6147,
+      38.914
+    ],
+    "aliases": [
+      "大连市"
+    ]
+  },
+  {
+    "cityId": "xining",
+    "city": "西宁",
+    "province": "青海",
+    "coordinates": [
+      101.7782,
+      36.6171
+    ],
+    "aliases": [
+      "西宁市"
+    ]
+  },
+  {
+    "cityId": "changsha",
+    "city": "长沙",
+    "province": "湖南",
+    "coordinates": [
+      112.9388,
+      28.2282
+    ],
+    "aliases": [
+      "长沙市"
+    ]
+  },
+  {
+    "cityId": "tianshui",
+    "city": "天水",
+    "province": "甘肃",
+    "coordinates": [
+      105.7249,
+      34.5809
+    ],
+    "aliases": [
+      "天水市"
+    ]
+  },
+  {
+    "cityId": "baoding",
+    "city": "保定",
+    "province": "河北",
+    "coordinates": [
+      115.4648,
+      38.8739
+    ],
+    "aliases": [
+      "保定市"
+    ]
+  },
+  {
+    "cityId": "shijiazhuang",
+    "city": "石家庄",
+    "province": "河北",
+    "coordinates": [
+      114.5149,
+      38.0428
+    ],
+    "aliases": [
+      "石家庄市"
+    ]
+  },
+  {
+    "cityId": "zhengzhou",
+    "city": "郑州",
+    "province": "河南",
+    "coordinates": [
+      113.6253,
+      34.7466
+    ],
+    "aliases": [
+      "郑州市"
+    ]
+  },
+  {
+    "cityId": "kunming",
+    "city": "昆明",
+    "province": "云南",
+    "coordinates": [
+      102.8329,
+      24.8801
+    ],
+    "aliases": [
+      "昆明市"
+    ]
+  },
+  {
+    "cityId": "nanning",
+    "city": "南宁",
+    "province": "广西",
+    "coordinates": [
+      108.3665,
+      22.817
+    ],
+    "aliases": [
+      "南宁市"
+    ]
+  },
+  {
+    "cityId": "xian",
+    "city": "西安",
+    "province": "陕西",
+    "coordinates": [
+      108.9398,
+      34.3416
+    ],
+    "aliases": [
+      "西安市"
+    ]
+  },
+  {
+    "cityId": "c_e88b8fe5b79e",
+    "city": "苏州",
+    "province": "江苏",
+    "coordinates": [
+      120.5853,
+      31.2989
+    ],
+    "aliases": [
+      "苏州市"
+    ]
+  },
+  {
+    "cityId": "c_e58ea6e997a8",
+    "city": "厦门",
+    "province": "福建",
+    "coordinates": [
+      118.0894,
+      24.4798
+    ],
+    "aliases": [
+      "厦门市"
+    ]
+  },
+  {
+    "cityId": "c_e6bba8e5b79e",
+    "city": "滨州",
+    "province": "山东",
+    "coordinates": [
+      117.9707,
+      37.382
+    ],
+    "aliases": [
+      "滨州市"
+    ]
+  },
+  {
+    "cityId": "c_e58d97e6988c",
+    "city": "南昌",
+    "province": "江西",
+    "coordinates": [
+      115.8582,
+      28.6829
+    ],
+    "aliases": [
+      "南昌市"
+    ]
+  },
+  {
+    "cityId": "c_e4b98ce9b281e69ca8e9bd90",
+    "city": "乌鲁木齐",
+    "province": "新疆",
+    "coordinates": [
+      87.6168,
+      43.8256
+    ],
+    "aliases": [
+      "乌鲁木齐市"
+    ]
+  },
+  {
+    "cityId": "c_e98791e6988c",
+    "city": "金昌",
+    "province": "甘肃",
+    "coordinates": [
+      102.1879,
+      38.5201
+    ],
+    "aliases": [
+      "金昌市"
+    ]
+  },
+  {
+    "cityId": "c_e4bd9be5b1b1",
+    "city": "佛山",
+    "province": "广东",
+    "coordinates": [
+      113.1214,
+      23.0215
+    ],
+    "aliases": [
+      "佛山市"
+    ]
+  },
+  {
+    "cityId": "c_e6b8a9e5b79e",
+    "city": "温州",
+    "province": "浙江",
+    "coordinates": [
+      120.6994,
+      27.9943
+    ],
+    "aliases": [
+      "温州市"
+    ]
+  },
+  {
+    "cityId": "c_e5ae81e5beb7",
+    "city": "宁德",
+    "province": "福建",
+    "coordinates": [
+      119.5479,
+      26.6657
+    ],
+    "aliases": [
+      "宁德市"
+    ]
+  },
+  {
+    "cityId": "c_e6bd8de59d8a",
+    "city": "潍坊",
+    "province": "山东",
+    "coordinates": [
+      119.1618,
+      36.7069
+    ],
+    "aliases": [
+      "潍坊市"
+    ]
+  },
+  {
+    "cityId": "c_e9be99e5b2a9",
+    "city": "龙岩",
+    "province": "福建",
+    "coordinates": [
+      117.0175,
+      25.0751
+    ],
+    "aliases": [
+      "龙岩市"
+    ]
+  },
+  {
+    "cityId": "c_e4b89ce88e9e",
+    "city": "东莞",
+    "province": "广东",
+    "coordinates": [
+      113.7518,
+      23.0207
+    ],
+    "aliases": [
+      "东莞市"
+    ]
+  },
+  {
+    "cityId": "c_e88a9ce6b996",
+    "city": "芜湖",
+    "province": "安徽",
+    "coordinates": [
+      118.4329,
+      31.3529
+    ],
+    "aliases": [
+      "芜湖市"
+    ]
+  },
+  {
+    "cityId": "c_e5a4aae58e9f",
+    "city": "太原",
+    "province": "山西",
+    "coordinates": [
+      112.5489,
+      37.8706
+    ],
+    "aliases": [
+      "太原市"
+    ]
+  },
+  {
+    "cityId": "c_e7839fe58fb0",
+    "city": "烟台",
+    "province": "山东",
+    "coordinates": [
+      121.4479,
+      37.4638
+    ],
+    "aliases": [
+      "烟台市"
+    ]
+  },
+  {
+    "cityId": "c_e9939ce999b5",
+    "city": "铜陵",
+    "province": "安徽",
+    "coordinates": [
+      117.8121,
+      30.9454
+    ],
+    "aliases": [
+      "铜陵市"
+    ]
+  },
+  {
+    "cityId": "c_e5b9b3e9a1b6e5b1b1",
+    "city": "平顶山",
+    "province": "河南",
+    "coordinates": [
+      113.1928,
+      33.7662
+    ],
+    "aliases": [
+      "平顶山市"
+    ]
+  },
+  {
+    "cityId": "c_e982afe983b8",
+    "city": "邯郸",
+    "province": "河北",
+    "coordinates": [
+      114.5391,
+      36.6256
+    ],
+    "aliases": [
+      "邯郸市"
+    ]
+  },
+  {
+    "cityId": "c_e982a2e58fb0",
+    "city": "邢台",
+    "province": "河北",
+    "coordinates": [
+      114.5048,
+      37.0706
+    ],
+    "aliases": [
+      "邢台市"
+    ]
+  },
+  {
+    "cityId": "c_e59889e585b4",
+    "city": "嘉兴",
+    "province": "浙江",
+    "coordinates": [
+      120.7555,
+      30.7461
+    ],
+    "aliases": [
+      "嘉兴市"
+    ]
+  },
+  {
+    "cityId": "c_e6b996e5b79e",
+    "city": "湖州",
+    "province": "浙江",
+    "coordinates": [
+      120.0868,
+      30.8943
+    ],
+    "aliases": [
+      "湖州市"
+    ]
+  },
+  {
+    "cityId": "c_e6b49be998b3",
+    "city": "洛阳",
+    "province": "河南",
+    "coordinates": [
+      112.454,
+      34.6197
+    ],
+    "aliases": [
+      "洛阳市"
+    ]
+  },
+  {
+    "cityId": "c_e5b8b8e5b79e",
+    "city": "常州",
+    "province": "江苏",
+    "coordinates": [
+      119.9741,
+      31.8112
+    ],
+    "aliases": [
+      "常州市"
+    ]
+  },
+  {
+    "cityId": "c_e78fa0e6b5b7",
+    "city": "珠海",
+    "province": "广东",
+    "coordinates": [
+      113.5767,
+      22.2707
+    ],
+    "aliases": [
+      "珠海市"
+    ]
+  },
+  {
+    "cityId": "c_e683a0e5b79e",
+    "city": "惠州",
+    "province": "广东",
+    "coordinates": [
+      114.4162,
+      23.1118
+    ],
+    "aliases": [
+      "惠州市"
+    ]
+  },
+  {
+    "cityId": "c_e5ae81e6b3a2",
+    "city": "宁波",
+    "province": "浙江",
+    "coordinates": [
+      121.544,
+      29.8683
+    ],
+    "aliases": [
+      "宁波市"
+    ]
+  },
+  {
+    "cityId": "c_e4b89ce890a5",
+    "city": "东营",
+    "province": "山东",
+    "coordinates": [
+      118.6747,
+      37.4348
+    ],
+    "aliases": [
+      "东营市"
+    ]
+  },
+  {
+    "cityId": "c_e981b5e4b989",
+    "city": "遵义",
+    "province": "贵州",
+    "coordinates": [
+      106.9274,
+      27.7257
+    ],
+    "aliases": [
+      "遵义市"
+    ]
+  },
+  {
+    "cityId": "c_e6b2a7e5b79e",
+    "city": "沧州",
+    "province": "河北",
+    "coordinates": [
+      116.8388,
+      38.3045
+    ],
+    "aliases": [
+      "沧州市"
+    ]
+  },
+  {
+    "cityId": "c_e88f8fe6b3bd",
+    "city": "菏泽",
+    "province": "山东",
+    "coordinates": [
+      115.4807,
+      35.2338
+    ],
+    "aliases": [
+      "菏泽市"
+    ]
+  },
+  {
+    "cityId": "c_e697a0e994a1",
+    "city": "无锡",
+    "province": "江苏",
+    "coordinates": [
+      120.3119,
+      31.4912
+    ],
+    "aliases": [
+      "无锡市"
+    ]
+  },
+  {
+    "cityId": "c_e58d97e998b3",
+    "city": "南阳",
+    "province": "河南",
+    "coordinates": [
+      112.5283,
+      32.9908
+    ],
+    "aliases": [
+      "南阳市"
+    ]
+  },
+  {
+    "cityId": "c_e59490e5b1b1",
+    "city": "唐山",
+    "province": "河北",
+    "coordinates": [
+      118.1802,
+      39.6309
+    ],
+    "aliases": [
+      "唐山市"
+    ]
+  },
+  {
+    "cityId": "c_e5bb8ae59d8a",
+    "city": "廊坊",
+    "province": "河北",
+    "coordinates": [
+      116.6838,
+      39.538
+    ],
+    "aliases": [
+      "廊坊市"
+    ]
+  },
+  {
+    "cityId": "c_e591bce5928ce6b5a9e789b9",
+    "city": "呼和浩特",
+    "province": "内蒙古",
+    "coordinates": [
+      111.7492,
+      40.8426
+    ],
+    "aliases": [
+      "呼和浩特市"
+    ]
+  },
+  {
+    "cityId": "c_e58c85e5a4b4",
+    "city": "包头",
+    "province": "内蒙古",
+    "coordinates": [
+      109.8404,
+      40.6574
+    ],
+    "aliases": [
+      "包头市"
+    ]
+  },
+  {
+    "cityId": "c_e79b90e59f8e",
+    "city": "盐城",
+    "province": "江苏",
+    "coordinates": [
+      120.1636,
+      33.3474
+    ],
+    "aliases": [
+      "盐城市"
+    ]
+  },
+  {
+    "cityId": "c_e995bfe6b2bb",
+    "city": "长治",
+    "province": "山西",
+    "coordinates": [
+      113.1163,
+      36.1954
+    ],
+    "aliases": [
+      "长治市"
+    ]
+  },
+  {
+    "cityId": "c_e5be90e5b79e",
+    "city": "徐州",
+    "province": "江苏",
+    "coordinates": [
+      117.2841,
+      34.2058
+    ],
+    "aliases": [
+      "徐州市"
+    ]
+  },
+  {
+    "cityId": "c_e998b2e59f8ee6b8af",
+    "city": "防城港",
+    "province": "广西",
+    "coordinates": [
+      108.3556,
+      21.6869
+    ],
+    "aliases": [
+      "防城港市"
+    ]
+  },
+  {
+    "cityId": "c_e58d97e9809a",
+    "city": "南通",
+    "province": "江苏",
+    "coordinates": [
+      120.8943,
+      31.9802
+    ],
+    "aliases": [
+      "南通市"
+    ]
+  },
+  {
+    "cityId": "c_e59095e6a281",
+    "city": "吕梁",
+    "province": "山西",
+    "coordinates": [
+      111.1443,
+      37.5183
+    ],
+    "aliases": [
+      "吕梁市"
+    ]
+  },
+  {
+    "cityId": "c_e4ba91e6b5ae",
+    "city": "云浮",
+    "province": "广东",
+    "coordinates": [
+      112.0444,
+      22.915
+    ],
+    "aliases": [
+      "云浮市"
+    ]
+  },
+  {
+    "cityId": "c_e6b58ee6ba90",
+    "city": "济源",
+    "province": "河南",
+    "coordinates": [
+      112.6027,
+      35.067
+    ],
+    "aliases": [
+      "济源市"
+    ]
+  },
+  {
+    "cityId": "c_e69fb3e5b79e",
+    "city": "柳州",
+    "province": "广西",
+    "coordinates": [
+      109.416,
+      24.3255
+    ],
+    "aliases": [
+      "柳州市"
+    ]
+  },
+  {
+    "cityId": "c_e6988ce59089",
+    "city": "昌吉",
+    "province": "新疆",
+    "coordinates": [
+      87.3082,
+      44.0112
+    ],
+    "aliases": [
+      "昌吉市"
+    ]
+  },
+  {
+    "cityId": "c_e6b58ee5ae81",
+    "city": "济宁",
+    "province": "山东",
+    "coordinates": [
+      116.5872,
+      35.4146
+    ],
+    "aliases": [
+      "济宁市"
+    ]
+  },
+  {
+    "cityId": "c_e98482e5b094e5a49ae696af",
+    "city": "鄂尔多斯",
+    "province": "内蒙古",
+    "coordinates": [
+      109.7813,
+      39.6083
+    ],
+    "aliases": [
+      "鄂尔多斯市"
+    ]
+  },
+  {
+    "cityId": "c_e6a686e69e97",
+    "city": "榆林",
+    "province": "陕西",
+    "coordinates": [
+      109.7346,
+      38.2853
+    ],
+    "aliases": [
+      "榆林市"
+    ]
+  },
+  {
+    "cityId": "c_e59889e5b3aae585b3",
+    "city": "嘉峪关",
+    "province": "甘肃",
+    "coordinates": [
+      98.2892,
+      39.7731
+    ],
+    "aliases": [
+      "嘉峪关市"
+    ]
+  },
+  {
+    "cityId": "c_e799bde993b6",
+    "city": "白银",
+    "province": "甘肃",
+    "coordinates": [
+      104.1376,
+      36.5448
+    ],
+    "aliases": [
+      "白银市"
+    ]
+  },
+  {
+    "cityId": "c_e6b5b7e58fa3",
+    "city": "海口",
+    "province": "海南",
+    "coordinates": [
+      110.1999,
+      20.044
+    ],
+    "aliases": [
+      "海口市"
+    ]
+  },
+  {
+    "cityId": "c_e6b2b3e6b1a0",
+    "city": "河池",
+    "province": "广西",
+    "coordinates": [
+      108.0853,
+      24.6929
+    ],
+    "aliases": [
+      "河池市"
+    ]
+  },
+  {
+    "cityId": "c_e6b389e5b79e",
+    "city": "泉州",
+    "province": "福建",
+    "coordinates": [
+      118.6757,
+      24.8741
+    ],
+    "aliases": [
+      "泉州市"
+    ]
+  },
+  {
+    "cityId": "c_e4b8ade58dab",
+    "city": "中卫",
+    "province": "宁夏",
+    "coordinates": [
+      105.1968,
+      37.5002
+    ],
+    "aliases": [
+      "中卫市"
+    ]
+  },
+  {
+    "cityId": "c_e6b784e58d9a",
+    "city": "淄博",
+    "province": "山东",
+    "coordinates": [
+      118.0549,
+      36.8135
+    ],
+    "aliases": [
+      "淄博市"
+    ]
+  },
+  {
+    "cityId": "c_e697a5e785a7",
+    "city": "日照",
+    "province": "山东",
+    "coordinates": [
+      119.5269,
+      35.4164
+    ],
+    "aliases": [
+      "日照市"
+    ]
+  },
+  {
+    "cityId": "c_e585b0e5b79e",
+    "city": "兰州",
+    "province": "甘肃",
+    "coordinates": [
+      103.8343,
+      36.0611
+    ],
+    "aliases": [
+      "兰州市"
+    ]
+  },
+  {
+    "cityId": "c_e6998be59f8e",
+    "city": "晋城",
+    "province": "山西",
+    "coordinates": [
+      112.8513,
+      35.4907
+    ],
+    "aliases": [
+      "晋城市"
+    ]
+  },
+  {
+    "cityId": "c_e8b4b5e998b3",
+    "city": "贵阳",
+    "province": "贵州",
+    "coordinates": [
+      106.6302,
+      26.6477
+    ],
+    "aliases": [
+      "贵阳市"
+    ]
+  },
+  {
+    "cityId": "c_e6b7aee58c97",
+    "city": "淮北",
+    "province": "安徽",
+    "coordinates": [
+      116.7983,
+      33.9558
+    ],
+    "aliases": [
+      "淮北市"
+    ]
+  },
+  {
+    "cityId": "c_e4b8ade5b1b1",
+    "city": "中山",
+    "province": "广东",
+    "coordinates": [
+      113.3926,
+      22.5176
+    ],
+    "aliases": [
+      "中山市"
+    ]
+  },
+  {
+    "cityId": "c_e4b8b4e6b1be",
+    "city": "临汾",
+    "province": "山西",
+    "coordinates": [
+      111.5189,
+      36.088
+    ],
+    "aliases": [
+      "临汾市"
+    ]
+  },
+  {
+    "cityId": "c_e7bb8de585b4",
+    "city": "绍兴",
+    "province": "浙江",
+    "coordinates": [
+      120.5802,
+      30.0302
+    ],
+    "aliases": [
+      "绍兴市"
+    ]
+  },
+  {
+    "cityId": "c_e696b0e4b9a1",
+    "city": "新乡",
+    "province": "河南",
+    "coordinates": [
+      113.9268,
+      35.303
+    ],
+    "aliases": [
+      "新乡市"
+    ]
+  },
+  {
+    "cityId": "c_e4b88ae9a5b6",
+    "city": "上饶",
+    "province": "江西",
+    "coordinates": [
+      117.9434,
+      28.4549
+    ],
+    "aliases": [
+      "上饶市"
+    ]
+  },
+  {
+    "cityId": "c_e5ae9ce6988c",
+    "city": "宜昌",
+    "province": "湖北",
+    "coordinates": [
+      111.2865,
+      30.692
+    ],
+    "aliases": [
+      "宜昌市"
+    ]
+  },
+  {
+    "cityId": "c_e592b8e998b3",
+    "city": "咸阳",
+    "province": "陕西",
+    "coordinates": [
+      108.709,
+      34.3296
+    ],
+    "aliases": [
+      "咸阳市"
+    ]
+  },
+  {
+    "cityId": "c_e6bcb3e5b79e",
+    "city": "漳州",
+    "province": "福建",
+    "coordinates": [
+      117.6471,
+      24.513
+    ],
+    "aliases": [
+      "漳州市"
+    ]
+  },
+  {
+    "cityId": "c_e6bcafe6b2b3",
+    "city": "漯河",
+    "province": "河南",
+    "coordinates": [
+      114.0168,
+      33.5815
+    ],
+    "aliases": [
+      "漯河市"
+    ]
+  },
+  {
+    "cityId": "c_e6bd9ce6b19f",
+    "city": "潜江",
+    "province": "湖北",
+    "coordinates": [
+      112.8993,
+      30.4015
+    ],
+    "aliases": [
+      "潜江市"
+    ]
+  },
+  {
+    "cityId": "c_e78e89e69e97",
+    "city": "玉林",
+    "province": "广西",
+    "coordinates": [
+      110.181,
+      22.6545
+    ],
+    "aliases": [
+      "玉林市"
+    ]
+  },
+  {
+    "cityId": "c_e7bbb5e998b3",
+    "city": "绵阳",
+    "province": "四川",
+    "coordinates": [
+      104.6791,
+      31.4675
+    ],
+    "aliases": [
+      "绵阳市"
+    ]
+  },
+  {
+    "cityId": "c_e6b3b0e5ae89",
+    "city": "泰安",
+    "province": "山东",
+    "coordinates": [
+      117.0876,
+      36.2003
+    ],
+    "aliases": [
+      "泰安市"
+    ]
+  },
+  {
+    "cityId": "c_e5a884e5ba95",
+    "city": "娄底",
+    "province": "湖南",
+    "coordinates": [
+      111.9946,
+      27.6974
+    ],
+    "aliases": [
+      "娄底市"
+    ]
+  },
+  {
+    "cityId": "c_e998b3e6b389",
+    "city": "阳泉",
+    "province": "山西",
+    "coordinates": [
+      113.5805,
+      37.8567
+    ],
+    "aliases": [
+      "阳泉市"
+    ]
+  },
+  {
+    "cityId": "c_e6bfaee998b3",
+    "city": "濮阳",
+    "province": "河南",
+    "coordinates": [
+      115.0293,
+      35.7621
+    ],
+    "aliases": [
+      "濮阳市"
+    ]
+  },
+  {
+    "cityId": "c_e6b19fe997a8",
+    "city": "江门",
+    "province": "广东",
+    "coordinates": [
+      113.0819,
+      22.5787
+    ],
+    "aliases": [
+      "江门市"
+    ]
+  },
+  {
+    "cityId": "c_e6a182e69e97",
+    "city": "桂林",
+    "province": "广西",
+    "coordinates": [
+      110.2902,
+      25.2736
+    ],
+    "aliases": [
+      "桂林市"
+    ]
+  },
+  {
+    "cityId": "c_e993b6e5b79d",
+    "city": "银川",
+    "province": "宁夏",
+    "coordinates": [
+      106.2309,
+      38.4872
+    ],
+    "aliases": [
+      "银川市"
+    ]
+  }
+]

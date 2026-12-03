@@ -5,7 +5,7 @@ import Components from 'unplugin-vue-components/vite';
 import { ElementPlusResolver } from 'unplugin-vue-components/resolvers';
 
 export default defineConfig({
-  base: process.env.GITHUB_ACTIONS ? '/china-500-openlayers-viz/' : '/',
+  base: process.env.GITHUB_ACTIONS ? '/china-enterprise-openlayers-viz/' : '/',
   plugins: [
     vue(),
     AutoImport({
@@ -16,4 +16,19 @@ export default defineConfig({
       resolvers: [ElementPlusResolver()],
     }),
   ],
+  build: {
+    rolldownOptions: {
+      output: {
+        manualChunks(id) {
+          if (id.includes('node_modules/ol/')) return 'vendor-ol';
+          if (id.includes('node_modules/element-plus/') || id.includes('node_modules/@element-plus/')) {
+            return 'vendor-element-plus';
+          }
+          if (id.includes('node_modules/vue/') || id.includes('node_modules/@vue/')) {
+            return 'vendor-vue';
+          }
+        },
+      },
+    },
+  },
 });

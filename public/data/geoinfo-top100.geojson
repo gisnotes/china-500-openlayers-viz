@@ -1,0 +1,2405 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "geoinfo:1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4074,
+          39.9042
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:1",
+        "dataset": "geoinfo",
+        "sourceIndex": 1,
+        "rank": 1,
+        "name": "北京四维图新科技股份有限公司",
+        "city": "北京",
+        "province": "北京",
+        "cityId": "beijing",
+        "category": "北斗导航与位置服务",
+        "rawTrack": "导航电子地图与智能网联",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4074,
+          39.9042
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:2",
+        "dataset": "geoinfo",
+        "sourceIndex": 2,
+        "rank": 2,
+        "name": "中科星图股份有限公司",
+        "city": "北京",
+        "province": "北京",
+        "cityId": "beijing",
+        "category": "遥感卫星与航空摄影",
+        "rawTrack": "空天信息与数字地球平台",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4737,
+          31.2304
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:3",
+        "dataset": "geoinfo",
+        "sourceIndex": 3,
+        "rank": 3,
+        "name": "上海华测导航技术股份有限公司",
+        "city": "上海",
+        "province": "上海",
+        "cityId": "shanghai",
+        "category": "北斗导航与位置服务",
+        "rawTrack": "高精度北斗定位装备",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:4",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.2644,
+          23.1291
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:4",
+        "dataset": "geoinfo",
+        "sourceIndex": 4,
+        "rank": 4,
+        "name": "广州南方测绘科技股份有限公司",
+        "city": "广州",
+        "province": "广东",
+        "cityId": "guangzhou",
+        "category": "GIS 平台与空间软件",
+        "rawTrack": "测绘装备与时空信息软件",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:5",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.0579,
+          22.5431
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:5",
+        "dataset": "geoinfo",
+        "sourceIndex": 5,
+        "rank": 5,
+        "name": "深圳市智慧城市科技发展集团有限公司",
+        "city": "深圳",
+        "province": "广东",
+        "cityId": "shenzhen",
+        "category": "智慧城市与数字孪生",
+        "rawTrack": "智慧城市与CIM底座",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:6",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4074,
+          39.9042
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:6",
+        "dataset": "geoinfo",
+        "sourceIndex": 6,
+        "rank": 6,
+        "name": "北京城建勘测设计研究院有限责任公司",
+        "city": "北京",
+        "province": "北京",
+        "cityId": "beijing",
+        "category": "智慧城市与数字孪生",
+        "rawTrack": "工程勘察与智慧城市测绘",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4074,
+          39.9042
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:7",
+        "dataset": "geoinfo",
+        "sourceIndex": 7,
+        "rank": 7,
+        "name": "航天宏图信息技术股份有限公司",
+        "city": "北京",
+        "province": "北京",
+        "cityId": "beijing",
+        "category": "遥感卫星与航空摄影",
+        "rawTrack": "遥感云服务与卫星应用",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:8",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4074,
+          39.9042
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:8",
+        "dataset": "geoinfo",
+        "sourceIndex": 8,
+        "rank": 8,
+        "name": "北京百度网讯科技有限公司",
+        "city": "北京",
+        "province": "北京",
+        "cityId": "beijing",
+        "category": "北斗导航与位置服务",
+        "rawTrack": "互联网地图与高精地图",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:9",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4074,
+          39.9042
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:9",
+        "dataset": "geoinfo",
+        "sourceIndex": 9,
+        "rank": 9,
+        "name": "北京超图软件股份有限公司",
+        "city": "北京",
+        "province": "北京",
+        "cityId": "beijing",
+        "category": "GIS 平台与空间软件",
+        "rawTrack": "GIS基础平台软件",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:10",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.2644,
+          23.1291
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:10",
+        "dataset": "geoinfo",
+        "sourceIndex": 10,
+        "rank": 10,
+        "name": "广州中海达卫星导航技术股份有限公司",
+        "city": "广州",
+        "province": "广东",
+        "cityId": "guangzhou",
+        "category": "北斗导航与位置服务",
+        "rawTrack": "北斗卫星导航与时空数据",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:11",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4074,
+          39.9042
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:11",
+        "dataset": "geoinfo",
+        "sourceIndex": 11,
+        "rank": 11,
+        "name": "北京合众思壮科技股份有限公司",
+        "city": "北京",
+        "province": "北京",
+        "cityId": "beijing",
+        "category": "北斗导航与位置服务",
+        "rawTrack": "北斗高精度导航定位",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:12",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4074,
+          39.9042
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:12",
+        "dataset": "geoinfo",
+        "sourceIndex": 12,
+        "rank": 12,
+        "name": "北京辰安科技股份有限公司",
+        "city": "北京",
+        "province": "北京",
+        "cityId": "beijing",
+        "category": "GIS 平台与空间软件",
+        "rawTrack": "公共安全与应急GIS平台",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:13",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4074,
+          39.9042
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:13",
+        "dataset": "geoinfo",
+        "sourceIndex": 13,
+        "rank": 13,
+        "name": "国网电力空间技术有限公司",
+        "city": "北京",
+        "province": "北京",
+        "cityId": "beijing",
+        "category": "能源交通水利专业 GIS",
+        "rawTrack": "电网空间信息与无人机巡检",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:14",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.2644,
+          23.1291
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:14",
+        "dataset": "geoinfo",
+        "sourceIndex": 14,
+        "rank": 14,
+        "name": "广州市城市规划勘测设计研究院有限公司",
+        "city": "广州",
+        "province": "广东",
+        "cityId": "guangzhou",
+        "category": "自然资源与国土空间治理",
+        "rawTrack": "国土空间规划与城市测绘",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:15",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4074,
+          39.9042
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:15",
+        "dataset": "geoinfo",
+        "sourceIndex": 15,
+        "rank": 15,
+        "name": "国网思极位置服务有限公司",
+        "city": "北京",
+        "province": "北京",
+        "cityId": "beijing",
+        "category": "能源交通水利专业 GIS",
+        "rawTrack": "电力北斗精准位置服务",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:16",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4074,
+          39.9042
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:16",
+        "dataset": "geoinfo",
+        "sourceIndex": 16,
+        "rank": 16,
+        "name": "中国地图出版社集团有限公司",
+        "city": "北京",
+        "province": "北京",
+        "cityId": "beijing",
+        "category": "地图出版与空间数据服务",
+        "rawTrack": "地图编制出版与地理数据",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:17",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.3235,
+          43.8171
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:17",
+        "dataset": "geoinfo",
+        "sourceIndex": 17,
+        "rank": 17,
+        "name": "长光卫星技术股份有限公司",
+        "city": "长春",
+        "province": "吉林",
+        "cityId": "changchun",
+        "category": "遥感卫星与航空摄影",
+        "rawTrack": "商业遥感卫星星座运营",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:18",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4074,
+          39.9042
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:18",
+        "dataset": "geoinfo",
+        "sourceIndex": 18,
+        "rank": 18,
+        "name": "苍穹数码技术股份有限公司",
+        "city": "北京",
+        "province": "北京",
+        "cityId": "beijing",
+        "category": "自然资源与国土空间治理",
+        "rawTrack": "国产GIS平台与自然资源应用",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:19",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4074,
+          39.9042
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:19",
+        "dataset": "geoinfo",
+        "sourceIndex": 19,
+        "rank": 19,
+        "name": "中色蓝图科技股份有限公司",
+        "city": "北京",
+        "province": "北京",
+        "cityId": "beijing",
+        "category": "测绘勘测与实景三维",
+        "rawTrack": "测绘工程与地质地理信息",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:20",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4074,
+          39.9042
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:20",
+        "dataset": "geoinfo",
+        "sourceIndex": 20,
+        "rank": 20,
+        "name": "北京数字政通科技股份有限公司",
+        "city": "北京",
+        "province": "北京",
+        "cityId": "beijing",
+        "category": "智慧城市与数字孪生",
+        "rawTrack": "城市运行一网统管与GIS",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:21",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4074,
+          39.9042
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:21",
+        "dataset": "geoinfo",
+        "sourceIndex": 21,
+        "rank": 21,
+        "name": "北京恒华伟业科技股份有限公司",
+        "city": "北京",
+        "province": "北京",
+        "cityId": "beijing",
+        "category": "能源交通水利专业 GIS",
+        "rawTrack": "电网与水利三维BIM/GIS",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:22",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.201,
+          39.0842
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:22",
+        "dataset": "geoinfo",
+        "sourceIndex": 22,
+        "rank": 22,
+        "name": "中水北方勘测设计研究有限责任公司",
+        "city": "天津",
+        "province": "天津",
+        "cityId": "tianjin",
+        "category": "能源交通水利专业 GIS",
+        "rawTrack": "水利水电勘测与数字孪生流域",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:23",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.7969,
+          32.0603
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:23",
+        "dataset": "geoinfo",
+        "sourceIndex": 23,
+        "rank": 23,
+        "name": "南京市测绘勘察研究院股份有限公司",
+        "city": "南京",
+        "province": "江苏",
+        "cityId": "nanjing",
+        "category": "测绘勘测与实景三维",
+        "rawTrack": "城市测绘与时空大数据",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:24",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4074,
+          39.9042
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:24",
+        "dataset": "geoinfo",
+        "sourceIndex": 24,
+        "rank": 24,
+        "name": "正元地理信息集团股份有限公司",
+        "city": "北京",
+        "province": "北京",
+        "cityId": "beijing",
+        "category": "智慧城市与数字孪生",
+        "rawTrack": "地下管网与智慧城市地信",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:25",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.1551,
+          30.2741
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:25",
+        "dataset": "geoinfo",
+        "sourceIndex": 25,
+        "rank": 25,
+        "name": "浙江华东测绘与工程安全技术有限公司",
+        "city": "杭州",
+        "province": "浙江",
+        "cityId": "hangzhou",
+        "category": "测绘勘测与实景三维",
+        "rawTrack": "工程测绘与安全监测",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:26",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4074,
+          39.9042
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:26",
+        "dataset": "geoinfo",
+        "sourceIndex": 26,
+        "rank": 26,
+        "name": "北京市勘察设计研究院有限公司",
+        "city": "北京",
+        "province": "北京",
+        "cityId": "beijing",
+        "category": "测绘勘测与实景三维",
+        "rawTrack": "工程勘察与城市空间信息",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:27",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.2644,
+          23.1291
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:27",
+        "dataset": "geoinfo",
+        "sourceIndex": 27,
+        "rank": 27,
+        "name": "广东国地科技股份有限公司",
+        "city": "广州",
+        "province": "广东",
+        "cityId": "guangzhou",
+        "category": "自然资源与国土空间治理",
+        "rawTrack": "自然资源与国土空间规划",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:28",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4074,
+          39.9042
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:28",
+        "dataset": "geoinfo",
+        "sourceIndex": 28,
+        "rank": 28,
+        "name": "北京国遥新天地信息技术股份有限公司",
+        "city": "北京",
+        "province": "北京",
+        "cityId": "beijing",
+        "category": "遥感卫星与航空摄影",
+        "rawTrack": "航空航天遥感与三维GIS",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:29",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.0579,
+          22.5431
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:29",
+        "dataset": "geoinfo",
+        "sourceIndex": 29,
+        "rank": 29,
+        "name": "深圳市勘察研究院有限公司",
+        "city": "深圳",
+        "province": "广东",
+        "cityId": "shenzhen",
+        "category": "测绘勘测与实景三维",
+        "rawTrack": "岩土工程与城市空间测绘",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:30",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.3826,
+          36.0671
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:30",
+        "dataset": "geoinfo",
+        "sourceIndex": 30,
+        "rank": 30,
+        "name": "青岛市勘察测绘研究院",
+        "city": "青岛",
+        "province": "山东",
+        "cityId": "qingdao",
+        "category": "测绘勘测与实景三维",
+        "rawTrack": "城市勘察测绘与实景三维",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:31",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.0579,
+          22.5431
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:31",
+        "dataset": "geoinfo",
+        "sourceIndex": 31,
+        "rank": 31,
+        "name": "丰图科技（深圳）有限公司",
+        "city": "深圳",
+        "province": "广东",
+        "cityId": "shenzhen",
+        "category": "北斗导航与位置服务",
+        "rawTrack": "物流地图与位置大数据",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:32",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.4315,
+          41.8057
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:32",
+        "dataset": "geoinfo",
+        "sourceIndex": 32,
+        "rank": 32,
+        "name": "沈阳美行科技股份有限公司",
+        "city": "沈阳",
+        "province": "辽宁",
+        "cityId": "shenyang",
+        "category": "北斗导航与位置服务",
+        "rawTrack": "车载导航与智能座舱软件",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:33",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.3054,
+          30.5931
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:33",
+        "dataset": "geoinfo",
+        "sourceIndex": 33,
+        "rank": 33,
+        "name": "中冶武勘工程技术有限公司",
+        "city": "武汉",
+        "province": "湖北",
+        "cityId": "wuhan",
+        "category": "GIS 平台与空间软件",
+        "rawTrack": "工程勘察与时空信息服务",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:34",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.201,
+          39.0842
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:34",
+        "dataset": "geoinfo",
+        "sourceIndex": 34,
+        "rank": 34,
+        "name": "天津市测绘院有限公司",
+        "city": "天津",
+        "province": "天津",
+        "cityId": "tianjin",
+        "category": "测绘勘测与实景三维",
+        "rawTrack": "基础测绘与实景三维天津",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:35",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.2965,
+          26.0745
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:35",
+        "dataset": "geoinfo",
+        "sourceIndex": 35,
+        "rank": 35,
+        "name": "福州市勘测院有限公司",
+        "city": "福州",
+        "province": "福建",
+        "cityId": "fuzhou",
+        "category": "智慧城市与数字孪生",
+        "rawTrack": "城市勘测与智慧城市建设",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:36",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8485,
+          30.0754
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:36",
+        "dataset": "geoinfo",
+        "sourceIndex": 36,
+        "rank": 36,
+        "name": "环天智慧科技股份有限公司",
+        "city": "眉山",
+        "province": "四川",
+        "cityId": "meishan",
+        "category": "遥感卫星与航空摄影",
+        "rawTrack": "商业卫星遥感与智慧城市",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:37",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4737,
+          31.2304
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:37",
+        "dataset": "geoinfo",
+        "sourceIndex": 37,
+        "rank": 37,
+        "name": "上海勘察设计研究院（集团）股份有限公司",
+        "city": "上海",
+        "province": "上海",
+        "cityId": "shanghai",
+        "category": "测绘勘测与实景三维",
+        "rawTrack": "工程勘察与城市地下空间",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:38",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1201,
+          36.6512
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:38",
+        "dataset": "geoinfo",
+        "sourceIndex": 38,
+        "rank": 38,
+        "name": "浪潮软件科技有限公司",
+        "city": "济南",
+        "province": "山东",
+        "cityId": "jinan",
+        "category": "智慧城市与数字孪生",
+        "rawTrack": "政务信息化与空间大数据",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:39",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.2272,
+          31.8206
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:39",
+        "dataset": "geoinfo",
+        "sourceIndex": 39,
+        "rank": 39,
+        "name": "安徽继远软件有限公司",
+        "city": "合肥",
+        "province": "安徽",
+        "cityId": "hefei",
+        "category": "能源交通水利专业 GIS",
+        "rawTrack": "电网数字化与空间信息",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:40",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.3054,
+          30.5931
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:40",
+        "dataset": "geoinfo",
+        "sourceIndex": 40,
+        "rank": 40,
+        "name": "武汉中地数码科技有限公司",
+        "city": "武汉",
+        "province": "湖北",
+        "cityId": "wuhan",
+        "category": "GIS 平台与空间软件",
+        "rawTrack": "GIS基础平台软件",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:41",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.2644,
+          23.1291
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:41",
+        "dataset": "geoinfo",
+        "sourceIndex": 41,
+        "rank": 41,
+        "name": "广州都市圈网络科技有限公司",
+        "city": "广州",
+        "province": "广东",
+        "cityId": "guangzhou",
+        "category": "智慧城市与数字孪生",
+        "rawTrack": "三维GIS与数字孪生平台",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:42",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.6147,
+          38.914
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:42",
+        "dataset": "geoinfo",
+        "sourceIndex": 42,
+        "rank": 42,
+        "name": "大连市勘察测绘研究院集团有限公司",
+        "city": "大连",
+        "province": "辽宁",
+        "cityId": "dalian",
+        "category": "测绘勘测与实景三维",
+        "rawTrack": "城市勘察测绘与地理信息",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:43",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.1551,
+          30.2741
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:43",
+        "dataset": "geoinfo",
+        "sourceIndex": 43,
+        "rank": 43,
+        "name": "浙江臻善科技股份有限公司",
+        "city": "杭州",
+        "province": "浙江",
+        "cityId": "hangzhou",
+        "category": "自然资源与国土空间治理",
+        "rawTrack": "自然资源与不动产信息化",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:44",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4074,
+          39.9042
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:44",
+        "dataset": "geoinfo",
+        "sourceIndex": 44,
+        "rank": 44,
+        "name": "北京洛斯达科技发展有限公司",
+        "city": "北京",
+        "province": "北京",
+        "cityId": "beijing",
+        "category": "能源交通水利专业 GIS",
+        "rawTrack": "能源电力三维数字化",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:45",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4074,
+          39.9042
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:45",
+        "dataset": "geoinfo",
+        "sourceIndex": 45,
+        "rank": 45,
+        "name": "北京吉威空间信息股份有限公司",
+        "city": "北京",
+        "province": "北京",
+        "cityId": "beijing",
+        "category": "遥感卫星与航空摄影",
+        "rawTrack": "遥感图像处理与地信软件",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:46",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.4315,
+          41.8057
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:46",
+        "dataset": "geoinfo",
+        "sourceIndex": 46,
+        "rank": 46,
+        "name": "辽宁宏图创展测绘勘察有限公司",
+        "city": "沈阳",
+        "province": "辽宁",
+        "cityId": "shenyang",
+        "category": "遥感卫星与航空摄影",
+        "rawTrack": "航空摄影测量与实景三维",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:47",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.3054,
+          30.5931
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:47",
+        "dataset": "geoinfo",
+        "sourceIndex": 47,
+        "rank": 47,
+        "name": "长江空间信息技术工程有限公司（武汉）",
+        "city": "武汉",
+        "province": "湖北",
+        "cityId": "wuhan",
+        "category": "能源交通水利专业 GIS",
+        "rawTrack": "水利水电测绘与数字孪生",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:48",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4074,
+          39.9042
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:48",
+        "dataset": "geoinfo",
+        "sourceIndex": 48,
+        "rank": 48,
+        "name": "星球地图出版社",
+        "city": "北京",
+        "province": "北京",
+        "cityId": "beijing",
+        "category": "地图出版与空间数据服务",
+        "rawTrack": "地图出版与地理信息服务",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:49",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4074,
+          39.9042
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:49",
+        "dataset": "geoinfo",
+        "sourceIndex": 49,
+        "rank": 49,
+        "name": "中国电建集团北京勘测设计研究院有限公司",
+        "city": "北京",
+        "province": "北京",
+        "cityId": "beijing",
+        "category": "能源交通水利专业 GIS",
+        "rawTrack": "能源水利勘测与数字化",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:50",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.7782,
+          36.6171
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:50",
+        "dataset": "geoinfo",
+        "sourceIndex": 50,
+        "rank": 50,
+        "name": "中国水利水电第四工程局有限公司",
+        "city": "西宁",
+        "province": "青海",
+        "cityId": "xining",
+        "category": "测绘勘测与实景三维",
+        "rawTrack": "工程建设与测绘地理信息",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:51",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4074,
+          39.9042
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:51",
+        "dataset": "geoinfo",
+        "sourceIndex": 51,
+        "rank": 51,
+        "name": "北京龙软科技股份有限公司",
+        "city": "北京",
+        "province": "北京",
+        "cityId": "beijing",
+        "category": "能源交通水利专业 GIS",
+        "rawTrack": "智慧矿山工业软件与GIS",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:52",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4074,
+          39.9042
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:52",
+        "dataset": "geoinfo",
+        "sourceIndex": 52,
+        "rank": 52,
+        "name": "北京天耀宏图科技股份有限公司",
+        "city": "北京",
+        "province": "北京",
+        "cityId": "beijing",
+        "category": "自然资源与国土空间治理",
+        "rawTrack": "不动产与自然资源GIS",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:53",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.4315,
+          41.8057
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:53",
+        "dataset": "geoinfo",
+        "sourceIndex": 53,
+        "rank": 53,
+        "name": "沈阳市勘察测绘研究院有限公司",
+        "city": "沈阳",
+        "province": "辽宁",
+        "cityId": "shenyang",
+        "category": "测绘勘测与实景三维",
+        "rawTrack": "城市勘察测绘与空间信息",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:54",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.201,
+          39.0842
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:54",
+        "dataset": "geoinfo",
+        "sourceIndex": 54,
+        "rank": 54,
+        "name": "天津市勘察设计院集团有限公司",
+        "city": "天津",
+        "province": "天津",
+        "cityId": "tianjin",
+        "category": "测绘勘测与实景三维",
+        "rawTrack": "城市勘察与地理信息工程",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:55",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4737,
+          31.2304
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:55",
+        "dataset": "geoinfo",
+        "sourceIndex": 55,
+        "rank": 55,
+        "name": "上海达华测绘科技有限公司",
+        "city": "上海",
+        "province": "上海",
+        "cityId": "shanghai",
+        "category": "能源交通水利专业 GIS",
+        "rawTrack": "海洋测绘与工程测量",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:56",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.9388,
+          28.2282
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:56",
+        "dataset": "geoinfo",
+        "sourceIndex": 56,
+        "rank": 56,
+        "name": "创辉达设计股份有限公司",
+        "city": "长沙",
+        "province": "湖南",
+        "cityId": "changsha",
+        "category": "测绘勘测与实景三维",
+        "rawTrack": "工程勘察设计与测绘地信",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:57",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7249,
+          34.5809
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:57",
+        "dataset": "geoinfo",
+        "sourceIndex": 57,
+        "rank": 57,
+        "name": "三和数码测绘地理信息技术有限公司",
+        "city": "天水",
+        "province": "甘肃",
+        "cityId": "tianshui",
+        "category": "遥感卫星与航空摄影",
+        "rawTrack": "测绘航空摄影与地理信息",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:58",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.9388,
+          28.2282
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:58",
+        "dataset": "geoinfo",
+        "sourceIndex": 58,
+        "rank": 58,
+        "name": "中国电建集团中南勘测设计研究院有限公司",
+        "city": "长沙",
+        "province": "湖南",
+        "cityId": "changsha",
+        "category": "能源交通水利专业 GIS",
+        "rawTrack": "水利水电与新能源数字化",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:59",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.4648,
+          38.8739
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:59",
+        "dataset": "geoinfo",
+        "sourceIndex": 59,
+        "rank": 59,
+        "name": "河北九华勘查测绘有限责任公司",
+        "city": "保定",
+        "province": "河北",
+        "cityId": "baoding",
+        "category": "测绘勘测与实景三维",
+        "rawTrack": "工程勘察与测绘地理信息",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:60",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4074,
+          39.9042
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:60",
+        "dataset": "geoinfo",
+        "sourceIndex": 60,
+        "rank": 60,
+        "name": "北京帝测科技股份有限公司",
+        "city": "北京",
+        "province": "北京",
+        "cityId": "beijing",
+        "category": "测绘勘测与实景三维",
+        "rawTrack": "文物保护测绘与实景三维",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:61",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.3826,
+          36.0671
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:61",
+        "dataset": "geoinfo",
+        "sourceIndex": 61,
+        "rank": 61,
+        "name": "海天地信科技有限公司",
+        "city": "青岛",
+        "province": "山东",
+        "cityId": "qingdao",
+        "category": "地图出版与空间数据服务",
+        "rawTrack": "海洋与陆地地理信息服务",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:62",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.2644,
+          23.1291
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:62",
+        "dataset": "geoinfo",
+        "sourceIndex": 62,
+        "rank": 62,
+        "name": "奥格科技股份有限公司",
+        "city": "广州",
+        "province": "广东",
+        "cityId": "guangzhou",
+        "category": "智慧城市与数字孪生",
+        "rawTrack": "智慧水务与CIM平台软件",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:63",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5149,
+          38.0428
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:63",
+        "dataset": "geoinfo",
+        "sourceIndex": 63,
+        "rank": 63,
+        "name": "河北省地理信息集团有限公司",
+        "city": "石家庄",
+        "province": "河北",
+        "cityId": "shijiazhuang",
+        "category": "测绘勘测与实景三维",
+        "rawTrack": "省级基础测绘与时空数据",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:64",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5149,
+          38.0428
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:64",
+        "dataset": "geoinfo",
+        "sourceIndex": 64,
+        "rank": 64,
+        "name": "中佳勘察设计有限公司",
+        "city": "石家庄",
+        "province": "河北",
+        "cityId": "shijiazhuang",
+        "category": "测绘勘测与实景三维",
+        "rawTrack": "工程勘察设计与测绘地信",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:65",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4074,
+          39.9042
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:65",
+        "dataset": "geoinfo",
+        "sourceIndex": 65,
+        "rank": 65,
+        "name": "北京世纪国源科技股份有限公司",
+        "city": "北京",
+        "province": "北京",
+        "cityId": "beijing",
+        "category": "自然资源与国土空间治理",
+        "rawTrack": "农业农村与自然资源大数据",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:66",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1201,
+          36.6512
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:66",
+        "dataset": "geoinfo",
+        "sourceIndex": 66,
+        "rank": 66,
+        "name": "济南市勘察测绘研究院",
+        "city": "济南",
+        "province": "山东",
+        "cityId": "jinan",
+        "category": "测绘勘测与实景三维",
+        "rawTrack": "城市勘察测绘与时空平台",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:67",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.6253,
+          34.7466
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:67",
+        "dataset": "geoinfo",
+        "sourceIndex": 67,
+        "rank": 67,
+        "name": "河南省中工设计研究院集团股份有限公司",
+        "city": "郑州",
+        "province": "河南",
+        "cityId": "zhengzhou",
+        "category": "能源交通水利专业 GIS",
+        "rawTrack": "交通水利勘察与智慧基建",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:68",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.1551,
+          30.2741
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:68",
+        "dataset": "geoinfo",
+        "sourceIndex": 68,
+        "rank": 68,
+        "name": "杭州市勘测设计研究院有限公司",
+        "city": "杭州",
+        "province": "浙江",
+        "cityId": "hangzhou",
+        "category": "智慧城市与数字孪生",
+        "rawTrack": "城市勘测与数字孪生城市",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:69",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.201,
+          39.0842
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:69",
+        "dataset": "geoinfo",
+        "sourceIndex": 69,
+        "rank": 69,
+        "name": "天津飞马机器人科技有限公司",
+        "city": "天津",
+        "province": "天津",
+        "cityId": "tianjin",
+        "category": "遥感卫星与航空摄影",
+        "rawTrack": "工业级无人机航测系统",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:70",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.8329,
+          24.8801
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:70",
+        "dataset": "geoinfo",
+        "sourceIndex": 70,
+        "rank": 70,
+        "name": "云南云金地科技有限公司",
+        "city": "昆明",
+        "province": "云南",
+        "cityId": "kunming",
+        "category": "自然资源与国土空间治理",
+        "rawTrack": "自然资源与国土信息化",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:71",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4074,
+          39.9042
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:71",
+        "dataset": "geoinfo",
+        "sourceIndex": 71,
+        "rank": 71,
+        "name": "建研地基基础工程有限责任公司",
+        "city": "北京",
+        "province": "北京",
+        "cityId": "beijing",
+        "category": "测绘勘测与实景三维",
+        "rawTrack": "工程勘察与监测",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:72",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.2272,
+          31.8206
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:72",
+        "dataset": "geoinfo",
+        "sourceIndex": 72,
+        "rank": 72,
+        "name": "安徽同绘家园土地信息技术有限公司",
+        "city": "合肥",
+        "province": "安徽",
+        "cityId": "hefei",
+        "category": "自然资源与国土空间治理",
+        "rawTrack": "国土规划与土地信息工程",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:73",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.0579,
+          22.5431
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:73",
+        "dataset": "geoinfo",
+        "sourceIndex": 73,
+        "rank": 73,
+        "name": "深圳市爱华勘测工程有限公司",
+        "city": "深圳",
+        "province": "广东",
+        "cityId": "shenzhen",
+        "category": "智慧城市与数字孪生",
+        "rawTrack": "工程测量与地下管线探测",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:74",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4737,
+          31.2304
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:74",
+        "dataset": "geoinfo",
+        "sourceIndex": 74,
+        "rank": 74,
+        "name": "上海普适导航科技股份有限公司",
+        "city": "上海",
+        "province": "上海",
+        "cityId": "shanghai",
+        "category": "能源交通水利专业 GIS",
+        "rawTrack": "北斗导航与海洋电子信息",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:75",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4737,
+          31.2304
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:75",
+        "dataset": "geoinfo",
+        "sourceIndex": 75,
+        "rank": 75,
+        "name": "上海山南勘测设计有限公司",
+        "city": "上海",
+        "province": "上海",
+        "cityId": "shanghai",
+        "category": "测绘勘测与实景三维",
+        "rawTrack": "工程测绘与地理信息系统",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:76",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.3665,
+          22.817
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:76",
+        "dataset": "geoinfo",
+        "sourceIndex": 76,
+        "rank": 76,
+        "name": "广西壮族自治区自然资源信息中心",
+        "city": "南宁",
+        "province": "广西",
+        "cityId": "nanning",
+        "category": "地图出版与空间数据服务",
+        "rawTrack": "自然资源空间数据服务",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:77",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1201,
+          36.6512
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:77",
+        "dataset": "geoinfo",
+        "sourceIndex": 77,
+        "rank": 77,
+        "name": "山东正维勘察测绘有限公司",
+        "city": "济南",
+        "province": "山东",
+        "cityId": "jinan",
+        "category": "自然资源与国土空间治理",
+        "rawTrack": "测绘地理信息与国土规划",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:78",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4737,
+          31.2304
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:78",
+        "dataset": "geoinfo",
+        "sourceIndex": 78,
+        "rank": 78,
+        "name": "上海埃威航空电子有限公司",
+        "city": "上海",
+        "province": "上海",
+        "cityId": "shanghai",
+        "category": "北斗导航与位置服务",
+        "rawTrack": "航空电子与导航定位",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:79",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.3665,
+          22.817
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:79",
+        "dataset": "geoinfo",
+        "sourceIndex": 79,
+        "rank": 79,
+        "name": "南宁市自然资源信息集团有限公司",
+        "city": "南宁",
+        "province": "广西",
+        "cityId": "nanning",
+        "category": "自然资源与国土空间治理",
+        "rawTrack": "自然资源与城市时空数据",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:80",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.2272,
+          31.8206
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:80",
+        "dataset": "geoinfo",
+        "sourceIndex": 80,
+        "rank": 80,
+        "name": "安徽图联科技有限公司",
+        "city": "合肥",
+        "province": "安徽",
+        "cityId": "hefei",
+        "category": "自然资源与国土空间治理",
+        "rawTrack": "自然资源与智慧城市GIS",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:81",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.7969,
+          32.0603
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:81",
+        "dataset": "geoinfo",
+        "sourceIndex": 81,
+        "rank": 81,
+        "name": "江苏兰德数码科技有限公司",
+        "city": "南京",
+        "province": "江苏",
+        "cityId": "nanjing",
+        "category": "智慧城市与数字孪生",
+        "rawTrack": "智慧城市与空间信息系统",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:82",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.6253,
+          34.7466
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:82",
+        "dataset": "geoinfo",
+        "sourceIndex": 82,
+        "rank": 82,
+        "name": "中核勘察设计研究有限公司",
+        "city": "郑州",
+        "province": "河南",
+        "cityId": "zhengzhou",
+        "category": "测绘勘测与实景三维",
+        "rawTrack": "岩土工程与测绘地理信息",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:83",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.3054,
+          30.5931
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:83",
+        "dataset": "geoinfo",
+        "sourceIndex": 83,
+        "rank": 83,
+        "name": "武汉光谷信息技术股份有限公司",
+        "city": "武汉",
+        "province": "湖北",
+        "cityId": "wuhan",
+        "category": "遥感卫星与航空摄影",
+        "rawTrack": "时空大数据与遥感应用",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:84",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.2644,
+          23.1291
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:84",
+        "dataset": "geoinfo",
+        "sourceIndex": 84,
+        "rank": 84,
+        "name": "中管通地下管线技术（广东）有限公司",
+        "city": "广州",
+        "province": "广东",
+        "cityId": "guangzhou",
+        "category": "智慧城市与数字孪生",
+        "rawTrack": "地下管线探测与智慧管网",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:85",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.7969,
+          32.0603
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:85",
+        "dataset": "geoinfo",
+        "sourceIndex": 85,
+        "rank": 85,
+        "name": "南京博地源空间信息科技集团有限公司",
+        "city": "南京",
+        "province": "江苏",
+        "cityId": "nanjing",
+        "category": "地图出版与空间数据服务",
+        "rawTrack": "空间信息数据与测绘工程",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:86",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.2644,
+          23.1291
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:86",
+        "dataset": "geoinfo",
+        "sourceIndex": 86,
+        "rank": 86,
+        "name": "广州中科云图智能科技有限公司",
+        "city": "广州",
+        "province": "广东",
+        "cityId": "guangzhou",
+        "category": "遥感卫星与航空摄影",
+        "rawTrack": "无人机遥感网与低空经济",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:87",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.9398,
+          34.3416
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:87",
+        "dataset": "geoinfo",
+        "sourceIndex": 87,
+        "rank": 87,
+        "name": "陕西四维数邦科技有限公司",
+        "city": "西安",
+        "province": "陕西",
+        "cityId": "xian",
+        "category": "GIS 平台与空间软件",
+        "rawTrack": "实景三维与时空信息软件",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:88",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4074,
+          39.9042
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:88",
+        "dataset": "geoinfo",
+        "sourceIndex": 88,
+        "rank": 88,
+        "name": "北京新兴华安智慧科技有限公司",
+        "city": "北京",
+        "province": "北京",
+        "cityId": "beijing",
+        "category": "智慧城市与数字孪生",
+        "rawTrack": "智慧安防与空间信息应用",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:89",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.2272,
+          31.8206
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:89",
+        "dataset": "geoinfo",
+        "sourceIndex": 89,
+        "rank": 89,
+        "name": "合肥市方升信息科技有限公司",
+        "city": "合肥",
+        "province": "安徽",
+        "cityId": "hefei",
+        "category": "自然资源与国土空间治理",
+        "rawTrack": "自然资源与农业地理信息",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:90",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.2644,
+          23.1291
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:90",
+        "dataset": "geoinfo",
+        "sourceIndex": 90,
+        "rank": 90,
+        "name": "广东省国土资源测绘院",
+        "city": "广州",
+        "province": "广东",
+        "cityId": "guangzhou",
+        "category": "自然资源与国土空间治理",
+        "rawTrack": "基础测绘与自然资源调查",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:91",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.3054,
+          30.5931
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:91",
+        "dataset": "geoinfo",
+        "sourceIndex": 91,
+        "rank": 91,
+        "name": "湖北省航测遥感院",
+        "city": "武汉",
+        "province": "湖北",
+        "cityId": "wuhan",
+        "category": "遥感卫星与航空摄影",
+        "rawTrack": "航空摄影测量与遥感应用",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:92",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.1551,
+          30.2741
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:92",
+        "dataset": "geoinfo",
+        "sourceIndex": 92,
+        "rank": 92,
+        "name": "浙江省测绘科学技术研究院",
+        "city": "杭州",
+        "province": "浙江",
+        "cityId": "hangzhou",
+        "category": "测绘勘测与实景三维",
+        "rawTrack": "测绘科技创新与空间数据",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:93",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.7969,
+          32.0603
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:93",
+        "dataset": "geoinfo",
+        "sourceIndex": 93,
+        "rank": 93,
+        "name": "江苏省测绘工程院",
+        "city": "南京",
+        "province": "江苏",
+        "cityId": "nanjing",
+        "category": "测绘勘测与实景三维",
+        "rawTrack": "工程测绘与地理信息应用",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:94",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.0668,
+          30.5728
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:94",
+        "dataset": "geoinfo",
+        "sourceIndex": 94,
+        "rank": 94,
+        "name": "四川省第三测绘工程院",
+        "city": "成都",
+        "province": "四川",
+        "cityId": "chengdu",
+        "category": "测绘勘测与实景三维",
+        "rawTrack": "基础测绘与应急测绘保障",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:95",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1201,
+          36.6512
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:95",
+        "dataset": "geoinfo",
+        "sourceIndex": 95,
+        "rank": 95,
+        "name": "山东省国土测绘院",
+        "city": "济南",
+        "province": "山东",
+        "cityId": "jinan",
+        "category": "自然资源与国土空间治理",
+        "rawTrack": "国土调查与时空大数据",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:96",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.2965,
+          26.0745
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:96",
+        "dataset": "geoinfo",
+        "sourceIndex": 96,
+        "rank": 96,
+        "name": "福建省测绘院",
+        "city": "福州",
+        "province": "福建",
+        "cityId": "fuzhou",
+        "category": "地图出版与空间数据服务",
+        "rawTrack": "基础测绘与海西地理信息",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:97",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.9388,
+          28.2282
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:97",
+        "dataset": "geoinfo",
+        "sourceIndex": 97,
+        "rank": 97,
+        "name": "湖南省第二测绘院",
+        "city": "长沙",
+        "province": "湖南",
+        "cityId": "changsha",
+        "category": "自然资源与国土空间治理",
+        "rawTrack": "自然资源调查与测绘地信",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:98",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4074,
+          39.9042
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:98",
+        "dataset": "geoinfo",
+        "sourceIndex": 98,
+        "rank": 98,
+        "name": "易智瑞信息技术有限公司",
+        "city": "北京",
+        "province": "北京",
+        "cityId": "beijing",
+        "category": "GIS 平台与空间软件",
+        "rawTrack": "GIS平台软件与空间分析",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:99",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.6253,
+          34.7466
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:99",
+        "dataset": "geoinfo",
+        "sourceIndex": 99,
+        "rank": 99,
+        "name": "河南省中纬测绘规划信息工程有限公司",
+        "city": "郑州",
+        "province": "河南",
+        "cityId": "zhengzhou",
+        "category": "自然资源与国土空间治理",
+        "rawTrack": "测绘地理信息与国土规划",
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geoinfo:100",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.3054,
+          30.5931
+        ]
+      },
+      "properties": {
+        "enterpriseId": "geoinfo:100",
+        "dataset": "geoinfo",
+        "sourceIndex": 100,
+        "rank": 100,
+        "name": "武汉中交工程勘察有限公司",
+        "city": "武汉",
+        "province": "湖北",
+        "cityId": "wuhan",
+        "category": "能源交通水利专业 GIS",
+        "rawTrack": "交通勘察与测绘地理信息",
+        "geocodeSource": "city-center"
+      }
+    }
+  ]
+}

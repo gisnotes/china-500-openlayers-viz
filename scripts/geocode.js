@@ -5,7 +5,7 @@ import { fileURLToPath } from 'url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
-const CSV_PATH = path.join(__dirname, '..', '2026中国企业500强名录.csv');
+const CSV_PATH = path.join(__dirname, '..', 'raw-data', '2026中国企业500强名录.csv');
 const ENV_PATH = path.join(__dirname, '..', '.env');
 const OUT_PATH = path.join(__dirname, '..', 'public', 'data', 'companies.geojson');
 

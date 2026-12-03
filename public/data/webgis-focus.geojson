@@ -1,0 +1,1764 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "webgis:1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.6253,
+          34.7466
+        ]
+      },
+      "properties": {
+        "enterpriseId": "webgis:1",
+        "dataset": "webgis",
+        "sourceIndex": 1,
+        "name": "河南省中工设计研究院集团股份有限公司",
+        "city": "郑州",
+        "province": "河南",
+        "cityId": "zhengzhou",
+        "rawCity": "郑州",
+        "relatedCities": [
+          "郑州"
+        ],
+        "isDualCity": false,
+        "isZhengzhouRelated": true,
+        "regionRole": "郑州本地企业",
+        "techCategory": "水利、能源、城市安全等行业 GIS",
+        "rawFilterCategory": "河南/郑州本地入围",
+        "evidenceText": "2025百强(第67名) / 2025最具成长性(第38名) / 2026营收1亿元以上名单",
+        "businessDirection": "交通水利勘察设计、智慧基建与空间信息",
+        "evidenceTags": [
+          "2025 地理信息百强",
+          "与地信百强重合",
+          "2025 最具成长性",
+          "2026 营收或调研名单"
+        ],
+        "geoinfoRank": 67,
+        "growthRank": 38,
+        "isGeoinfoOverlap": true,
+        "hasGrowth": true,
+        "has2026Survey": true,
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "webgis:2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.6253,
+          34.7466
+        ]
+      },
+      "properties": {
+        "enterpriseId": "webgis:2",
+        "dataset": "webgis",
+        "sourceIndex": 2,
+        "name": "中核勘察设计研究有限公司",
+        "city": "郑州",
+        "province": "河南",
+        "cityId": "zhengzhou",
+        "rawCity": "郑州",
+        "relatedCities": [
+          "郑州"
+        ],
+        "isDualCity": false,
+        "isZhengzhouRelated": true,
+        "regionRole": "郑州本地企业",
+        "techCategory": "测绘勘察与规划设计",
+        "rawFilterCategory": "河南/郑州本地入围",
+        "evidenceText": "2025百强(第82名)",
+        "businessDirection": "岩土工程、工程测绘与地理信息系统",
+        "evidenceTags": [
+          "2025 地理信息百强",
+          "与地信百强重合"
+        ],
+        "geoinfoRank": 82,
+        "growthRank": null,
+        "isGeoinfoOverlap": true,
+        "hasGrowth": false,
+        "has2026Survey": false,
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "webgis:3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.6253,
+          34.7466
+        ]
+      },
+      "properties": {
+        "enterpriseId": "webgis:3",
+        "dataset": "webgis",
+        "sourceIndex": 3,
+        "name": "河南省中纬测绘规划信息工程有限公司",
+        "city": "郑州",
+        "province": "河南",
+        "cityId": "zhengzhou",
+        "rawCity": "郑州",
+        "relatedCities": [
+          "郑州"
+        ],
+        "isDualCity": false,
+        "isZhengzhouRelated": true,
+        "regionRole": "郑州本地企业",
+        "techCategory": "测绘勘察与规划设计",
+        "rawFilterCategory": "河南/郑州本地入围",
+        "evidenceText": "2025百强(第99名) / 2026营收1亿元以上名单",
+        "businessDirection": "基础测绘、国土空间规划与时空大数据",
+        "evidenceTags": [
+          "2025 地理信息百强",
+          "与地信百强重合",
+          "2026 营收或调研名单"
+        ],
+        "geoinfoRank": 99,
+        "growthRank": null,
+        "isGeoinfoOverlap": true,
+        "hasGrowth": false,
+        "has2026Survey": true,
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "webgis:4",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.6253,
+          34.7466
+        ]
+      },
+      "properties": {
+        "enterpriseId": "webgis:4",
+        "dataset": "webgis",
+        "sourceIndex": 4,
+        "name": "郑州郑房测绘有限责任公司",
+        "city": "郑州",
+        "province": "河南",
+        "cityId": "zhengzhou",
+        "rawCity": "郑州",
+        "relatedCities": [
+          "郑州"
+        ],
+        "isDualCity": false,
+        "isZhengzhouRelated": true,
+        "regionRole": "郑州本地企业",
+        "techCategory": "自然资源、政务与不动产 GIS",
+        "rawFilterCategory": "河南/郑州本地入围",
+        "evidenceText": "2026营收1亿元以上调研名单(新晋上榜)",
+        "businessDirection": "不动产测绘、房产地理信息与政务信息化",
+        "evidenceTags": [
+          "WebGIS 专题新增",
+          "2026 营收或调研名单"
+        ],
+        "geoinfoRank": null,
+        "growthRank": null,
+        "isGeoinfoOverlap": false,
+        "hasGrowth": false,
+        "has2026Survey": true,
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "webgis:5",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.6253,
+          34.7466
+        ]
+      },
+      "properties": {
+        "enterpriseId": "webgis:5",
+        "dataset": "webgis",
+        "sourceIndex": 5,
+        "name": "方宇勘测有限公司",
+        "city": "郑州",
+        "province": "河南",
+        "cityId": "zhengzhou",
+        "rawCity": "郑州",
+        "relatedCities": [
+          "郑州"
+        ],
+        "isDualCity": false,
+        "isZhengzhouRelated": true,
+        "regionRole": "郑州本地企业",
+        "techCategory": "自然资源、政务与不动产 GIS",
+        "rawFilterCategory": "河南/郑州本地入围",
+        "evidenceText": "历届地理信息百强 / 河南省地理信息产业协会核心单位",
+        "businessDirection": "自然资源调查、国土规划与地信工程",
+        "evidenceTags": [
+          "WebGIS 专题新增",
+          "行业协会或重点机构"
+        ],
+        "geoinfoRank": null,
+        "growthRank": null,
+        "isGeoinfoOverlap": false,
+        "hasGrowth": false,
+        "has2026Survey": false,
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "webgis:6",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.6253,
+          34.7466
+        ]
+      },
+      "properties": {
+        "enterpriseId": "webgis:6",
+        "dataset": "webgis",
+        "sourceIndex": 6,
+        "name": "黄河水利委员会黄河水利科学研究院",
+        "city": "郑州",
+        "province": "河南",
+        "cityId": "zhengzhou",
+        "rawCity": "郑州",
+        "relatedCities": [
+          "郑州"
+        ],
+        "isDualCity": false,
+        "isZhengzhouRelated": true,
+        "regionRole": "郑州重点机构",
+        "techCategory": "水利、能源、城市安全等行业 GIS",
+        "rawFilterCategory": "河南/郑州本地重点机构",
+        "evidenceText": "水利部直属科研院所(智慧黄河与数字孪生核心单位)",
+        "businessDirection": "智慧水利、数字孪生流域与时空监测",
+        "evidenceTags": [
+          "WebGIS 专题新增",
+          "行业协会或重点机构"
+        ],
+        "geoinfoRank": null,
+        "growthRank": null,
+        "isGeoinfoOverlap": false,
+        "hasGrowth": false,
+        "has2026Survey": false,
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "webgis:7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.6253,
+          34.7466
+        ]
+      },
+      "properties": {
+        "enterpriseId": "webgis:7",
+        "dataset": "webgis",
+        "sourceIndex": 7,
+        "name": "河南省水利勘测设计研究有限公司",
+        "city": "郑州",
+        "province": "河南",
+        "cityId": "zhengzhou",
+        "rawCity": "郑州",
+        "relatedCities": [
+          "郑州"
+        ],
+        "isDualCity": false,
+        "isZhengzhouRelated": true,
+        "regionRole": "郑州重点机构",
+        "techCategory": "水利、能源、城市安全等行业 GIS",
+        "rawFilterCategory": "河南/郑州本地重点机构",
+        "evidenceText": "省级水利勘测设计龙头(数字孪生水利主力)",
+        "businessDirection": "水利水电工程、三维GIS与数字孪生平台",
+        "evidenceTags": [
+          "WebGIS 专题新增",
+          "行业协会或重点机构"
+        ],
+        "geoinfoRank": null,
+        "growthRank": null,
+        "isGeoinfoOverlap": false,
+        "hasGrowth": false,
+        "has2026Survey": false,
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "webgis:8",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.6253,
+          34.7466
+        ]
+      },
+      "properties": {
+        "enterpriseId": "webgis:8",
+        "dataset": "webgis",
+        "sourceIndex": 8,
+        "name": "河南智河工程技术有限公司",
+        "city": "郑州",
+        "province": "河南",
+        "cityId": "zhengzhou",
+        "rawCity": "郑州",
+        "relatedCities": [
+          "郑州"
+        ],
+        "isDualCity": false,
+        "isZhengzhouRelated": true,
+        "regionRole": "郑州本地企业",
+        "techCategory": "水利、能源、城市安全等行业 GIS",
+        "rawFilterCategory": "河南/郑州本地重点企业",
+        "evidenceText": "郑州本地水利与空间信息高新技术企业",
+        "businessDirection": "智慧水利软件、流域仿真与WebGIS应用",
+        "evidenceTags": [
+          "WebGIS 专题新增"
+        ],
+        "geoinfoRank": null,
+        "growthRank": null,
+        "isGeoinfoOverlap": false,
+        "hasGrowth": false,
+        "has2026Survey": false,
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "webgis:9",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.6253,
+          34.7466
+        ]
+      },
+      "properties": {
+        "enterpriseId": "webgis:9",
+        "dataset": "webgis",
+        "sourceIndex": 9,
+        "name": "中铁水利信息科技有限公司",
+        "city": "郑州",
+        "province": "河南",
+        "cityId": "zhengzhou",
+        "rawCity": "郑州",
+        "relatedCities": [
+          "郑州"
+        ],
+        "isDualCity": false,
+        "isZhengzhouRelated": true,
+        "regionRole": "郑州本地企业",
+        "techCategory": "水利、能源、城市安全等行业 GIS",
+        "rawFilterCategory": "河南/郑州本地重点企业",
+        "evidenceText": "央企背景水利与空间信息软件企业",
+        "businessDirection": "水利信息化、数字孪生与GIS平台开发",
+        "evidenceTags": [
+          "WebGIS 专题新增"
+        ],
+        "geoinfoRank": null,
+        "growthRank": null,
+        "isGeoinfoOverlap": false,
+        "hasGrowth": false,
+        "has2026Survey": false,
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "webgis:10",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.6253,
+          34.7466
+        ]
+      },
+      "properties": {
+        "enterpriseId": "webgis:10",
+        "dataset": "webgis",
+        "sourceIndex": 10,
+        "name": "云河（河南）信息科技有限公司",
+        "city": "郑州",
+        "province": "河南",
+        "cityId": "zhengzhou",
+        "rawCity": "郑州",
+        "relatedCities": [
+          "郑州"
+        ],
+        "isDualCity": false,
+        "isZhengzhouRelated": true,
+        "regionRole": "郑州本地企业",
+        "techCategory": "水利、能源、城市安全等行业 GIS",
+        "rawFilterCategory": "河南/郑州本地重点企业",
+        "evidenceText": "郑州本地智慧水利与时空信息开发商",
+        "businessDirection": "智慧水务、遥感与WebGIS系统集成",
+        "evidenceTags": [
+          "WebGIS 专题新增"
+        ],
+        "geoinfoRank": null,
+        "growthRank": null,
+        "isGeoinfoOverlap": false,
+        "hasGrowth": false,
+        "has2026Survey": false,
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "webgis:11",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.6253,
+          34.7466
+        ]
+      },
+      "properties": {
+        "enterpriseId": "webgis:11",
+        "dataset": "webgis",
+        "sourceIndex": 11,
+        "name": "河南新天软件技术有限公司",
+        "city": "郑州",
+        "province": "河南",
+        "cityId": "zhengzhou",
+        "rawCity": "郑州",
+        "relatedCities": [
+          "郑州"
+        ],
+        "isDualCity": false,
+        "isZhengzhouRelated": true,
+        "regionRole": "郑州本地企业",
+        "techCategory": "水利、能源、城市安全等行业 GIS",
+        "rawFilterCategory": "河南/郑州本地重点企业",
+        "evidenceText": "新天科技旗下智慧水务与空间信息软件子公司",
+        "businessDirection": "智慧水务GIS、管网监测与物联网平台",
+        "evidenceTags": [
+          "WebGIS 专题新增"
+        ],
+        "geoinfoRank": null,
+        "growthRank": null,
+        "isGeoinfoOverlap": false,
+        "hasGrowth": false,
+        "has2026Survey": false,
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "webgis:12",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4074,
+          39.9042
+        ]
+      },
+      "properties": {
+        "enterpriseId": "webgis:12",
+        "dataset": "webgis",
+        "sourceIndex": 12,
+        "name": "苍穹数码技术股份有限公司（郑州研发/分公司）",
+        "city": "北京",
+        "province": "北京",
+        "cityId": "beijing",
+        "rawCity": "北京/郑州",
+        "relatedCities": [
+          "北京",
+          "郑州"
+        ],
+        "isDualCity": true,
+        "isZhengzhouRelated": true,
+        "regionRole": "郑州分支或双城企业",
+        "techCategory": "GIS 基础平台与 WebGIS 引擎",
+        "rawFilterCategory": "河南分支+纯GIS软件龙头",
+        "evidenceText": "2025百强(第18名) / 2026营收1亿元以上名单",
+        "businessDirection": "国产自主GIS平台(KQGIS)与自然资源软件",
+        "evidenceTags": [
+          "2025 地理信息百强",
+          "与地信百强重合",
+          "2026 营收或调研名单"
+        ],
+        "geoinfoRank": 18,
+        "growthRank": null,
+        "isGeoinfoOverlap": true,
+        "hasGrowth": false,
+        "has2026Survey": true,
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "webgis:13",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4074,
+          39.9042
+        ]
+      },
+      "properties": {
+        "enterpriseId": "webgis:13",
+        "dataset": "webgis",
+        "sourceIndex": 13,
+        "name": "北京超图软件股份有限公司",
+        "city": "北京",
+        "province": "北京",
+        "cityId": "beijing",
+        "rawCity": "北京",
+        "relatedCities": [
+          "北京"
+        ],
+        "isDualCity": false,
+        "isZhengzhouRelated": false,
+        "regionRole": "全国重点企业",
+        "techCategory": "GIS 基础平台与 WebGIS 引擎",
+        "rawFilterCategory": "纯GIS基础平台与WebGIS龙头",
+        "evidenceText": "2025百强(第9名) / 2026营收1亿元以上名单",
+        "businessDirection": "SuperMap GIS基础平台、三维WebGIS、数字孪生",
+        "evidenceTags": [
+          "2025 地理信息百强",
+          "与地信百强重合",
+          "2026 营收或调研名单"
+        ],
+        "geoinfoRank": 9,
+        "growthRank": null,
+        "isGeoinfoOverlap": true,
+        "hasGrowth": false,
+        "has2026Survey": true,
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "webgis:14",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.3054,
+          30.5931
+        ]
+      },
+      "properties": {
+        "enterpriseId": "webgis:14",
+        "dataset": "webgis",
+        "sourceIndex": 14,
+        "name": "武汉中地数码科技有限公司",
+        "city": "武汉",
+        "province": "湖北",
+        "cityId": "wuhan",
+        "rawCity": "武汉",
+        "relatedCities": [
+          "武汉"
+        ],
+        "isDualCity": false,
+        "isZhengzhouRelated": false,
+        "regionRole": "全国重点企业",
+        "techCategory": "GIS 基础平台与 WebGIS 引擎",
+        "rawFilterCategory": "纯GIS基础平台与WebGIS龙头",
+        "evidenceText": "2025百强(第40名) / 2026调研名单",
+        "businessDirection": "MapGIS基础平台、全空间智能GIS、自然资源软件",
+        "evidenceTags": [
+          "2025 地理信息百强",
+          "与地信百强重合",
+          "2026 营收或调研名单"
+        ],
+        "geoinfoRank": 40,
+        "growthRank": null,
+        "isGeoinfoOverlap": true,
+        "hasGrowth": false,
+        "has2026Survey": true,
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "webgis:15",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4074,
+          39.9042
+        ]
+      },
+      "properties": {
+        "enterpriseId": "webgis:15",
+        "dataset": "webgis",
+        "sourceIndex": 15,
+        "name": "易智瑞信息技术有限公司",
+        "city": "北京",
+        "province": "北京",
+        "cityId": "beijing",
+        "rawCity": "北京",
+        "relatedCities": [
+          "北京"
+        ],
+        "isDualCity": false,
+        "isZhengzhouRelated": false,
+        "regionRole": "全国重点企业",
+        "techCategory": "GIS 基础平台与 WebGIS 引擎",
+        "rawFilterCategory": "纯GIS基础平台与WebGIS龙头",
+        "evidenceText": "2025百强(第98名) / 2026营收1亿元以上名单",
+        "businessDirection": "GeoScene国产时空智能平台、三维WebGIS",
+        "evidenceTags": [
+          "2025 地理信息百强",
+          "与地信百强重合",
+          "2026 营收或调研名单"
+        ],
+        "geoinfoRank": 98,
+        "growthRank": null,
+        "isGeoinfoOverlap": true,
+        "hasGrowth": false,
+        "has2026Survey": true,
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "webgis:16",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4074,
+          39.9042
+        ]
+      },
+      "properties": {
+        "enterpriseId": "webgis:16",
+        "dataset": "webgis",
+        "sourceIndex": 16,
+        "name": "中科星图股份有限公司",
+        "city": "北京",
+        "province": "北京",
+        "cityId": "beijing",
+        "rawCity": "北京",
+        "relatedCities": [
+          "北京"
+        ],
+        "isDualCity": false,
+        "isZhengzhouRelated": false,
+        "regionRole": "全国重点企业",
+        "techCategory": "遥感、空天信息与时空大数据",
+        "rawFilterCategory": "空天信息与数字地球WebGIS",
+        "evidenceText": "2025百强(第2名) / 2025成长性(第19名) / 2026营收10亿元以上",
+        "businessDirection": "GEOVIS数字地球平台、空天大数据Web可视化",
+        "evidenceTags": [
+          "2025 地理信息百强",
+          "与地信百强重合",
+          "2025 最具成长性",
+          "2026 营收或调研名单"
+        ],
+        "geoinfoRank": 2,
+        "growthRank": 19,
+        "isGeoinfoOverlap": true,
+        "hasGrowth": true,
+        "has2026Survey": true,
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "webgis:17",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4074,
+          39.9042
+        ]
+      },
+      "properties": {
+        "enterpriseId": "webgis:17",
+        "dataset": "webgis",
+        "sourceIndex": 17,
+        "name": "航天宏图信息技术股份有限公司",
+        "city": "北京",
+        "province": "北京",
+        "cityId": "beijing",
+        "rawCity": "北京",
+        "relatedCities": [
+          "北京"
+        ],
+        "isDualCity": false,
+        "isZhengzhouRelated": false,
+        "regionRole": "全国重点企业",
+        "techCategory": "水利、能源、城市安全等行业 GIS",
+        "rawFilterCategory": "遥感与时空云平台软件",
+        "evidenceText": "2025百强(第7名) / 2026调研名单",
+        "businessDirection": "PIE-Engine遥感云平台、实景三维与水利应急GIS",
+        "evidenceTags": [
+          "2025 地理信息百强",
+          "与地信百强重合",
+          "2026 营收或调研名单"
+        ],
+        "geoinfoRank": 7,
+        "growthRank": null,
+        "isGeoinfoOverlap": true,
+        "hasGrowth": false,
+        "has2026Survey": true,
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "webgis:18",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4074,
+          39.9042
+        ]
+      },
+      "properties": {
+        "enterpriseId": "webgis:18",
+        "dataset": "webgis",
+        "sourceIndex": 18,
+        "name": "北京四维图新科技股份有限公司",
+        "city": "北京",
+        "province": "北京",
+        "cityId": "beijing",
+        "rawCity": "北京",
+        "relatedCities": [
+          "北京"
+        ],
+        "isDualCity": false,
+        "isZhengzhouRelated": false,
+        "regionRole": "全国重点企业",
+        "techCategory": "地图、导航与位置智能",
+        "rawFilterCategory": "位置大数据与高精地图平台",
+        "evidenceText": "2025百强(第1名) / 2026营收10亿元以上",
+        "businessDirection": "MineData位置大数据平台、高精地图与智能驾驶",
+        "evidenceTags": [
+          "2025 地理信息百强",
+          "与地信百强重合",
+          "2026 营收或调研名单"
+        ],
+        "geoinfoRank": 1,
+        "growthRank": null,
+        "isGeoinfoOverlap": true,
+        "hasGrowth": false,
+        "has2026Survey": true,
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "webgis:19",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4074,
+          39.9042
+        ]
+      },
+      "properties": {
+        "enterpriseId": "webgis:19",
+        "dataset": "webgis",
+        "sourceIndex": 19,
+        "name": "北京百度网讯科技有限公司",
+        "city": "北京",
+        "province": "北京",
+        "cityId": "beijing",
+        "rawCity": "北京",
+        "relatedCities": [
+          "北京"
+        ],
+        "isDualCity": false,
+        "isZhengzhouRelated": false,
+        "regionRole": "全国重点企业",
+        "techCategory": "地图、导航与位置智能",
+        "rawFilterCategory": "互联网地图与WebGIS开放平台",
+        "evidenceText": "2025百强(第8名) / 2025成长性(第5名) / 2026调研名单",
+        "businessDirection": "百度地图开放平台、高精地图与时空AI",
+        "evidenceTags": [
+          "2025 地理信息百强",
+          "与地信百强重合",
+          "2025 最具成长性",
+          "2026 营收或调研名单"
+        ],
+        "geoinfoRank": 8,
+        "growthRank": 5,
+        "isGeoinfoOverlap": true,
+        "hasGrowth": true,
+        "has2026Survey": true,
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "webgis:20",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.0579,
+          22.5431
+        ]
+      },
+      "properties": {
+        "enterpriseId": "webgis:20",
+        "dataset": "webgis",
+        "sourceIndex": 20,
+        "name": "丰图科技（深圳）有限公司",
+        "city": "深圳",
+        "province": "广东",
+        "cityId": "shenzhen",
+        "rawCity": "深圳",
+        "relatedCities": [
+          "深圳"
+        ],
+        "isDualCity": false,
+        "isZhengzhouRelated": false,
+        "regionRole": "全国重点企业",
+        "techCategory": "地图、导航与位置智能",
+        "rawFilterCategory": "商业位置智能与地图引擎",
+        "evidenceText": "2025百强(第31名) / 2026调研名单",
+        "businessDirection": "顺丰旗下物流地图引擎、丰图位置智能WebGIS",
+        "evidenceTags": [
+          "2025 地理信息百强",
+          "与地信百强重合",
+          "2026 营收或调研名单"
+        ],
+        "geoinfoRank": 31,
+        "growthRank": null,
+        "isGeoinfoOverlap": true,
+        "hasGrowth": false,
+        "has2026Survey": true,
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "webgis:21",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4074,
+          39.9042
+        ]
+      },
+      "properties": {
+        "enterpriseId": "webgis:21",
+        "dataset": "webgis",
+        "sourceIndex": 21,
+        "name": "北京辰安科技股份有限公司",
+        "city": "北京",
+        "province": "北京",
+        "cityId": "beijing",
+        "rawCity": "北京",
+        "relatedCities": [
+          "北京"
+        ],
+        "isDualCity": false,
+        "isZhengzhouRelated": false,
+        "regionRole": "全国重点企业",
+        "techCategory": "水利、能源、城市安全等行业 GIS",
+        "rawFilterCategory": "公共安全与应急GIS软件",
+        "evidenceText": "2025百强(第12名) / 2026营收1亿元以上名单",
+        "businessDirection": "城市生命线监测、应急指挥一张图与三维GIS",
+        "evidenceTags": [
+          "2025 地理信息百强",
+          "与地信百强重合",
+          "2026 营收或调研名单"
+        ],
+        "geoinfoRank": 12,
+        "growthRank": null,
+        "isGeoinfoOverlap": true,
+        "hasGrowth": false,
+        "has2026Survey": true,
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "webgis:22",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4074,
+          39.9042
+        ]
+      },
+      "properties": {
+        "enterpriseId": "webgis:22",
+        "dataset": "webgis",
+        "sourceIndex": 22,
+        "name": "北京数字政通科技股份有限公司",
+        "city": "北京",
+        "province": "北京",
+        "cityId": "beijing",
+        "rawCity": "北京",
+        "relatedCities": [
+          "北京"
+        ],
+        "isDualCity": false,
+        "isZhengzhouRelated": false,
+        "regionRole": "全国重点企业",
+        "techCategory": "三维 GIS、实景三维、CIM 与数字孪生",
+        "rawFilterCategory": "智慧城市与政务GIS软件",
+        "evidenceText": "2025百强(第20名) / 2026调研名单",
+        "businessDirection": "城市运行一网统管、实景三维与网格化GIS",
+        "evidenceTags": [
+          "2025 地理信息百强",
+          "与地信百强重合",
+          "2026 营收或调研名单"
+        ],
+        "geoinfoRank": 20,
+        "growthRank": null,
+        "isGeoinfoOverlap": true,
+        "hasGrowth": false,
+        "has2026Survey": true,
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "webgis:23",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4074,
+          39.9042
+        ]
+      },
+      "properties": {
+        "enterpriseId": "webgis:23",
+        "dataset": "webgis",
+        "sourceIndex": 23,
+        "name": "北京恒华伟业科技股份有限公司",
+        "city": "北京",
+        "province": "北京",
+        "cityId": "beijing",
+        "rawCity": "北京",
+        "relatedCities": [
+          "北京"
+        ],
+        "isDualCity": false,
+        "isZhengzhouRelated": false,
+        "regionRole": "全国重点企业",
+        "techCategory": "水利、能源、城市安全等行业 GIS",
+        "rawFilterCategory": "能源水利三维BIM/GIS软件",
+        "evidenceText": "2025百强(第21名) / 2025成长性(第29名) / 2026调研名单",
+        "businessDirection": "电网与水利三维设计软件、数字孪生BIM+GIS",
+        "evidenceTags": [
+          "2025 地理信息百强",
+          "与地信百强重合",
+          "2025 最具成长性",
+          "2026 营收或调研名单"
+        ],
+        "geoinfoRank": 21,
+        "growthRank": 29,
+        "isGeoinfoOverlap": true,
+        "hasGrowth": true,
+        "has2026Survey": true,
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "webgis:24",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4074,
+          39.9042
+        ]
+      },
+      "properties": {
+        "enterpriseId": "webgis:24",
+        "dataset": "webgis",
+        "sourceIndex": 24,
+        "name": "北京龙软科技股份有限公司",
+        "city": "北京",
+        "province": "北京",
+        "cityId": "beijing",
+        "rawCity": "北京",
+        "relatedCities": [
+          "北京"
+        ],
+        "isDualCity": false,
+        "isZhengzhouRelated": false,
+        "regionRole": "全国重点企业",
+        "techCategory": "水利、能源、城市安全等行业 GIS",
+        "rawFilterCategory": "智慧矿山工业GIS软件",
+        "evidenceText": "2025百强(第51名) / 2026调研名单",
+        "businessDirection": "LongRuan GIS基础平台、透明化矿山三维管控",
+        "evidenceTags": [
+          "2025 地理信息百强",
+          "与地信百强重合",
+          "2026 营收或调研名单"
+        ],
+        "geoinfoRank": 51,
+        "growthRank": null,
+        "isGeoinfoOverlap": true,
+        "hasGrowth": false,
+        "has2026Survey": true,
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "webgis:25",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.2644,
+          23.1291
+        ]
+      },
+      "properties": {
+        "enterpriseId": "webgis:25",
+        "dataset": "webgis",
+        "sourceIndex": 25,
+        "name": "奥格科技股份有限公司",
+        "city": "广州",
+        "province": "广东",
+        "cityId": "guangzhou",
+        "rawCity": "广州",
+        "relatedCities": [
+          "广州"
+        ],
+        "isDualCity": false,
+        "isZhengzhouRelated": false,
+        "regionRole": "全国重点企业",
+        "techCategory": "水利、能源、城市安全等行业 GIS",
+        "rawFilterCategory": "智慧水务与CIM平台软件",
+        "evidenceText": "2025百强(第62名) / 2026调研名单",
+        "businessDirection": "CIM基础平台、智慧水务与地下管网WebGIS",
+        "evidenceTags": [
+          "2025 地理信息百强",
+          "与地信百强重合",
+          "2026 营收或调研名单"
+        ],
+        "geoinfoRank": 62,
+        "growthRank": null,
+        "isGeoinfoOverlap": true,
+        "hasGrowth": false,
+        "has2026Survey": true,
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "webgis:26",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.2644,
+          23.1291
+        ]
+      },
+      "properties": {
+        "enterpriseId": "webgis:26",
+        "dataset": "webgis",
+        "sourceIndex": 26,
+        "name": "广州都市圈网络科技有限公司",
+        "city": "广州",
+        "province": "广东",
+        "cityId": "guangzhou",
+        "rawCity": "广州",
+        "relatedCities": [
+          "广州"
+        ],
+        "isDualCity": false,
+        "isZhengzhouRelated": false,
+        "regionRole": "全国重点企业",
+        "techCategory": "三维 GIS、实景三维、CIM 与数字孪生",
+        "rawFilterCategory": "三维GIS与数字孪生底座",
+        "evidenceText": "2025百强(第41名) / 2026调研名单",
+        "businessDirection": "全空间三维GIS引擎、智慧城市与自然资源平台",
+        "evidenceTags": [
+          "2025 地理信息百强",
+          "与地信百强重合",
+          "2026 营收或调研名单"
+        ],
+        "geoinfoRank": 41,
+        "growthRank": null,
+        "isGeoinfoOverlap": true,
+        "hasGrowth": false,
+        "has2026Survey": true,
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "webgis:27",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.1551,
+          30.2741
+        ]
+      },
+      "properties": {
+        "enterpriseId": "webgis:27",
+        "dataset": "webgis",
+        "sourceIndex": 27,
+        "name": "浙江臻善科技股份有限公司",
+        "city": "杭州",
+        "province": "浙江",
+        "cityId": "hangzhou",
+        "rawCity": "杭州",
+        "relatedCities": [
+          "杭州"
+        ],
+        "isDualCity": false,
+        "isZhengzhouRelated": false,
+        "regionRole": "全国重点企业",
+        "techCategory": "自然资源、政务与不动产 GIS",
+        "rawFilterCategory": "自然资源与不动产GIS软件",
+        "evidenceText": "2025百强(第43名) / 2026调研名单",
+        "businessDirection": "国土空间基础信息平台、不动产登记与政务GIS",
+        "evidenceTags": [
+          "2025 地理信息百强",
+          "与地信百强重合",
+          "2026 营收或调研名单"
+        ],
+        "geoinfoRank": 43,
+        "growthRank": null,
+        "isGeoinfoOverlap": true,
+        "hasGrowth": false,
+        "has2026Survey": true,
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "webgis:28",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4074,
+          39.9042
+        ]
+      },
+      "properties": {
+        "enterpriseId": "webgis:28",
+        "dataset": "webgis",
+        "sourceIndex": 28,
+        "name": "北京天耀宏图科技股份有限公司",
+        "city": "北京",
+        "province": "北京",
+        "cityId": "beijing",
+        "rawCity": "北京",
+        "relatedCities": [
+          "北京"
+        ],
+        "isDualCity": false,
+        "isZhengzhouRelated": false,
+        "regionRole": "全国重点企业",
+        "techCategory": "三维 GIS、实景三维、CIM 与数字孪生",
+        "rawFilterCategory": "自然资源与时空大数据软件",
+        "evidenceText": "2025百强(第52名) / 2025成长性(第60名) / 2026调研名单",
+        "businessDirection": "不动产与自然资源GIS、实景三维数据治理",
+        "evidenceTags": [
+          "2025 地理信息百强",
+          "与地信百强重合",
+          "2025 最具成长性",
+          "2026 营收或调研名单"
+        ],
+        "geoinfoRank": 52,
+        "growthRank": 60,
+        "isGeoinfoOverlap": true,
+        "hasGrowth": true,
+        "has2026Survey": true,
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "webgis:29",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4074,
+          39.9042
+        ]
+      },
+      "properties": {
+        "enterpriseId": "webgis:29",
+        "dataset": "webgis",
+        "sourceIndex": 29,
+        "name": "北京吉威空间信息股份有限公司",
+        "city": "北京",
+        "province": "北京",
+        "cityId": "beijing",
+        "rawCity": "北京",
+        "relatedCities": [
+          "北京"
+        ],
+        "isDualCity": false,
+        "isZhengzhouRelated": false,
+        "regionRole": "全国重点企业",
+        "techCategory": "遥感、空天信息与时空大数据",
+        "rawFilterCategory": "遥感与地信基础软件",
+        "evidenceText": "2025百强(第45名) / 2026调研名单",
+        "businessDirection": "GEOWAY遥感图像处理与地理信息软件平台",
+        "evidenceTags": [
+          "2025 地理信息百强",
+          "与地信百强重合",
+          "2026 营收或调研名单"
+        ],
+        "geoinfoRank": 45,
+        "growthRank": null,
+        "isGeoinfoOverlap": true,
+        "hasGrowth": false,
+        "has2026Survey": true,
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "webgis:30",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4074,
+          39.9042
+        ]
+      },
+      "properties": {
+        "enterpriseId": "webgis:30",
+        "dataset": "webgis",
+        "sourceIndex": 30,
+        "name": "北京世纪国源科技股份有限公司",
+        "city": "北京",
+        "province": "北京",
+        "cityId": "beijing",
+        "rawCity": "北京",
+        "relatedCities": [
+          "北京"
+        ],
+        "isDualCity": false,
+        "isZhengzhouRelated": false,
+        "regionRole": "全国重点企业",
+        "techCategory": "遥感、空天信息与时空大数据",
+        "rawFilterCategory": "农业农村大数据与GIS软件",
+        "evidenceText": "2025百强(第65名) / 2025成长性(第68名) / 2026调研名单",
+        "businessDirection": "农村土地确权、农业遥感与时空大数据平台",
+        "evidenceTags": [
+          "2025 地理信息百强",
+          "与地信百强重合",
+          "2025 最具成长性",
+          "2026 营收或调研名单"
+        ],
+        "geoinfoRank": 65,
+        "growthRank": 68,
+        "isGeoinfoOverlap": true,
+        "hasGrowth": true,
+        "has2026Survey": true,
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "webgis:31",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.3054,
+          30.5931
+        ]
+      },
+      "properties": {
+        "enterpriseId": "webgis:31",
+        "dataset": "webgis",
+        "sourceIndex": 31,
+        "name": "武汉光谷信息技术股份有限公司",
+        "city": "武汉",
+        "province": "湖北",
+        "cityId": "wuhan",
+        "rawCity": "武汉",
+        "relatedCities": [
+          "武汉"
+        ],
+        "isDualCity": false,
+        "isZhengzhouRelated": false,
+        "regionRole": "全国重点企业",
+        "techCategory": "遥感、空天信息与时空大数据",
+        "rawFilterCategory": "时空大数据与遥感应用软件",
+        "evidenceText": "2025百强(第83名) / 2026调研名单",
+        "businessDirection": "自然资源与农业时空大数据、遥感智能解译",
+        "evidenceTags": [
+          "2025 地理信息百强",
+          "与地信百强重合",
+          "2026 营收或调研名单"
+        ],
+        "geoinfoRank": 83,
+        "growthRank": null,
+        "isGeoinfoOverlap": true,
+        "hasGrowth": false,
+        "has2026Survey": true,
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "webgis:32",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.9398,
+          34.3416
+        ]
+      },
+      "properties": {
+        "enterpriseId": "webgis:32",
+        "dataset": "webgis",
+        "sourceIndex": 32,
+        "name": "陕西四维数邦科技有限公司",
+        "city": "西安",
+        "province": "陕西",
+        "cityId": "xian",
+        "rawCity": "西安",
+        "relatedCities": [
+          "西安"
+        ],
+        "isDualCity": false,
+        "isZhengzhouRelated": false,
+        "regionRole": "全国重点企业",
+        "techCategory": "三维 GIS、实景三维、CIM 与数字孪生",
+        "rawFilterCategory": "实景三维与时空信息软件",
+        "evidenceText": "2025百强(第87名) / 2025成长性(第17名) / 2026调研名单",
+        "businessDirection": "实景三维中国软件、低空与自然资源WebGIS",
+        "evidenceTags": [
+          "2025 地理信息百强",
+          "与地信百强重合",
+          "2025 最具成长性",
+          "2026 营收或调研名单"
+        ],
+        "geoinfoRank": 87,
+        "growthRank": 17,
+        "isGeoinfoOverlap": true,
+        "hasGrowth": true,
+        "has2026Survey": true,
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "webgis:33",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.2272,
+          31.8206
+        ]
+      },
+      "properties": {
+        "enterpriseId": "webgis:33",
+        "dataset": "webgis",
+        "sourceIndex": 33,
+        "name": "安徽继远软件有限公司",
+        "city": "合肥",
+        "province": "安徽",
+        "cityId": "hefei",
+        "rawCity": "合肥",
+        "relatedCities": [
+          "合肥"
+        ],
+        "isDualCity": false,
+        "isZhengzhouRelated": false,
+        "regionRole": "全国重点企业",
+        "techCategory": "水利、能源、城市安全等行业 GIS",
+        "rawFilterCategory": "电网数字化与空间信息软件",
+        "evidenceText": "2025百强(第39名) / 2026调研名单",
+        "businessDirection": "国网信通旗下电网GIS平台与三维可视化",
+        "evidenceTags": [
+          "2025 地理信息百强",
+          "与地信百强重合",
+          "2026 营收或调研名单"
+        ],
+        "geoinfoRank": 39,
+        "growthRank": null,
+        "isGeoinfoOverlap": true,
+        "hasGrowth": false,
+        "has2026Survey": true,
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "webgis:34",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1201,
+          36.6512
+        ]
+      },
+      "properties": {
+        "enterpriseId": "webgis:34",
+        "dataset": "webgis",
+        "sourceIndex": 34,
+        "name": "浪潮软件科技有限公司",
+        "city": "济南",
+        "province": "山东",
+        "cityId": "jinan",
+        "rawCity": "济南",
+        "relatedCities": [
+          "济南"
+        ],
+        "isDualCity": false,
+        "isZhengzhouRelated": false,
+        "regionRole": "全国重点企业",
+        "techCategory": "自然资源、政务与不动产 GIS",
+        "rawFilterCategory": "政务与自然资源大数据软件",
+        "evidenceText": "2025百强(第38名) / 2026调研名单",
+        "businessDirection": "数字政府、国土空间大数据与政务GIS",
+        "evidenceTags": [
+          "2025 地理信息百强",
+          "与地信百强重合",
+          "2026 营收或调研名单"
+        ],
+        "geoinfoRank": 38,
+        "growthRank": null,
+        "isGeoinfoOverlap": true,
+        "hasGrowth": false,
+        "has2026Survey": true,
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "webgis:35",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.7969,
+          32.0603
+        ]
+      },
+      "properties": {
+        "enterpriseId": "webgis:35",
+        "dataset": "webgis",
+        "sourceIndex": 35,
+        "name": "江苏兰德数码科技有限公司",
+        "city": "南京",
+        "province": "江苏",
+        "cityId": "nanjing",
+        "rawCity": "南京",
+        "relatedCities": [
+          "南京"
+        ],
+        "isDualCity": false,
+        "isZhengzhouRelated": false,
+        "regionRole": "全国重点企业",
+        "techCategory": "三维 GIS、实景三维、CIM 与数字孪生",
+        "rawFilterCategory": "智慧城市与空间信息软件",
+        "evidenceText": "2025百强(第81名) / 2026调研名单",
+        "businessDirection": "城市时空信息云平台与行业WebGIS系统",
+        "evidenceTags": [
+          "2025 地理信息百强",
+          "与地信百强重合",
+          "2026 营收或调研名单"
+        ],
+        "geoinfoRank": 81,
+        "growthRank": null,
+        "isGeoinfoOverlap": true,
+        "hasGrowth": false,
+        "has2026Survey": true,
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "webgis:36",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.3054,
+          30.5931
+        ]
+      },
+      "properties": {
+        "enterpriseId": "webgis:36",
+        "dataset": "webgis",
+        "sourceIndex": 36,
+        "name": "武汉大势智慧科技有限公司",
+        "city": "武汉",
+        "province": "湖北",
+        "cityId": "wuhan",
+        "rawCity": "武汉",
+        "relatedCities": [
+          "武汉"
+        ],
+        "isDualCity": false,
+        "isZhengzhouRelated": false,
+        "regionRole": "全国重点企业",
+        "techCategory": "三维 GIS、实景三维、CIM 与数字孪生",
+        "rawFilterCategory": "实景三维重建与Web渲染引擎",
+        "evidenceText": "2025最具成长性(第28名) / 2026调研名单",
+        "businessDirection": "实景三维建模(DasViewer)与海量倾斜摄影Web渲染",
+        "evidenceTags": [
+          "WebGIS 专题新增",
+          "2025 最具成长性",
+          "2026 营收或调研名单"
+        ],
+        "geoinfoRank": null,
+        "growthRank": 28,
+        "isGeoinfoOverlap": false,
+        "hasGrowth": true,
+        "has2026Survey": true,
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "webgis:37",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.3054,
+          30.5931
+        ]
+      },
+      "properties": {
+        "enterpriseId": "webgis:37",
+        "dataset": "webgis",
+        "sourceIndex": 37,
+        "name": "武汉航天远景科技股份有限公司",
+        "city": "武汉",
+        "province": "湖北",
+        "cityId": "wuhan",
+        "rawCity": "武汉",
+        "relatedCities": [
+          "武汉"
+        ],
+        "isDualCity": false,
+        "isZhengzhouRelated": false,
+        "regionRole": "全国重点企业",
+        "techCategory": "三维 GIS、实景三维、CIM 与数字孪生",
+        "rawFilterCategory": "摄影测量与三维GIS软件",
+        "evidenceText": "2025最具成长性(第10名) / 2026调研名单",
+        "businessDirection": "MapMatrix摄影测量系统与实景三维GIS平台",
+        "evidenceTags": [
+          "WebGIS 专题新增",
+          "2025 最具成长性",
+          "2026 营收或调研名单"
+        ],
+        "geoinfoRank": null,
+        "growthRank": 10,
+        "isGeoinfoOverlap": false,
+        "hasGrowth": true,
+        "has2026Survey": true,
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "webgis:38",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.1551,
+          30.2741
+        ]
+      },
+      "properties": {
+        "enterpriseId": "webgis:38",
+        "dataset": "webgis",
+        "sourceIndex": 38,
+        "name": "浙江时空智子大数据有限公司",
+        "city": "杭州",
+        "province": "浙江",
+        "cityId": "hangzhou",
+        "rawCity": "杭州",
+        "relatedCities": [
+          "杭州"
+        ],
+        "isDualCity": false,
+        "isZhengzhouRelated": false,
+        "regionRole": "全国重点企业",
+        "techCategory": "三维 GIS、实景三维、CIM 与数字孪生",
+        "rawFilterCategory": "时空大数据与数字孪生平台",
+        "evidenceText": "2025最具成长性(第13名) / 2026调研名单",
+        "businessDirection": "时空大数据治理、城市大脑与WebGIS应用",
+        "evidenceTags": [
+          "WebGIS 专题新增",
+          "2025 最具成长性",
+          "2026 营收或调研名单"
+        ],
+        "geoinfoRank": null,
+        "growthRank": 13,
+        "isGeoinfoOverlap": false,
+        "hasGrowth": true,
+        "has2026Survey": true,
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "webgis:39",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4074,
+          39.9042
+        ]
+      },
+      "properties": {
+        "enterpriseId": "webgis:39",
+        "dataset": "webgis",
+        "sourceIndex": 39,
+        "name": "北京佳格天地科技有限公司",
+        "city": "北京",
+        "province": "北京",
+        "cityId": "beijing",
+        "rawCity": "北京",
+        "relatedCities": [
+          "北京"
+        ],
+        "isDualCity": false,
+        "isZhengzhouRelated": false,
+        "regionRole": "全国重点企业",
+        "techCategory": "遥感、空天信息与时空大数据",
+        "rawFilterCategory": "农业气象遥感与时空SaaS",
+        "evidenceText": "2025最具成长性(第26名) / 2026调研名单",
+        "businessDirection": "卫星遥感大数据分析与农业金融SaaS平台",
+        "evidenceTags": [
+          "WebGIS 专题新增",
+          "2025 最具成长性",
+          "2026 营收或调研名单"
+        ],
+        "geoinfoRank": null,
+        "growthRank": 26,
+        "isGeoinfoOverlap": false,
+        "hasGrowth": true,
+        "has2026Survey": true,
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "webgis:40",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.2272,
+          31.8206
+        ]
+      },
+      "properties": {
+        "enterpriseId": "webgis:40",
+        "dataset": "webgis",
+        "sourceIndex": 40,
+        "name": "安徽智汇云舟科技有限公司",
+        "city": "合肥",
+        "province": "安徽",
+        "cityId": "hefei",
+        "rawCity": "合肥",
+        "relatedCities": [
+          "合肥"
+        ],
+        "isDualCity": false,
+        "isZhengzhouRelated": false,
+        "regionRole": "全国重点企业",
+        "techCategory": "三维 GIS、实景三维、CIM 与数字孪生",
+        "rawFilterCategory": "视频孪生与三维GIS引擎",
+        "evidenceText": "2025最具成长性(第65名) / 2026调研名单",
+        "businessDirection": "实时实景视频孪生(V-GIS)与Web端三维融合",
+        "evidenceTags": [
+          "WebGIS 专题新增",
+          "2025 最具成长性",
+          "2026 营收或调研名单"
+        ],
+        "geoinfoRank": null,
+        "growthRank": 65,
+        "isGeoinfoOverlap": false,
+        "hasGrowth": true,
+        "has2026Survey": true,
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "webgis:41",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4074,
+          39.9042
+        ]
+      },
+      "properties": {
+        "enterpriseId": "webgis:41",
+        "dataset": "webgis",
+        "sourceIndex": 41,
+        "name": "北京飞渡科技股份有限公司",
+        "city": "北京",
+        "province": "北京",
+        "cityId": "beijing",
+        "rawCity": "北京",
+        "relatedCities": [
+          "北京"
+        ],
+        "isDualCity": false,
+        "isZhengzhouRelated": false,
+        "regionRole": "全国重点企业",
+        "techCategory": "水利、能源、城市安全等行业 GIS",
+        "rawFilterCategory": "数字孪生渲染引擎与CIM平台",
+        "evidenceText": "2026调研名单 / 行业知名三维引擎商",
+        "businessDirection": "DTS数字孪生引擎、城市级CIM与水利三维底座",
+        "evidenceTags": [
+          "WebGIS 专题新增",
+          "2026 营收或调研名单",
+          "行业协会或重点机构"
+        ],
+        "geoinfoRank": null,
+        "growthRank": null,
+        "isGeoinfoOverlap": false,
+        "hasGrowth": false,
+        "has2026Survey": true,
+        "geocodeSource": "city-center"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "webgis:42",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.2644,
+          23.1291
+        ]
+      },
+      "properties": {
+        "enterpriseId": "webgis:42",
+        "dataset": "webgis",
+        "sourceIndex": 42,
+        "name": "广州南方智能技术有限公司",
+        "city": "广州",
+        "province": "广东",
+        "cityId": "guangzhou",
+        "rawCity": "广州",
+        "relatedCities": [
+          "广州"
+        ],
+        "isDualCity": false,
+        "isZhengzhouRelated": false,
+        "regionRole": "全国重点企业",
+        "techCategory": "三维 GIS、实景三维、CIM 与数字孪生",
+        "rawFilterCategory": "地理信息软件与数字孪生",
+        "evidenceText": "2025最具成长性(第21名) / 2026调研名单",
+        "businessDirection": "南方测绘旗下纯软件子公司、新型基础测绘与CIM",
+        "evidenceTags": [
+          "WebGIS 专题新增",
+          "2025 最具成长性",
+          "2026 营收或调研名单"
+        ],
+        "geoinfoRank": null,
+        "growthRank": 21,
+        "isGeoinfoOverlap": false,
+        "hasGrowth": true,
+        "has2026Survey": true,
+        "geocodeSource": "city-center"
+      }
+    }
+  ]
+}

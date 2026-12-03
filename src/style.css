@@ -6,6 +6,10 @@
   --el-color-primary-light-8: #bfdbfe;
   --el-color-primary-light-9: #eff6ff;
   --el-color-primary-dark-2: #1d4ed8;
+  --el-component-size: 32px;
+  --ctrl-h: 32px;
+  --ctrl-radius: 6px;
+  --map-shadow: 0 2px 8px rgba(15, 23, 42, 0.12);
 }
 
 * {
@@ -65,11 +69,25 @@ html, body, #app {
   display: none;
 }
 
-/* P2: 收缩标题区高度并降低统计卡透明度，突出主次层级 */
+/* 统一深色头部 + 数据源细色条标识 */
 .sidebar-header {
   padding: 12px 16px;
-  background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
   color: #ffffff;
+  border-bottom: 3px solid #2563eb;
+  transition: border-color 0.2s ease;
+}
+
+.sidebar-header.is-accent-sasac {
+  border-bottom-color: #ea580c;
+}
+
+.sidebar-header.is-accent-geoinfo {
+  border-bottom-color: #0d9488;
+}
+
+.sidebar-header.is-accent-webgis {
+  border-bottom-color: #0284c7;
 }
 
 .sidebar-header h1 {
@@ -93,6 +111,8 @@ html, body, #app {
 }
 
 .stat-card {
+  min-width: 0;
+  overflow: hidden;
   background: rgba(255, 255, 255, 0.08);
   border: 1px solid rgba(255, 255, 255, 0.08);
   border-radius: 6px;
@@ -104,6 +124,9 @@ html, body, #app {
 .stat-label {
   font-size: 10.5px;
   color: #cbd5e1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .stat-card strong {
@@ -114,82 +137,209 @@ html, body, #app {
   font-variant-numeric: tabular-nums;
 }
 
-/* P2: 筛选区浅灰底色区分层次 */
+/* 一级数据源标签页（使用 el-tabs，后续扩展数据源自动支持横向滚动） */
+.dataset-el-tabs {
+  flex: 0 0 auto;
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  padding: 0 8px;
+}
+
+.dataset-el-tabs .el-tabs__header {
+  margin: 0;
+}
+
+.dataset-el-tabs .el-tabs__nav-wrap {
+  padding-bottom: 4px;
+}
+
+.dataset-el-tabs .el-tabs__nav-wrap::after {
+  display: none;
+}
+
+.dataset-el-tabs .el-tabs__item {
+  height: 44px;
+  line-height: 44px;
+  padding: 0 6px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #475569;
+  justify-content: center;
+}
+
+.dataset-el-tabs .el-tabs__item.is-active {
+  color: #2563eb;
+  font-weight: 700;
+}
+
+.dataset-el-tabs .el-tabs__active-bar {
+  height: 3px;
+  border-radius: 3px 3px 0 0;
+}
+
+.dataset-el-tabs .el-tabs__content {
+  display: none;
+}
+
+/* 三级侧栏控件规范：统一 32px 高度、6px 圆角、8px 间距 */
 .controls-panel {
   padding: 10px 14px;
   background: #f8fafc;
   border-bottom: 1px solid #e2e8f0;
   display: flex;
   flex-direction: column;
-  gap: 9px;
-}
-
-.control-label {
-  display: block;
-  font-size: 11px;
-  font-weight: 600;
-  color: #64748b;
-  margin-bottom: 5px;
-}
-
-/* P0: 排名区间五个选项等宽、紧凑内边距、不换行截断 */
-.tier-segmented {
-  width: 100%;
-  --el-segmented-item-selected-bg-color: #2563eb;
-  --el-segmented-item-selected-color: #ffffff;
-}
-
-.tier-segmented .el-segmented__group {
-  display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  width: 100%;
-}
-
-.tier-segmented .el-segmented__item {
-  min-width: 0;
-  padding: 4px 2px;
-  font-size: 11.5px;
-  white-space: nowrap;
-  overflow: visible;
-}
-
-.tier-segmented .el-segmented__item-label {
-  overflow: visible;
-  text-overflow: clip;
-  white-space: nowrap;
-}
-
-/* P0: Grid 精确分配省份选择器与搜索框宽度 */
-.filter-row {
-  display: grid;
-  grid-template-columns: 140px minmax(0, 1fr);
   gap: 8px;
 }
 
-.province-select {
-  width: 100%;
-  min-width: 0;
+.controls-panel .el-button,
+.controls-panel .el-input__wrapper,
+.controls-panel .el-select__wrapper {
+  min-height: var(--ctrl-h);
+  border-radius: var(--ctrl-radius);
 }
 
-.filter-row > .el-input {
-  width: 100%;
-  min-width: 0;
+.controls-panel .el-segmented {
+  --el-segmented-item-selected-bg-color: #2563eb;
+  --el-segmented-item-selected-color: #ffffff;
+  border-radius: var(--ctrl-radius);
+  padding: 2px;
 }
 
-/* P1: 榜单标题与筛选反馈工具栏 */
+.controls-panel .el-segmented__item {
+  height: 28px;
+  line-height: 28px;
+  font-size: 12px;
+  border-radius: 4px;
+}
+
+.tier1-controls,
+.tier2-controls,
+.tier3-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.dataset-select {
+  width: 100%;
+}
+
+.search-filter-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 8px;
+}
+
+.filter-drawer-toggle {
+  height: var(--ctrl-h);
+  padding: 0 12px;
+  background: #ffffff;
+  color: #0f172a;
+  border-color: #cbd5e1;
+  font-size: 12px;
+}
+
+.filter-drawer-toggle.is-active {
+  background: #eff6ff;
+  color: #2563eb;
+  border-color: #2563eb;
+}
+
+.active-filter-chips {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px;
+}
+
+.filter-summary-chip {
+  height: 22px;
+  line-height: 20px;
+  padding: 0 7px;
+  font-size: 11px;
+  color: #1e40af;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 4px;
+}
+
+.chip-reset-btn {
+  border: none;
+  background: transparent;
+  color: #2563eb;
+  font-size: 11px;
+  cursor: pointer;
+  padding: 2px 4px;
+}
+
+.filter-row-equal {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.webgis-sidebar-actions {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.action-btn {
+  height: var(--ctrl-h);
+  padding: 0 8px;
+  background: #ffffff;
+  color: #0f172a;
+  border-color: #cbd5e1;
+  font-size: 12px;
+  margin-left: 0 !important;
+}
+
+.action-btn:hover {
+  color: #2563eb;
+  border-color: #2563eb;
+  background: #eff6ff;
+}
+
+/* 简化的双行列表工具栏 */
 .list-toolbar {
   display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 7px 14px;
+  flex-direction: column;
+  gap: 6px;
+  padding: 8px 14px;
   border-bottom: 1px solid #e2e8f0;
   background: #ffffff;
 }
 
-.list-title {
+.list-toolbar-row,
+.list-toolbar-subrow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.list-scope-hint {
+  font-size: 11px;
+  color: #64748b;
+}
+
+.list-mode-segmented {
+  --el-segmented-item-selected-bg-color: #2563eb;
+  --el-segmented-item-selected-color: #ffffff;
+  padding: 2px;
+  border-radius: var(--ctrl-radius);
+}
+
+.list-mode-segmented .el-segmented__item {
+  height: 26px;
+  padding: 0 10px;
   font-size: 12px;
+}
+
+.list-title {
+  font-size: 12.5px;
   font-weight: 600;
-  color: #334155;
+  color: #0f172a;
 }
 
 .company-list {
@@ -310,15 +460,142 @@ html, body, #app {
   left: 0;
   transform: translateY(-50%);
   z-index: 9;
-  border-radius: 0 6px 6px 0;
+  width: 24px;
+  height: 36px;
+  padding: 0;
+  background: rgba(255, 255, 255, 0.96);
+  color: #0f172a;
+  border: 1px solid #e2e8f0;
   border-left: none;
-  height: 44px;
-  padding: 0 8px;
-  box-shadow: 2px 0 8px rgba(15, 23, 42, 0.12);
+  border-radius: 0 var(--ctrl-radius) var(--ctrl-radius) 0;
+  box-shadow: var(--map-shadow);
 }
 
-.mobile-drawer-btn {
+.mobile-drawer-btn,
+.mobile-map-tools,
+.mobile-legend-btn {
   display: none;
+}
+
+/* 统一 OpenLayers 控件（32x32 按钮、白色背景、2px 内边距、统一阴影） */
+.ol-control {
+  background: rgba(255, 255, 255, 0.96) !important;
+  border-radius: var(--ctrl-radius) !important;
+  padding: 2px !important;
+  box-shadow: var(--map-shadow);
+  border: 1px solid #e2e8f0;
+}
+
+.ol-control button {
+  width: 32px !important;
+  height: 32px !important;
+  line-height: 32px !important;
+  border-radius: 4px !important;
+  background: #ffffff !important;
+  color: #0f172a !important;
+  font-size: 15px !important;
+  font-weight: 600;
+}
+
+.ol-control button:hover {
+  background: #eff6ff !important;
+  color: #2563eb !important;
+}
+
+.ol-full-screen {
+  top: 10px !important;
+  right: 10px !important;
+}
+
+.basemap-floating {
+  position: absolute;
+  top: 10px;
+  right: 64px;
+  z-index: 6;
+  background: rgba(255, 255, 255, 0.96);
+  padding: 2px;
+  border-radius: var(--ctrl-radius);
+  border: 1px solid #e2e8f0;
+  box-shadow: var(--map-shadow);
+}
+
+.basemap-floating .el-segmented {
+  --el-segmented-item-selected-bg-color: #2563eb;
+  --el-segmented-item-selected-color: #ffffff;
+  background: transparent;
+  padding: 0;
+}
+
+.basemap-floating .el-segmented__item {
+  height: 32px;
+  padding: 0 12px;
+  font-size: 12.5px;
+  border-radius: 4px;
+}
+
+/* 可折叠精简图例（200-220px） */
+.legend-card {
+  position: absolute;
+  right: 10px;
+  bottom: 54px;
+  width: 210px;
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid #e2e8f0;
+  border-radius: var(--ctrl-radius);
+  box-shadow: var(--map-shadow);
+  font-size: 12px;
+  z-index: 5;
+  overflow: hidden;
+}
+
+.legend-header-btn {
+  width: 100%;
+  height: 32px;
+  padding: 0 10px;
+  border: none;
+  background: transparent;
+  color: #0f172a;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+}
+
+.legend-header-btn:hover {
+  background: #f8fafc;
+}
+
+.legend-chevron {
+  color: #64748b;
+  font-size: 11px;
+}
+
+.legend-body {
+  padding: 6px 10px 10px;
+  border-top: 1px solid #f1f5f9;
+}
+
+.legend-num-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  height: 18px;
+  padding: 0 4px;
+  border-radius: 999px;
+  background: #334155;
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.legend-tech-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2px 6px;
 }
 
 /* P1: 地图加载与失败提示 */
@@ -354,18 +631,6 @@ html, body, #app {
 
 @keyframes spin {
   to { transform: rotate(360deg); }
-}
-
-.basemap-floating {
-  position: absolute;
-  top: 10px;
-  right: 48px;
-  z-index: 6;
-  background: rgba(255, 255, 255, 0.94);
-  backdrop-filter: blur(6px);
-  padding: 3px;
-  border-radius: 6px;
-  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.14);
 }
 
 .legend {
@@ -515,7 +780,737 @@ html, body, #app {
   display: none;
 }
 
-/* P0: 800px 以下响应式：地图全屏，榜单默认收缩为按钮，点击弹出半屏抽屉 */
+/* SASAC 央企视图专属样式 */
+.dataset-segmented {
+  width: 100%;
+}
+
+.dataset-segmented .el-segmented__item {
+  padding: 4px 2px;
+  font-size: 11.5px;
+  white-space: nowrap;
+}
+
+.geoinfo-dist-summary {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: #0f766e;
+  background: #f0fdfa;
+  border: 1px solid #99f6e4;
+  border-radius: 6px;
+  padding: 5px 9px;
+}
+
+.geoinfo-rank-tag {
+  min-width: 36px;
+  height: 22px;
+  padding: 0 6px;
+  border-radius: 4px;
+  background: #f0fdfa;
+  color: #0f766e;
+  border: 1px solid #99f6e4;
+  font-size: 11.5px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.is-geoinfo-item:hover {
+  background: #f0fdfa;
+}
+
+.is-geoinfo-item.is-active {
+  background: #f0fdfa;
+  border-left-color: #0d9488;
+}
+
+.is-geoinfo-item.is-active .geoinfo-rank-tag {
+  background: #0d9488;
+  border-color: #0d9488;
+  color: #ffffff;
+}
+
+.geoinfo-hover-tip {
+  position: absolute;
+  top: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 7;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid #99f6e4;
+  box-shadow: 0 3px 12px rgba(15, 23, 42, 0.12);
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  color: #0f172a;
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+.geoinfo-hover-tip strong {
+  color: #0f766e;
+}
+
+.geoinfo-hover-top {
+  color: #64748b;
+  max-width: 240px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.legend-subtitle {
+  margin-top: 7px;
+  font-size: 11px;
+  font-weight: 600;
+  color: #475569;
+}
+
+.legend-choropleth {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.choropleth-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 10.5px;
+  color: #475569;
+}
+
+.choropleth-item i {
+  width: 12px;
+  height: 10px;
+  border-radius: 2px;
+  border: 1px solid rgba(15, 118, 110, 0.35);
+  display: inline-block;
+}
+
+.geoinfo-top10-badge {
+  font-size: 11px;
+  font-weight: 600;
+  color: #0f766e;
+  background: #f0fdfa;
+  padding: 1px 6px;
+  border-radius: 4px;
+}
+
+.geoinfo-summary-chip {
+  font-size: 10.5px;
+  color: #115e59;
+  background: #ccfbf1;
+  padding: 2px 6px;
+  border-radius: 999px;
+}
+
+.popup-geoinfo-item {
+  width: 100%;
+  border: 1px solid transparent;
+  text-align: left;
+  font-family: inherit;
+  padding: 6px 8px;
+  border-radius: 6px;
+  background: #f8fafc;
+  cursor: pointer;
+  transition: background 0.12s ease, border-color 0.12s ease;
+}
+
+.popup-geoinfo-item:hover {
+  background: #f0fdfa;
+}
+
+.popup-geoinfo-item.is-active {
+  background: #f0fdfa;
+  border-color: #14b8a6;
+}
+
+.popup-geoinfo-rank {
+  font-size: 11px;
+  font-weight: 700;
+  color: #0d9488;
+  flex-shrink: 0;
+}
+
+.popup-geoinfo-cat {
+  color: #0f766e;
+  flex-shrink: 0;
+}
+
+.city-rank-badge {
+  min-width: 28px;
+  height: 22px;
+  padding: 0 5px;
+  border-radius: 4px;
+  background: #eff6ff;
+  color: #1d4ed8;
+  font-size: 11.5px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.city-rank-badge.is-sasac {
+  background: #ffedd5;
+  color: #c2410c;
+}
+
+.city-rank-badge.is-geoinfo {
+  background: #ccfbf1;
+  color: #0f766e;
+}
+
+.city-star-badge {
+  font-size: 10.5px;
+  color: #b45309;
+  background: #fef3c7;
+  padding: 1px 5px;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+
+.city-count-pill {
+  font-size: 12px;
+  font-weight: 700;
+  color: #0f172a;
+  font-variant-numeric: tabular-nums;
+  flex-shrink: 0;
+}
+
+.legend-star {
+  color: #eab308;
+  font-size: 13px;
+  line-height: 1;
+}
+
+.top500-popup-rev {
+  font-size: 11px;
+  font-weight: 600;
+  color: #1d4ed8;
+  background: #eff6ff;
+  padding: 1px 6px;
+  border-radius: 4px;
+}
+
+.top500-top50-badge {
+  font-size: 11px;
+  color: #b45309;
+  background: #fef3c7;
+  padding: 1px 6px;
+  border-radius: 4px;
+}
+
+.popup-top500-item {
+  width: 100%;
+  border: 1px solid transparent;
+  text-align: left;
+  font-family: inherit;
+  padding: 6px 8px;
+  border-radius: 6px;
+  background: #f8fafc;
+  cursor: pointer;
+  transition: background 0.12s ease, border-color 0.12s ease;
+}
+
+.popup-top500-item:hover {
+  background: #eff6ff;
+}
+
+.popup-top500-item.is-active {
+  background: #eff6ff;
+  border-color: #60a5fa;
+}
+
+.popup-top500-rank {
+  font-size: 11px;
+  font-weight: 700;
+  color: #2563eb;
+  flex-shrink: 0;
+}
+
+/* WebGIS 专题视图样式 */
+.webgis-dual-segmented {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 6px;
+}
+
+.webgis-overlap-segmented .el-segmented__item {
+  font-size: 11px;
+  padding: 3px 2px;
+}
+
+.webgis-sort-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 5px 14px;
+  background: #f8fafc;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.webgis-sort-label {
+  font-size: 11px;
+  color: #64748b;
+  font-weight: 600;
+}
+
+.webgis-sort-select {
+  width: 170px;
+}
+
+.webgis-index-tag {
+  min-width: 32px;
+  height: 22px;
+  padding: 0 5px;
+  border-radius: 4px;
+  background: #e0f2fe;
+  color: #0369a1;
+  font-size: 11.5px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.is-webgis-item:hover {
+  background: #f0f9ff;
+}
+
+.is-webgis-item.is-active {
+  background: #f0f9ff;
+  border-left-color: #0284c7;
+}
+
+.is-webgis-item.is-active .webgis-index-tag {
+  background: #0284c7;
+  color: #ffffff;
+}
+
+.city-rank-badge.is-webgis {
+  background: #e0f2fe;
+  color: #0369a1;
+}
+
+.webgis-branch-note {
+  font-size: 10px;
+  color: #c2410c;
+  background: #ffedd5;
+  padding: 1px 5px;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+
+.webgis-role-badge {
+  font-size: 10px;
+  padding: 1px 5px;
+  border-radius: 4px;
+  flex-shrink: 0;
+  font-weight: 600;
+}
+
+.webgis-role-badge.is-zz {
+  background: #ffedd5;
+  color: #c2410c;
+}
+
+.webgis-role-badge.is-nat {
+  background: #e0f2fe;
+  color: #0369a1;
+}
+
+.webgis-evidence-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: 3px;
+}
+
+.webgis-ev-chip {
+  font-size: 10px;
+  padding: 0 5px;
+  border-radius: 3px;
+  line-height: 16px;
+}
+
+.webgis-ev-chip.is-overlap {
+  background: #ccfbf1;
+  color: #0f766e;
+}
+
+.webgis-ev-chip.is-new {
+  background: #f1f5f9;
+  color: #475569;
+}
+
+.webgis-ev-chip.is-growth {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.webgis-quick-actions {
+  position: absolute;
+  top: 10px;
+  right: 174px;
+  z-index: 6;
+  display: flex;
+  gap: 6px;
+}
+
+.dot-ring {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+  background: #0284c7;
+  border: 2px solid #f97316;
+}
+
+.legend-tech-name {
+  font-size: 11px;
+}
+
+.webgis-branch-banner {
+  font-size: 11px;
+  font-weight: 600;
+  color: #c2410c;
+  background: #ffedd5;
+  padding: 1px 6px;
+  border-radius: 4px;
+}
+
+.webgis-summary-chip {
+  font-size: 10.5px;
+  color: #0369a1;
+  background: #e0f2fe;
+  padding: 2px 6px;
+  border-radius: 999px;
+}
+
+.popup-group-label {
+  font-size: 11px;
+  font-weight: 700;
+  color: #475569;
+  margin-top: 6px;
+  margin-bottom: 2px;
+  padding-left: 2px;
+}
+
+.popup-webgis-item {
+  width: 100%;
+  border: 1px solid transparent;
+  text-align: left;
+  font-family: inherit;
+  padding: 6px 8px;
+  border-radius: 6px;
+  background: #f8fafc;
+  cursor: pointer;
+  transition: background 0.12s ease, border-color 0.12s ease;
+}
+
+.popup-webgis-item:hover {
+  background: #f0f9ff;
+}
+
+.popup-webgis-item.is-active {
+  background: #f0f9ff;
+  border-color: #38bdf8;
+}
+
+.popup-webgis-item.is-branch-item {
+  background: #fff7ed;
+}
+
+.popup-webgis-index {
+  font-size: 11px;
+  font-weight: 700;
+  color: #0284c7;
+  flex-shrink: 0;
+}
+
+.webgis-popup-overlap {
+  color: #0f766e;
+  font-weight: 600;
+}
+
+.popup-webgis-dir {
+  margin-top: 2px;
+  font-size: 10.5px;
+  color: #64748b;
+  line-height: 1.3;
+}
+
+.matrix-section + .matrix-section {
+  margin-top: 18px;
+}
+
+.matrix-section h4 {
+  font-size: 13px;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 10px;
+}
+
+.tech-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.tech-bar-row {
+  display: grid;
+  grid-template-columns: 210px 1fr 90px;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+}
+
+.tech-bar-label {
+  color: #334155;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.tech-bar-track {
+  height: 10px;
+  background: #f1f5f9;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.tech-bar-fill {
+  height: 100%;
+  border-radius: 999px;
+}
+
+.tech-bar-val {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  color: #475569;
+  font-size: 11.5px;
+}
+
+.matrix-table-wrap {
+  overflow-x: auto;
+}
+
+.matrix-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+.matrix-table th,
+.matrix-table td {
+  border: 1px solid #e2e8f0;
+  padding: 6px 8px;
+  text-align: center;
+  color: #64748b;
+}
+
+.matrix-table th {
+  background: #f8fafc;
+  color: #334155;
+  font-weight: 600;
+}
+
+.matrix-city-cell {
+  text-align: left !important;
+  font-weight: 600;
+  color: #0f172a !important;
+}
+
+.matrix-table td.has-val {
+  background: #f0f9ff;
+  color: #0369a1;
+  font-weight: 700;
+}
+
+.sasac-filter-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.full-select {
+  width: 100%;
+}
+
+.sasac-index-tag {
+  min-width: 36px;
+  height: 22px;
+  padding: 0 6px;
+  border-radius: 4px;
+  background: #f1f5f9;
+  color: #475569;
+  font-size: 11.5px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.is-sasac-item:hover {
+  background: #fff7ed;
+}
+
+.is-sasac-item.is-active {
+  background: #fff7ed;
+  border-left-color: #ea580c;
+}
+
+.is-sasac-item.is-active .sasac-index-tag {
+  background: #ea580c;
+  color: #ffffff;
+}
+
+.company-name-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+
+.company-name-row .company-name {
+  flex: 1;
+  min-width: 0;
+}
+
+.pending-city-tag {
+  flex-shrink: 0;
+  height: 18px;
+  line-height: 16px;
+  padding: 0 5px;
+  font-size: 10px;
+}
+
+.sasac-meta {
+  gap: 8px;
+}
+
+.sasac-subsector {
+  color: #94a3b8;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 110px;
+}
+
+.legend-note-sub {
+  margin-top: 3px;
+  font-size: 10.5px;
+  color: #94a3b8;
+}
+
+.ol-popup.is-sasac-popup {
+  min-width: 300px;
+  max-width: 380px;
+}
+
+.sasac-popup-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.sasac-popup-province {
+  font-size: 12px;
+  color: #64748b;
+}
+
+.sasac-popup-summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-bottom: 8px;
+}
+
+.sasac-summary-chip {
+  font-size: 10.5px;
+  color: #9a3412;
+  background: #ffedd5;
+  padding: 2px 6px;
+  border-radius: 999px;
+}
+
+.popup-sasac-item {
+  width: 100%;
+  border: 1px solid transparent;
+  text-align: left;
+  font-family: inherit;
+  padding: 6px 8px;
+  border-radius: 6px;
+  background: #f8fafc;
+  cursor: pointer;
+  transition: background 0.12s ease, border-color 0.12s ease;
+}
+
+.popup-sasac-item:hover {
+  background: #fff7ed;
+}
+
+.popup-sasac-item.is-active {
+  background: #fff7ed;
+  border-color: #fb923c;
+}
+
+.popup-sasac-item-top {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.popup-sasac-index {
+  font-size: 11px;
+  font-weight: 700;
+  color: #ea580c;
+  flex-shrink: 0;
+}
+
+.popup-sasac-name {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #0f172a;
+  line-height: 1.35;
+}
+
+.popup-sasac-item-sub {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 3px;
+  font-size: 11px;
+  color: #64748b;
+}
+
+.popup-sasac-remark {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 4px;
+  font-size: 10.5px;
+  color: #b45309;
+  line-height: 1.3;
+}
+
+/* 手机端响应式：精简地图浮层、先显示搜索与结果、高级筛选和图例按需弹出 */
 @media (max-width: 800px) {
   .app-shell {
     position: relative;
@@ -527,20 +1522,84 @@ html, body, #app {
     flex: 1;
   }
 
-  .sidebar-toggle-btn {
-    display: none;
+  .sidebar-toggle-btn,
+  .ol-full-screen {
+    display: none !important;
+  }
+
+  .basemap-floating {
+    top: 10px;
+    right: 10px;
+  }
+
+  .mobile-map-tools {
+    display: block;
+    position: absolute;
+    top: 10px;
+    right: 124px;
+    z-index: 6;
+    background: rgba(255, 255, 255, 0.96);
+    padding: 2px;
+    border-radius: var(--ctrl-radius);
+    border: 1px solid #e2e8f0;
+    box-shadow: var(--map-shadow);
+  }
+
+  .map-tool-btn {
+    height: 32px;
+    padding: 0 10px;
+    border: none;
+    background: #ffffff;
+    color: #0f172a;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 600;
   }
 
   .mobile-drawer-btn {
     display: inline-flex;
     position: fixed;
     left: 50%;
-    bottom: 18px;
+    bottom: 24px;
     transform: translateX(-50%);
     z-index: 15;
-    box-shadow: 0 4px 16px rgba(37, 99, 235, 0.35);
-    padding: 10px 20px;
+    height: 36px;
+    padding: 0 20px;
     font-weight: 600;
+    box-shadow: 0 4px 14px rgba(37, 99, 235, 0.3);
+  }
+
+  .mobile-legend-btn {
+    display: inline-flex;
+    position: fixed;
+    right: 10px;
+    bottom: 68px;
+    z-index: 15;
+    height: 32px;
+    padding: 0 12px;
+    background: rgba(255, 255, 255, 0.96);
+    color: #0f172a;
+    border: 1px solid #e2e8f0;
+    border-radius: var(--ctrl-radius);
+    box-shadow: var(--map-shadow);
+    font-size: 12px;
+    font-weight: 600;
+  }
+
+  .legend-card {
+    display: none;
+    right: 10px;
+    bottom: 108px;
+    z-index: 16;
+  }
+
+  .legend-card.is-mobile-open {
+    display: block;
+  }
+
+  .ol-popup.is-sasac-popup {
+    min-width: 240px;
+    max-width: calc(100vw - 32px);
   }
 
   .mobile-backdrop {
@@ -558,8 +1617,8 @@ html, body, #app {
     bottom: 0;
     width: 100%;
     min-width: 0;
-    height: 55dvh;
-    max-height: 75dvh;
+    height: 68dvh;
+    max-height: 82dvh;
     border-right: none;
     border-top: 1px solid #e2e8f0;
     border-radius: 14px 14px 0 0;
@@ -571,6 +1630,14 @@ html, body, #app {
 
   .sidebar.is-mobile-open {
     transform: translateY(0);
+  }
+
+  .tier2-controls {
+    display: none;
+  }
+
+  .tier2-controls.is-mobile-visible {
+    display: flex;
   }
 
   .sidebar-header .mobile-close-btn {
@@ -604,11 +1671,6 @@ html, body, #app {
   .stat-card strong {
     font-size: 13px;
     margin-top: 0;
-  }
-
-  .legend {
-    bottom: 64px;
-    right: 8px;
   }
 
   .ol-mouse-position {
